@@ -17,23 +17,23 @@ There may be more than one way to interpret your problem in terms of objectives 
 
 Decide on the type of variables to best formulate it:
 
-   - **Binary**: Does your application optimize over decisions that could either be true (or yes) or false (no)? For example,
+   - **Binary:** Does your application optimize over decisions that could either be true (or yes) or false (no)? For example,
 
      - Should the antenna transmit or no?
 
      - Did a network node experience failure?
 
-   - **Discrete**: Does your application optimize over several distinct options? For example,
+   - **Discrete:** Does your application optimize over several distinct options? For example,
 
      - Which shift should employee X work?
 
      - Should the state be colored red, blue, green or yellow?
 
-   - **Integer**: Does your application optimize the number of something? For example,
+   - **Integer:** Does your application optimize the number of something? For example,
 
      - How many widgets should be loaded onto the truck?
 
-   - **Continuous**: Does your application optimize over an uncountable set? For example,
+   - **Continuous:** Does your application optimize over an uncountable set? For example,
 
      - Where should the sensor be built?
 
@@ -41,11 +41,11 @@ Once you think of a problem in these terms, you can assign a variable for each q
 
 Next ask about the degree the problem can likely be formulated as:
 
-   - **Quadratic**: Are its relationships defined pairwise? For example,
+   - **Quadratic:** Are its relationships defined pairwise? For example,
 
      - Is each pair of people in the network either friendly or hostile?
 
-   - **Higher-Order**: Does your application have relationships between multiple variables at once? For example,
+   - **Higher-Order:** Does your application have relationships between multiple variables at once? For example,
 
      - Simulating an AND gate
 
