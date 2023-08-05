@@ -1,0 +1,1 @@
+© [Dynex Developers](https://dynexcoin.org), 2023
