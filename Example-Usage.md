@@ -15,3 +15,11 @@ sampleset = sampler.sample(num_reads=32, annealing_time = 100)
 # Output the result:
 print(sampleset)
 ```
+
+Output during sampling:
+
+![output](https://github.com/dynexcoin/DynexSDK/blob/main/img/output1.png)
+
+Result:
+
+![output](https://github.com/dynexcoin/DynexSDK/blob/main/img/output2.png)
