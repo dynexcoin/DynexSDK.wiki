@@ -66,5 +66,12 @@ This approach is useful also for (𝑛𝑘) constraints (selection of exactly �
 
 Once you have written all of the components (objective and constraints) as quadratic models, for example BQMs, make a final BQM by adding all of the components. Typically you multiply each expression by a constant that weights the different constraints against each other to best reflect the requirements of your problem. You may need to tune these multipliers through experimentation to achieve good results. You can see examples in our code examples.
 
+# Ising and QUBO Formulations
+
+The following table compares Ising and QUBO notation and related terminology:
+
+![Notation conventions](https://github.com/dynexcoin/DynexSDK/blob/main/img/ising_qubo_notations.png)
+
+Some problems may be easier to formulate or see better results with Ising over QUBO, and vice versa.
 
 
