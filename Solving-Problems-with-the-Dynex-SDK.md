@@ -7,9 +7,6 @@ For the Dynex Platform, two formulations for objective functions are the [Ising 
 
 > [Appendix: Next Learning Steps](xxx) provides information on the differences and conversion between the two formulations.
 
-# Problem-Solving Process
-In summary, to solve a problem on the Dynex Platform, you formulate the problem as an objective function, usually in Ising or QUBO format. Low energy states of the objective function represent good solutions to the problem. Because you can represent the objective function as a graph, you can map it to the Dynex Chips. The Dynex Platform uses the simulation of physical neuromorphic Dynex chips to seek the minimum of the resulting energy landscape, which corresponds to the solution of your problem.
-
 # Ising Model
 The Ising model is traditionally used in statistical mechanics. Variables are “spin up” (↑) and “spin down” (↓), states that correspond to +1 and −1 values. Relationships between the spins, represented by couplings, are correlations or anti-correlations. The objective function expressed as an Ising model is as follows:
 
@@ -35,3 +32,6 @@ In scalar notation, used throughout most of this document, the objective functio
 ![Qubo Function (scalar)](https://github.com/dynexcoin/DynexSDK/blob/main/img/qubo3.png)
 
 > Note: Quadratic unconstrained binary optimization problems—QUBOs—are unconstrained in that there are no constraints on the variables other than those expressed in Q.
+
+# Problem-Solving Process
+In summary, to solve a problem on the Dynex Platform, you formulate the problem as an objective function, usually in Ising or QUBO format. Low energy states of the objective function represent good solutions to the problem. Because you can represent the objective function as a graph, you can map it to the Dynex Chips. The Dynex Platform uses the simulation of physical neuromorphic Dynex chips to seek the minimum of the resulting energy landscape, which corresponds to the solution of your problem.
