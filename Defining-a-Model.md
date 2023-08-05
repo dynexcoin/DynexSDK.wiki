@@ -2,7 +2,7 @@ The Dynex sampler needs a "model" object for sampling. Based on the problem form
 
 ## Binary Quadratic Model
 
-Dimod's [dimod.binary.BinaryQuadraticModel(https://docs.ocean.dwavesys.com/en/stable/docs_dimod/reference/models.html#dimod.binary.BinaryQuadraticModel) (BQM) contains linear and quadratic biases for problems formulated as binary quadratic models as well as additional information such as variable labels and offset.
+Dimod's [dimod.binary.BinaryQuadraticModel](https://docs.ocean.dwavesys.com/en/stable/docs_dimod/reference/models.html#dimod.binary.BinaryQuadraticModel) (BQM) contains linear and quadratic biases for problems formulated as binary quadratic models as well as additional information such as variable labels and offset.
 
 Given a binary quadratic model bqm:
 
@@ -20,7 +20,7 @@ model = dynex.BQM(bqm);
 
 ## Constraint Quadratic Model
 
-Dimod's [dimod.ConstrainedQuadraticModel (https://docs.ocean.dwavesys.com/en/stable/docs_dimod/reference/models.html#dimod.ConstrainedQuadraticModel) (CQM) contains linear and quadratic biases for problems formulated as constrained quadratic models as well as additional information such as variable labels, offsets, and equality and inequality constraints.
+Dimod's [dimod.ConstrainedQuadraticModel](https://docs.ocean.dwavesys.com/en/stable/docs_dimod/reference/models.html#dimod.ConstrainedQuadraticModel) (CQM) contains linear and quadratic biases for problems formulated as constrained quadratic models as well as additional information such as variable labels, offsets, and equality and inequality constraints.
 
 Given a constraint quadratic model cqm:
 
