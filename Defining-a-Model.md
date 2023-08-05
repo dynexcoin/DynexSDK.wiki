@@ -6,8 +6,8 @@ Given a binary quadratic model bqm:
 
 ```
 bqm = dimod.BinaryQuadraticModel({'x1': 1.0, 'x2': -1.5, 'x3': 2.0}, 
-                                     {('x1', 'x2'): 1.0, ('x2', 'x3'): -2.0}, 
-                                      0.0, dimod.BINARY)
+                                 {('x1', 'x2'): 1.0, ('x2', 'x3'): -2.0}, 
+                                 0.0, dimod.BINARY)
 ```
 
 The model can be defined with:
@@ -26,7 +26,6 @@ num_widget_b = dimod.Integer('num_widget_b', upper_bound=3)
 cqm = dimod.ConstrainedQuadraticModel()
 cqm.set_objective(-3 * num_widget_a - 4 * num_widget_b)
 cqm.add_constraint(num_widget_a + num_widget_b <= 5, label='total widgets')
-'total widgets'
 ```
 
 The model can be defined with:
