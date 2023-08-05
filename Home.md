@@ -14,6 +14,7 @@ Introduces the Dynex SDK and provides references to usage information. The Dynex
 - [Installing the Dynex SDK](https://github.com/dynexcoin/DynexSDK/wiki/Installing-the-Dynex-SDK)
 - [License](https://github.com/dynexcoin/DynexSDK/wiki/License)
 - [Example Usage](https://github.com/dynexcoin/DynexSDK/wiki/Example-Usage)
+- [Defining a Model](https://github.com/dynexcoin/DynexSDK/wiki/Defining-a-Model)
 
 # Sampler Properties and Parameters
 This guide details limitations on problem size, the range of time allowed for solving problems, etc and input arguments that enable you to configure execution.
