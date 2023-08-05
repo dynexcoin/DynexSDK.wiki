@@ -42,7 +42,7 @@ PyQUBO allows you to create QUBOs or Ising models from flexible mathematical exp
 
 - [PyQUBO documentation](https://pyqubo.readthedocs.io/)
 
-### Dynex PyTorch Integration
+### Dynex PyTorch Library
 Neuromorphic Dynex Chips can be used as Torch Layers ("DNX layer") in any [PyTorch](https://pytorch.org/) NN model with the Dynex SDK. This provides Python programmers easy access to neuromorphic computing as it provides seamless integration for machine learning and Artificial Intelligence tasks. DNX layers can be used stand-alone and combined with classical Torch layers (hybrid machine learning models) or used for transfer learning concepts. As DNX layers can also be run in parallel, federated machine learning tasks can be performed on the Dynex platform.
 
 - [Dynex PyTorch Library](https://github.com/dynexcoin/DynexSDK/tree/main/dynex_pytorch)
