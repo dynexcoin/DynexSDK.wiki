@@ -15,6 +15,9 @@ The two main steps of solving problems using quantum computers are:
 
 To express a problem for the Dynex Platform in a form that enables solution by minimization, you need an objective function, a mathematical expression of the energy of a system. The energy is a function of voltages on the (simulated) neuromorphic chips. For most problems, the lower the energy of the objective function, the better the solution. Sometimes any low-energy state is an acceptable solution to the original problem; for other problems, only optimal solutions are acceptable. The best solutions typically correspond to the global minimum energy in the solution space.
 
+![Global Minimum Energy](https://github.com/dynexcoin/DynexSDK/blob/main/img/1_ZC9qItK9wI0F6BwSVYMQGg.png)
+
+
 ## Quadratic Models
 
 To express your problem as an objective function and submit to the Dynex Platform for solution, you typically use quadratic models, for example:
