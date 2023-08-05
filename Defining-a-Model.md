@@ -40,6 +40,8 @@ model = dynex.CQM(cqm)
 
 ## Quadratic Unconstrained Binary Optimization (QUBO) Model
 
+Quadratic unconstrained binary optimization (QUBO), also known as unconstrained binary quadratic programming (UBQP), is a combinatorial optimization problem with a wide range of applications from finance and economics to machine learning.
+
 Given a generic QUBO model Q:
 
 ```
