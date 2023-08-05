@@ -2,7 +2,7 @@ The Dynex sampler needs a "model" object for sampling. Based on the problem form
 
 ## Binary Quadratic Model
 
-Dimod's[dimod.binary.BinaryQuadraticModel(https://docs.ocean.dwavesys.com/en/stable/docs_dimod/reference/models.html#dimod.binary.BinaryQuadraticModel) (BQM) contains linear and quadratic biases for problems formulated as binary quadratic models as well as additional information such as variable labels and offset.
+Dimod's [dimod.binary.BinaryQuadraticModel(https://docs.ocean.dwavesys.com/en/stable/docs_dimod/reference/models.html#dimod.binary.BinaryQuadraticModel) (BQM) contains linear and quadratic biases for problems formulated as binary quadratic models as well as additional information such as variable labels and offset.
 
 Given a binary quadratic model bqm:
 
