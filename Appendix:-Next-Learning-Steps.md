@@ -19,35 +19,33 @@ Decide on the type of variables to best formulate it:
 
    - **Binary:** Does your application optimize over decisions that could either be true (or yes) or false (no)? For example,
 
-     - Should the antenna transmit or no?
+     - _Should the antenna transmit or no?_
 
-     - Did a network node experience failure?
+     - _Did a network node experience failure?_
 
    - **Discrete:** Does your application optimize over several distinct options? For example,
 
-     - Which shift should employee X work?
+     - _Which shift should employee X work?_
 
-     - Should the state be colored red, blue, green or yellow?
+     - _Should the state be colored red, blue, green or yellow?_
 
    - **Integer:** Does your application optimize the number of something? For example,
 
-     - How many widgets should be loaded onto the truck?
+     - _How many widgets should be loaded onto the truck?_
 
    - **Continuous:** Does your application optimize over an uncountable set? For example,
 
-     - Where should the sensor be built?
+     - _Where should the sensor be built?_
 
 Once you think of a problem in these terms, you can assign a variable for each question.
 
 Next ask about the degree the problem can likely be formulated as:
 
    - **Quadratic:** Are its relationships defined pairwise? For example,
-
-     - Is each pair of people in the network either friendly or hostile?
+     - _Is each pair of people in the network either friendly or hostile?_
 
    - **Higher-Order:** Does your application have relationships between multiple variables at once? For example,
-
-     - Simulating an AND gate
+     - _Simulating an AND gate_
 
 Next, transform objective and constraints into math expressions. For binary variables, this can often be done with truth tables if you can break the problem down into two- or three-variable relationships. For other variables and non-quadratic degrees, you can try techniques such as Non-Quadratic (Higher-Degree) Polynomials and Dimod tools such as Higher-Order Models or PyQUBOs Mathematical Expressions.
 
@@ -62,7 +60,7 @@ Different types of expressions require different strategies. Expressions derived
 
 - **Equality to minimization**: if you have a constraint that is an equality, you can convert it to a minimization expression by moving all arguments and constants to one side of the equality and squaring the non-zero side of the equation. This leaves an expression that is satisfied at its smallest value (0) and unsatisfied at any larger value (>0). For example, the equation 𝑥+1=2 can be converted to min𝑥[2−(𝑥+1)]2, which has a minimum value of zero for the solution of the equation, 𝑥=1.
 
-This approach is useful also for (𝑛𝑘) constraints (selection of exactly 𝑘 of 𝑛 variables), where you disfavor selections of greater or fewer than 𝑘 variables with the penalty 𝑃=𝛼(∑𝑛𝑖=1𝑥𝑖−𝑘)2, where 𝛼 is a weighting coefficient (see penalty method) used to set the penalty’s strength.
+This approach is useful also for (𝑛𝑘) constraints (selection of exactly 𝑘 of 𝑛 variables), where you disfavour selections of greater or fewer than 𝑘 variables with the penalty 𝑃=𝛼(∑𝑛𝑖=1𝑥𝑖−𝑘), where 𝛼 is a weighting coefficient (see penalty method) used to set the penalty’s strength.
 
 ## 4. Combine expressions
 
