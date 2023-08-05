@@ -12,6 +12,7 @@ Introduces the Dynex Neuromorphic Computing Platform and the Dynex SDK, describe
 Introduces the Dynex SDK and provides references to usage information. The Dynex Platform is intended to solve arbitrary application problems formulated as quadratic models. Problems submitted directly to the Dynex Platform are in the **binary quadratic model** (BQM) format, unconstrained with binary-valued variables and structured for the topology of the Dynex Chips. They also accept arbitrarily structured quadratic models (QM), constrained or unconstrained, with real, integer, and binary variables. The Dynex Platform, which implement state-of-the-art neuromorphic computations, is designed to accommodate even very large problems.
 
 - [Installing the Dynex SDK](https://github.com/dynexcoin/DynexSDK/wiki/Installing-the-Dynex-SDK)
+- [License](https://github.com/dynexcoin/DynexSDK/wiki/License)
 
 # Sampler Properties and Parameters
 This guide details limitations on problem size, the range of time allowed for solving problems, etc and input arguments that enable you to configure execution.
