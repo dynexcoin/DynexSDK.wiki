@@ -7,9 +7,9 @@ To map a problem to a quadratic model, you can try the following steps.
 
 This should be written out in terms of your problem domain, not necessarily in math format.
 
-- The objective of a problem is what you are looking to minimize.
+- The **objective of a problem** is what you are looking to minimize.
 
-- A constraint in a problem is a rule that you must follow; an answer that does not satisfy a given constraint is called infeasible, it’s not a good answer, and might not be usable at all. For example, a travelling salesperson cannot be in two cities at once or the trucks in your problem may not be able to hold more than 100 widgets.
+- A **constraint in a problem** is a rule that you must follow; an answer that does not satisfy a given constraint is called infeasible, it’s not a good answer, and might not be usable at all. For example, a travelling salesperson cannot be in two cities at once or the trucks in your problem may not be able to hold more than 100 widgets.
 
 There may be more than one way to interpret your problem in terms of objectives and constraints.
 
