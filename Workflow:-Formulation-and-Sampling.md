@@ -8,7 +8,7 @@ The two main steps of solving problems using quantum computers are:
 
 ## 2. Find good solutions by sampling
 
-Samplers are processes that sample from low-energy states of objective functions. Find good solutions by submitting your quadratic model to the Dynex Neuromorphic Computing Platform.
+[Samplers](https://github.com/dynexcoin/DynexSDK/wiki/Workflow:-Formulation-and-Sampling#2-sampling) are processes that sample from low-energy states of objective functions. Find good solutions by submitting your quadratic model to the Dynex Neuromorphic Computing Platform.
 
 ***
 # 1. Objective Functions
