@@ -5,7 +5,7 @@ This chapter shows how you formulate your objective as the problem Hamiltonian o
 # Binary Quadratic Models
 For the Dynex Platform, two formulations for objective functions are the [Ising Model](https://en.wikipedia.org/wiki/Ising_model) and [QUBO](https://en.wikipedia.org/wiki/Quadratic_unconstrained_binary_optimization). Both these formulations are binary quadratic models and conversion between them is trivial
 
-> [Appendix: Next Learning Steps](xxx) provides information on the differences and conversion between the two formulations.
+> [Appendix: Next Learning Steps](https://github.com/dynexcoin/DynexSDK/wiki/Appendix:-Next-Learning-Steps) provides information on the differences and conversion between the two formulations.
 
 # Ising Model
 The Ising model is traditionally used in statistical mechanics. Variables are “spin up” (↑) and “spin down” (↓), states that correspond to +1 and −1 values. Relationships between the spins, represented by couplings, are correlations or anti-correlations. The objective function expressed as an Ising model is as follows:
