@@ -4,3 +4,4 @@ Introduces the Dynex Neuromorphic Computing Platform and the Dynex SDK, describe
 
 - [Welcome to the Dynex Platform](https://github.com/dynexcoin/DynexSDK/wiki/Welcome-to-the-Dynex-Platform)
 - [Workflow: Formulation and Sampling](https://github.com/dynexcoin/DynexSDK/wiki/Workflow:-Formulation-and-Sampling)
+- [What is Neuromorphic Computing?](https://github.com/dynexcoin/DynexSDK/wiki/What-is-Neuromorphic-Computing%3F)
