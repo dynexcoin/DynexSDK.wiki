@@ -3,7 +3,7 @@ The previous chapters presented a high-level explanation of solving problems on 
 # Problem Formulation
 To map a problem to a quadratic model, you can try the following steps.
 
-## 1. Write out the objective and constraints.
+## 1. Write out the objective and constraints
 
 This should be written out in terms of your problem domain, not necessarily in math format.
 
@@ -13,7 +13,7 @@ This should be written out in terms of your problem domain, not necessarily in m
 
 There may be more than one way to interpret your problem in terms of objectives and constraints.
 
-## 2. Convert objective and constraints into math expressions.
+## 2. Convert objective and constraints into math expressions
 
 Decide on the type of variables to best formulate it:
 
@@ -49,7 +49,7 @@ Next ask about the degree the problem can likely be formulated as:
 
 Next, transform objective and constraints into math expressions. For binary variables, this can often be done with truth tables if you can break the problem down into two- or three-variable relationships. For other variables and non-quadratic degrees, you can try techniques such as Non-Quadratic (Higher-Degree) Polynomials and Dimod tools such as Higher-Order Models or PyQUBOs Mathematical Expressions.
 
-## 3. Reformulate as a quadratic model.
+## 3. Reformulate as a quadratic model
 
 Different types of expressions require different strategies. Expressions derived from truth tables may not need any adjustments. There are a variety of reformulation techniques; some common reformulations are:
 
