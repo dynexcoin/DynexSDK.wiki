@@ -4,7 +4,7 @@ The two main steps of solving problems using quantum computers are:
 
 ## 1. Formulate your problem as an objective function
 
-Objective (cost) functions are mathematical expressions of the problem to be optimized; for neuromorphic computing, these are quadratic models that have lowest values (energy) for good solutions to the problems they represent.
+[Objective](https://github.com/dynexcoin/DynexSDK/wiki/Workflow:-Formulation-and-Sampling#1-objective-functions) (cost) functions are mathematical expressions of the problem to be optimized; for neuromorphic computing, these are quadratic models that have lowest values (energy) for good solutions to the problems they represent.
 
 ## 2. Find good solutions by sampling
 
