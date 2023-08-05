@@ -18,7 +18,7 @@ model = dynex.BQM(bqm);
 
 ## Constraint Quadratic Model
 
-Given a constraint quadratic model bqm:
+Given a constraint quadratic model cqm:
 
 ```
 num_widget_a = dimod.Integer('num_widget_a', upper_bound=7)
