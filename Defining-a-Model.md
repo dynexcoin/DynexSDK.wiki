@@ -15,7 +15,7 @@ bqm = dimod.BinaryQuadraticModel({'x1': 1.0, 'x2': -1.5, 'x3': 2.0},
 The model can be defined with:
 
 ```
-model = dynex.BQM(bqm);
+model = dynex.BQM(bqm)
 ```
 
 ## Constraint Quadratic Model
@@ -35,7 +35,22 @@ cqm.add_constraint(num_widget_a + num_widget_b <= 5, label='total widgets')
 The model can be defined with:
 
 ```
-model = dynex.CQM(cqm);
+model = dynex.CQM(cqm)
+```
+
+## Quadratic Unconstrained Binary Optimization (QUBO) Model
+
+Given a generic QUBO model Q:
+
+```
+Q = {(0, 0): -1, (1, 1): -1, (0, 1): 2}
+```
+
+The model can be defined with:
+
+```
+bqm = dimod.BinaryQuadraticModel.from_qubo(Q, offset = 0.0)
+model = dynex.BQM(bqm)
 ```
 
 ## SAT Model
