@@ -16,7 +16,7 @@ To express a problem for the Dynex Platform in a form that enables solution by m
 
 # Quadratic Models
 
-To express your problem as an objective function and submit to the Dynex Platform for solution, you typically use one of the quadratic models provided by [Ocean software](https://docs.ocean.dwavesys.com/en/stable/index.html):
+To express your problem as an objective function and submit to the Dynex Platform for solution, you typically use one of the quadratic models provided by [dimod](https://github.com/dwavesystems/dimod) or [PyQUBO](https://pyqubo.readthedocs.io/en/latest/):
 
 - [Binary Quadratic Models](https://docs.ocean.dwavesys.com/en/stable/concepts/bqm.html#bqm-sdk) are unconstrained and have binary variables. BQMs are typically used for applications that optimize over decisions that could either be true (or yes) or false (no); for example, should an antenna transmit, or did a network node experience failure?
 
