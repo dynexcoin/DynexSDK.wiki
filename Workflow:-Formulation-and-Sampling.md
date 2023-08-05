@@ -45,6 +45,8 @@ PyQUBO allows you to create QUBOs or Ising models from flexible mathematical exp
 ### Dynex PyTorch Integration
 Neuromorphic Dynex Chips can be used as Torch Layers ("DNX layer") in any [PyTorch](https://pytorch.org/) NN model with the Dynex SDK. This provides Python programmers easy access to neuromorphic computing as it provides seamless integration for machine learning and Artificial Intelligence tasks. DNX layers can be used stand-alone and combined with classical Torch layers (hybrid machine learning models) or used for transfer learning concepts. As DNX layers can also be run in parallel, federated machine learning tasks can be performed on the Dynex platform.
 
+- [Dynex PyTorch Library](https://github.com/dynexcoin/DynexSDK/tree/main/dynex_pytorch)
+
 ### Dynex Scikit-learn Plugin
 The D-Wave quantum computer has been widely studied as a discrete optimization engine that accepts any problem formulated as quadratic unconstrained binary optimization (QUBO). In 2008, Google and D-Wave published a paper, [Training a Binary Classifier with the Quantum Adiabatic Algorithm](https://arxiv.org/pdf/0811.0416.pdf), which describes how the Qboost ensemble method makes binary classification amenable to quantum computing: the problem is formulated as a thresholded linear superposition of a set of weak classifiers and the D-Wave quantum computer is used to optimize the weights in a learning process that strives to minimize the training error and number of weak classifiers. The Dynex Scikit-Learn plugin provides this QBoost algorithm to use the Dynex Neuromorphic Platform.
 
