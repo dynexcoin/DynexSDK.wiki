@@ -18,6 +18,12 @@ The model can be defined with:
 model = dynex.BQM(bqm)
 ```
 
+Returns:
+
+![output](https://github.com/dynexcoin/DynexSDK/blob/main/img/modeldef.png)
+
+This shows us that the model has been successfully assigned and converted to QUBO, which is the default input definition for the Ising/QUBO samplers running on the Dynex Platform. We also get information about the precision of the model (if the precision is not fitting in fp64, it is recommended to increase / change the factors of the model) and the constant offset (Constant energy offset associated with the model) of our [binary quadratic model](https://docs.ocean.dwavesys.com/en/stable/docs_dimod/reference/models.html#bqm-class), all of which is determined automatically by the class.
+
 ## Constraint Quadratic Model
 
 Dimod's [dimod.ConstrainedQuadraticModel](https://docs.ocean.dwavesys.com/en/stable/docs_dimod/reference/models.html#dimod.ConstrainedQuadraticModel) (CQM) contains linear and quadratic biases for problems formulated as constrained quadratic models as well as additional information such as variable labels, offsets, and equality and inequality constraints.
@@ -38,6 +44,12 @@ The model can be defined with:
 model = dynex.CQM(cqm)
 ```
 
+Returns:
+
+![output](https://github.com/dynexcoin/DynexSDK/blob/main/img/modeldef.png)
+
+This shows us that the model has been successfully assigned and converted to QUBO, which is the default input definition for the Ising/QUBO samplers running on the Dynex Platform. We also get information about the precision of the model (if the precision is not fitting in fp64, it is recommended to increase / change the factors of the model) and the constant offset (Constant energy offset associated with the model) of our [binary quadratic model](https://docs.ocean.dwavesys.com/en/stable/docs_dimod/reference/models.html#bqm-class), all of which is determined automatically by the class.
+
 ## Quadratic Unconstrained Binary Optimization (QUBO) Model
 
 Quadratic unconstrained binary optimization (QUBO), also known as unconstrained binary quadratic programming (UBQP), is a combinatorial optimization problem with a wide range of applications from finance and economics to machine learning.
@@ -55,6 +67,12 @@ bqm = dimod.BinaryQuadraticModel.from_qubo(Q, offset = 0.0)
 model = dynex.BQM(bqm)
 ```
 
+Returns:
+
+![output](https://github.com/dynexcoin/DynexSDK/blob/main/img/modeldef.png)
+
+This shows us that the model has been successfully assigned and converted to QUBO, which is the default input definition for the Ising/QUBO samplers running on the Dynex Platform. We also get information about the precision of the model (if the precision is not fitting in fp64, it is recommended to increase / change the factors of the model) and the constant offset (Constant energy offset associated with the model) of our [binary quadratic model](https://docs.ocean.dwavesys.com/en/stable/docs_dimod/reference/models.html#bqm-class), all of which is determined automatically by the class.
+
 ## SAT Model
 
 Given clauses of a SAT problem:
@@ -71,3 +89,5 @@ The model can be defined with:
 ```
 model =  dynex.SAT(clauses)
 ```
+
+For SAT models, no output is being generated as the Dynex Platform supports SAT and MAXSAT problems natively.
