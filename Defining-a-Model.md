@@ -20,7 +20,11 @@ model = dynex.BQM(bqm)
 
 Returns:
 
-![output](https://github.com/dynexcoin/DynexSDK/blob/main/img/modeldef.png)
+```
+[DYNEX] MODEL CONVERTED TO QUBO
+[DYNEX] PRECISION SET TO 0.0001
+[DYNEX] QUBO: Constant offset of the binary quadratic model: 0.0
+```
 
 This shows us that the model has been successfully assigned and converted to QUBO, which is the default input definition for the Ising/QUBO samplers running on the Dynex Platform. We also get information about the precision of the model (if the precision is not fitting in fp64, it is recommended to increase / change the factors of the model) and the constant offset (Constant energy offset associated with the model) of our [binary quadratic model](https://docs.ocean.dwavesys.com/en/stable/docs_dimod/reference/models.html#bqm-class), all of which is determined automatically by the class.
 
@@ -46,7 +50,11 @@ model = dynex.CQM(cqm)
 
 Returns:
 
-![output](https://github.com/dynexcoin/DynexSDK/blob/main/img/modeldef.png)
+```
+[DYNEX] MODEL CONVERTED TO QUBO
+[DYNEX] PRECISION SET TO 0.0001
+[DYNEX] QUBO: Constant offset of the binary quadratic model: 0.0
+```
 
 This shows us that the model has been successfully assigned and converted to QUBO, which is the default input definition for the Ising/QUBO samplers running on the Dynex Platform. We also get information about the precision of the model (if the precision is not fitting in fp64, it is recommended to increase / change the factors of the model) and the constant offset (Constant energy offset associated with the model) of our [binary quadratic model](https://docs.ocean.dwavesys.com/en/stable/docs_dimod/reference/models.html#bqm-class), all of which is determined automatically by the class.
 
@@ -69,7 +77,11 @@ model = dynex.BQM(bqm)
 
 Returns:
 
-![output](https://github.com/dynexcoin/DynexSDK/blob/main/img/modeldef.png)
+```
+[DYNEX] MODEL CONVERTED TO QUBO
+[DYNEX] PRECISION SET TO 0.0001
+[DYNEX] QUBO: Constant offset of the binary quadratic model: 0.0
+```
 
 This shows us that the model has been successfully assigned and converted to QUBO, which is the default input definition for the Ising/QUBO samplers running on the Dynex Platform. We also get information about the precision of the model (if the precision is not fitting in fp64, it is recommended to increase / change the factors of the model) and the constant offset (Constant energy offset associated with the model) of our [binary quadratic model](https://docs.ocean.dwavesys.com/en/stable/docs_dimod/reference/models.html#bqm-class), all of which is determined automatically by the class.
 
