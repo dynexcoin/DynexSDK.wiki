@@ -83,8 +83,36 @@ bqm = dimod.BinaryQuadraticModel.from_qubo(Q, offset)
 
 # sample on Dynex:
 model = dynex.BQM(bqm);
-sampler = dynex.DynexSampler(model,  mainnet=False);
+sampler = dynex.DynexSampler(model,  mainnet=False, description='Dynex SDK test');
 sampleset = sampler.sample(num_reads=10000, annealing_time = 1000, debugging=False);
 print('Result:',sampler.dimod_assignments)
+```
+
+Which generates the following output:
+
+```
+[DYNEX] MODEL CONVERTED TO QUBO
+[DYNEX] PRECISION SET TO 0.001
+[DYNEX] QUBO: Constant offset of the binary quadratic model: 45.0
+[DYNEX] SAMPLER INITIALISED
+[DYNEX|TESTNET] *** WAITING FOR READS ***
+╭────────────┬───────────┬───────────┬─────────┬───────┬─────────┬───────┬─────┬──────────┬───────────╮
+│   DYNEXJOB │   ELAPSED │   WORKERS │   CHIPS │     ✔ │   STEPS │   LOC │   ✔ │   ENERGY │         ✔ │
+├────────────┼───────────┼───────────┼─────────┼───────┼─────────┼───────┼─────┼──────────┼───────────┤
+│         -1 │      0.00 │         1 │       0 │ 10000 │    1000 │     0 │  14 │        0 │ 290466.00 │
+╰────────────┴───────────┴───────────┴─────────┴───────┴─────────┴───────┴─────┴──────────┴───────────╯
+
+╭────────────┬───────────┬───────────┬─────────┬───────┬─────────┬───────┬─────┬──────────┬───────────╮
+│   DYNEXJOB │   ELAPSED │   WORKERS │   CHIPS │     ✔ │   STEPS │   LOC │   ✔ │   ENERGY │         ✔ │
+├────────────┼───────────┼───────────┼─────────┼───────┼─────────┼───────┼─────┼──────────┼───────────┤
+│         -1 │      0.00 │         1 │       0 │ 10000 │    1000 │     0 │  14 │        0 │ 290466.00 │
+╰────────────┴───────────┴───────────┴─────────┴───────┴─────────┴───────┴─────┴──────────┴───────────╯
+
+[DYNEX] FINISHED READ AFTER 0.00 SECONDS
+[DYNEX] PARSING 1 VOLTAGE ASSIGNMENT FILES...
+[DYNEX] SAMPLESET LOADED
+Result:    0  1  2  3  4  5  6  7  8  9 10 11 12 13 14   energy num_oc.
+0  0  0  1  0  0  0  1  0  1  0  0  0  0  0  0 7.845689       1
+['BINARY', 1 rows, 1 samples, 15 variables]
 ```
 
