@@ -112,3 +112,5 @@ Sampler:7 finished
 0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0   45.0       1
 ['BINARY', 1 rows, 1 samples, 15 variables]
 ```
+
+![parallel sampling](https://github.com/dynexcoin/DynexSDK/blob/main/img/parallelsampling.png)
