@@ -116,6 +116,70 @@ Result:    0  1  2  3  4  5  6  7  8  9 10 11 12 13 14   energy num_oc.
 ['BINARY', 1 rows, 1 samples, 15 variables]
 ```
 
+### Sampling on the Dynex Platform (mainnet)
+
+The following example creates a simple problem and samples it locally using the Dynex Platform:
+
+```
+import dynex
+import dimod
+from pyqubo import Array
+
+# Define the QUBO problem:
+N = 15
+K = 3
+numbers = [4.8097315016016315, 4.325157567810298, 2.9877429101815127,
+           3.199880179616316, 0.5787939511978596, 1.2520928214246918,
+           2.262867466401502, 1.2300003067401255, 2.1601079352817925,
+           3.63753899583021, 4.598232793833491, 2.6215815162575646,
+           3.4227134835783364, 0.28254151584552023, 4.2548151473817075]
+
+q = Array.create('q', N, 'BINARY')
+H = sum(numbers[i] * q[i] for i in range(N)) + 5.0 * (sum(q) - K)**2
+model = H.compile()
+Q, offset = model.to_qubo(index_label=True)
+
+# BQM from QUBO:
+bqm = dimod.BinaryQuadraticModel.from_qubo(Q, offset)
+
+# sample on Dynex:
+model = dynex.BQM(bqm);
+sampler = dynex.DynexSampler(model,  mainnet=True, description='Dynex SDK test');
+sampleset = sampler.sample(num_reads=10000, annealing_time = 1000, debugging=False);
+print('Result:',sampler.dimod_assignments)
+
+```
+
+Which generates the following output:
+
+```
+╭────────────┬───────────┬───────────┬─────────┬───────┬─────────┬───────┬─────┬───────────┬───────────╮
+│   DYNEXJOB │   ELAPSED │   WORKERS │   CHIPS │     ✔ │   STEPS │   LOC │   ✔ │    ENERGY │         ✔ │
+├────────────┼───────────┼───────────┼─────────┼───────┼─────────┼───────┼─────┼───────────┼───────────┤
+│       3628 │      0.10 │         2 │   39952 │ 19984 │    1000 │    14 │  14 │ 290466.00 │ 290466.00 │
+╰────────────┴───────────┴───────────┴─────────┴───────┴─────────┴───────┴─────┴───────────┴───────────╯
+╭──────────┬───────────────┬─────────┬───────┬───────────┬───────────┬───────────────┬──────────╮
+│   WORKER │       VERSION │   CHIPS │   LOC │    ENERGY │   RUNTIME │   LAST UPDATE │   STATUS │
+├──────────┼───────────────┼─────────┼───────┼───────────┼───────────┼───────────────┼──────────┤
+│ 97931927 │ 2.3.0.OZM.122 │    9984 │    14 │ 290466.00 │  0.07 min │     5.00s ago │  STOPPED │
+├──────────┼───────────────┼─────────┼───────┼───────────┼───────────┼───────────────┼──────────┤
+│ 97931931 │ 2.3.0.OZM.121 │    9984 │    14 │ 290466.00 │  0.02 min │     8.00s ago │  STOPPED │
+├──────────┼───────────────┼─────────┼───────┼───────────┼───────────┼───────────────┼──────────┤
+│ 97932007 │ 2.3.0.OZM.120 │   10000 │    14 │ 290466.00 │  0.02 min │     6.00s ago │  STOPPED │
+├──────────┼───────────────┼─────────┼───────┼───────────┼───────────┼───────────────┼──────────┤
+│ 97931969 │ 2.3.0.OZM.122 │    9984 │    14 │ 290466.00 │  0.05 min │     4.00s ago │  STOPPED │
+╰──────────┴───────────────┴─────────┴───────┴───────────┴───────────┴───────────────┴──────────╯
+[DYNEX] FINISHED READ AFTER 0.10 SECONDS
+[DYNEX] PARSING 2 VOLTAGE ASSIGNMENT FILES...
+progress: 100%
+2/2 [00:05<00:00, 2.17s/it]
+[DYNEX] SAMPLESET LOADED
+[DYNEX] MALLOB: JOB UPDATED: 3628 STATUS: 2
+Result:    0  1  2  3  4  5  6  7  8  9 10 11 12 13 14    energy num_oc.
+0  0  0  0  0  0  0  1  0  0  0  0  0  0  0  0 22.160108       1
+['BINARY', 1 rows, 1 samples, 15 variables] 
+```
+
 ### num_reads (Default: 32)
 
 To be consistent with parameters used on Quantum computers, the value num_reads defines the number states (output solutions) to read. Neuromorphic computations are being performed on the Dynex Platform by converting the Ising/QUBO problem into an individual circuit ("Dynex Chip") which is then being run on the contributing GPUs by ODE simulation. The parameter num_reads defines how many Dynex Chips will be utilised to find the lowest energy state of the problem. 
