@@ -30,3 +30,16 @@ sampler = dynex.DynexSampler(model, logging=False);
 ```
 
 Silences logging information.
+
+### mainnet (Default: True)
+
+Defines if you want to use the Dynex Platform for sampling or the local sampler. Especially during implementation and testing it is advisable to work with a local sampler before having large scale samples run on the Dynex Platform. Usage of the local sampler requires minimum one GPU on your local machine.
+
+```
+sampler = dynex.DynexSampler(model, mainnet=False);
+```
+
+Defines that the sampler will use the local GPU for sampling.
+
+### description
+
