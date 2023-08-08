@@ -5,7 +5,7 @@ In the previous section we learned how to [define a model](https://github.com/dy
 1. Define the Dynex sampler object
 2. Sample the model with the sampler
 
-## Define the Dynex Sampler Object
+## Defining the Dynex Sampler Object
 
 A Dynex sampler object is created with the following command:
 
@@ -36,10 +36,17 @@ Silences logging information.
 Defines if you want to use the Dynex Platform for sampling or the local sampler. Especially during implementation and testing it is advisable to work with a local sampler before having large scale samples run on the Dynex Platform. Usage of the local sampler requires minimum one GPU on your local machine.
 
 ```
-sampler = dynex.DynexSampler(model, mainnet=False);
+sampler = dynex.DynexSampler(model, mainnet=False)
 ```
 
 Defines that the sampler will use the local GPU for sampling.
 
-### description
+### description (Default: 'Dynex SDK Job')
 
+You can define an individual descriptor label which is also being shown on the Dynex job boards. 
+
+```
+sampler = dynex.DynexSampler(model, description='Dynex SDK test')
+``` 
+
+Will show sampled jobs on the Dynex job boards as "Dynex SDK test".
