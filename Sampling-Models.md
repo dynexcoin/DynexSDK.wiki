@@ -116,3 +116,11 @@ Result:    0  1  2  3  4  5  6  7  8  9 10 11 12 13 14   energy num_oc.
 ['BINARY', 1 rows, 1 samples, 15 variables]
 ```
 
+### num_reads (Default: 32)
+
+To be consistent with parameters used on Quantum computers, the value num_reads defines the number states (output solutions) to read. Neuromorphic computations are being performed on the Dynex Platform by converting the Ising/QUBO problem into an individual circuit ("Dynex Chip") which is then being run on the contributing GPUs by ODE simulation. The parameter num_reads defines how many Dynex Chips will be utilised to find the lowest energy state of the problem. 
+
+
+### annealing_time (Default: 10)
+
+The parameter 'annealing_time' defines the duration of the computing process in number of integration steps. Longer annealing_time values lead to longer computation times, but to lower energy states of the solutions. Samples are being read only after the number of integration steps has been reached. During the sampling process you can follow the progress (number of Dynex chips, energy levels and number of soft falsified clauses) in the Python console.
