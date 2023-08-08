@@ -269,7 +269,7 @@ The Ising/QUBO samplers of the Dynex platform are performing ODE integration wit
 
 This parameter is only applied when in local mode. It allows detailed logging from the local sampler.
 
-## Sampler object methods
+## Sampler Methods
 
 ### Sampler method: print()
 
