@@ -1,0 +1,1 @@
+As all samplings are performed decentralised on the Dynex Platform, it is also possible to sample models in parallel. Note that this is only possible with the sampling parameter set to 'mainnet=True' (default setting), local sampling does not support parallel sampling.
