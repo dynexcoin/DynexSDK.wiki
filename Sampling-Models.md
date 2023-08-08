@@ -231,7 +231,7 @@ Which results in:
 
 ### num_reads (Default: 32)
 
-To be consistent with parameters used on Quantum computers, the value num_reads defines the number states (output solutions) to read. Neuromorphic computations are being performed on the Dynex Platform by converting the Ising/QUBO problem into an individual circuit ("Dynex Chip") which is then being run on the contributing GPUs by ODE simulation. The parameter num_reads defines how many Dynex Chips will be utilised to find the lowest energy state of the problem. 
+To be consistent with parameters used on Quantum computers, the value num_reads defines the number states (output solutions) to read. Neuromorphic computations are being performed on the Dynex Platform by converting the Ising/QUBO problem into an individual circuit ("[Dynex Chip](https://dynexcoin.org/learn/dynex-neuromorphic-chip)") which is then being run on the contributing GPUs by [ODE integration](https://en.wikipedia.org/wiki/Numerical_methods_for_ordinary_differential_equations). The parameter num_reads defines how many Dynex Chips will be utilised to find the lowest energy state of the problem. 
 
 
 ### annealing_time (Default: 10)
