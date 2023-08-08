@@ -180,6 +180,55 @@ Result:    0  1  2  3  4  5  6  7  8  9 10 11 12 13 14    energy num_oc.
 ['BINARY', 1 rows, 1 samples, 15 variables] 
 ```
 
+## Sampling Result
+
+The sampler object returns a 'sampleset' class containing the solutions (voltages) read from the Dynex chips:
+
+```
+sampleset[-1]
+```
+
+Contains the voltages of the sample with the lowest energy:
+
+```
+{'sample': ['-1',
+  '-0.09727056681390779',
+  '-1',
+  '-1',
+  '-0.8628997221551005',
+  '-0.6240825434795712',
+  '-1',
+  '-0.2655857600357371',
+  '-0.7518213702631444',
+  '-1',
+  '0.137284864939313',
+  '-1',
+  '-0.9384532857499785',
+  '-0.3559451314366137',
+  '-0.659666768427957'],
+ 'chips': 19984,
+ 'steps': 1000,
+ 'falsified softs': 14,
+ 'energy': 290466.0}
+```
+
+To obtain a dimod compatible sampleset, the dictionary object can be read from the sampler object:
+
+```
+dimod_sampleset = sampler.dimod_assignments
+print(dimod_sampleset)
+```
+
+Which results in:
+
+```
+   0  1  2  3  4  5  6  7  8  9 10 11 12 13 14    energy num_oc.
+0  0  0  0  0  0  0  1  0  0  0  0  0  0  0  0 22.160108       1
+['BINARY', 1 rows, 1 samples, 15 variables]
+```
+
+## Sampling Parameters
+
 ### num_reads (Default: 32)
 
 To be consistent with parameters used on Quantum computers, the value num_reads defines the number states (output solutions) to read. Neuromorphic computations are being performed on the Dynex Platform by converting the Ising/QUBO problem into an individual circuit ("Dynex Chip") which is then being run on the contributing GPUs by ODE simulation. The parameter num_reads defines how many Dynex Chips will be utilised to find the lowest energy state of the problem. 
