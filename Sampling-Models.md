@@ -182,7 +182,7 @@ Result:    0  1  2  3  4  5  6  7  8  9 10 11 12 13 14    energy num_oc.
 
 ## Sampling Result
 
-The sampler object returns a 'sampleset' class containing the solutions (voltages) read from the Dynex chips:
+The sampler object returns a 'sampleset' class containing the solutions (voltages) read from the [Dynex chips](https://dynexcoin.org/learn/dynex-neuromorphic-chip):
 
 ```
 sampleset[-1]
