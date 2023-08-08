@@ -19,6 +19,7 @@ Introduces the Dynex SDK and provides references to usage information. The Dynex
 This guide details limitations on problem size, the range of time allowed for solving problems, etc and input arguments that enable you to configure execution.
 
 - [Defining a Model](https://github.com/dynexcoin/DynexSDK/wiki/Defining-a-Model)
+- [Sampling Models](https://github.com/dynexcoin/DynexSDK/wiki/Sampling-Models)
 
 # Problem-Solving Handbook
 Provides advanced guidance on using the Dynex Platform, in particular the Dynex SDK. It lists, explains, and demonstrates techniques of problem formulation and configuring parameters to optimize performance.
