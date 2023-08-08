@@ -254,3 +254,5 @@ The Ising/QUBO samplers of the Dynex platform are performing ODE integration wit
 - Value is double precision (fp64)
 
 ### debugging (Default: False)
+
+This parameter is only applied when in local mode. It allows detailed logging from the local sampler.
