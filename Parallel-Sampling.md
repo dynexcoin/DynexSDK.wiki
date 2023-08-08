@@ -49,4 +49,66 @@ for result in results:
     print(assignments);
 ```
 
-Note that this example samples the same model on all 8 parallel samplers for demonstration purposes. Usually one would use different models for each job.
+Note that this example samples the same model on all 8 parallel samplers for demonstration purposes. Usually one would use different models for each job. All parallel jobs are started on the Dynex Platform at the same time. It outputs:
+
+```
+[DYNEX] MODEL CONVERTED TO QUBO
+[DYNEX] PRECISION SET TO 0.001
+[DYNEX] QUBO: Constant offset of the binary quadratic model: 45.0
+Sampler:0 started
+Sampler:2 started
+Sampler:1 started
+Sampler:3 started
+Sampler:4 started
+Sampler:5 started
+Sampler:6 started
+Sampler:7 started
+progress: 100%
+2/2 [00:05<00:00, 2.18s/it]
+progress: 100%
+2/2 [00:05<00:00, 2.18s/it]
+Sampler:0 finished
+Sampler:1 finished
+progress: 100%
+2/2 [00:05<00:00, 2.19s/it]
+progress: 100%
+2/2 [00:05<00:00, 2.19s/it]
+Sampler:2 finished
+Sampler:4 finished
+progress: 100%
+2/2 [00:05<00:00, 2.17s/it]
+progress: 100%
+2/2 [00:05<00:00, 2.18s/it]
+Sampler:3 finished
+Sampler:5 finished
+progress: 100%
+2/2 [00:05<00:00, 2.18s/it]
+progress: 100%
+2/2 [00:05<00:00, 2.18s/it]
+Sampler:6 finished
+Sampler:7 finished
+   0  1  2  3  4  5  6  7  8  9 10 11 12 13 14    energy num_oc.
+0  0  0  0  0  0  0  0  0  1  0  0  0  0  0  0 22.262867       1
+['BINARY', 1 rows, 1 samples, 15 variables]
+   0  1  2  3  4  5  6  7  8  9 10 11 12 13 14     energy num_oc.
+0  1  1  1  1  1  1  1  1  1  1  1  1  1  1  0 641.814067       1
+['BINARY', 1 rows, 1 samples, 15 variables]
+   0  1  2  3  4  5  6  7  8  9 10 11 12 13 14   energy num_oc.
+0  0  0  1  0  0  0  1  0  1  0  0  0  0  0  0 7.845689       1
+['BINARY', 1 rows, 1 samples, 15 variables]
+   0  1  2  3  4  5  6  7  8  9 10 11 12 13 14    energy num_oc.
+0  0  0  1  0  0  0  0  0  1  0  0  0  0  0  0 10.685581       1
+['BINARY', 1 rows, 1 samples, 15 variables]
+   0  1  2  3  4  5  6  7  8  9 10 11 12 13 14    energy num_oc.
+0  0  0  0  0  0  0  1  0  0  0  0  0  0  0  0 22.160108       1
+['BINARY', 1 rows, 1 samples, 15 variables]
+   0  1  2  3  4  5  6  7  8  9 10 11 12 13 14    energy num_oc.
+0  1  0  0  0  0  0  1  0  0  0  0  0  0  0  0 11.414923       1
+['BINARY', 1 rows, 1 samples, 15 variables]
+   0  1  2  3  4  5  6  7  8  9 10 11 12 13 14    energy num_oc.
+0  0  0  0  0  0  0  1  0  0  0  0  0  0  0  0 22.160108       1
+['BINARY', 1 rows, 1 samples, 15 variables]
+   0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 energy num_oc.
+0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0   45.0       1
+['BINARY', 1 rows, 1 samples, 15 variables]
+```
