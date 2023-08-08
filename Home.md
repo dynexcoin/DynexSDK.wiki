@@ -20,6 +20,7 @@ This guide details limitations on problem size, the range of time allowed for so
 
 - [Defining a Model](https://github.com/dynexcoin/DynexSDK/wiki/Defining-a-Model)
 - [Sampling Models](https://github.com/dynexcoin/DynexSDK/wiki/Sampling-Models)
+- [Parallel Sampling](https://github.com/dynexcoin/DynexSDK/wiki/Parallel-Sampling)
 
 # Problem-Solving Handbook
 Provides advanced guidance on using the Dynex Platform, in particular the Dynex SDK. It lists, explains, and demonstrates techniques of problem formulation and configuring parameters to optimize performance.
