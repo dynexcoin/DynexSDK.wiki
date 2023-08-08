@@ -237,3 +237,17 @@ To be consistent with parameters used on Quantum computers, the value num_reads 
 ### annealing_time (Default: 10)
 
 The parameter 'annealing_time' defines the duration of the computing process in number of integration steps. Longer annealing_time values lead to longer computation times, but to lower energy states of the solutions. Samples are being read only after the number of integration steps has been reached. During the sampling process you can follow the progress (number of Dynex chips, energy levels and number of soft falsified clauses) in the Python console.
+
+### Alpha, Beta, Gamma, Delta, Epsilon, Zeta (Default: 0)
+
+The Ising/QUBO samplers of the Dynex platform are automatically finding the best values for the ODE integration's fixed parameters. The search space for these parameters can be limited to an upper bound which can be defined with these variables. For more details on the equations of motions of the Ising/QUBO sampling process, we refer to the latest DynexSolve white paper.
+
+- Values are double precision (fp64) in range [0..1]  
+
+### minimum_stepsize (Default: 0.00000006)
+
+The Ising/QUBO samplers of the Dynex platform are performing ODE integration with an adaptive stepsize model, determining the optimal step of each [forward Euler](https://en.wikipedia.org/wiki/Euler_method) integration step. The minimum_stepsize parameter defines the lowest step being taken in consideration. Depending on the problem to be computed, sometimes it is not necessary to perform adaptive steps with such precision. In this case, the minumum_stepsize can be defined individually.
+
+- Value is double precision (fp64)
+
+### debugging (Default: False)
