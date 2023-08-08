@@ -53,4 +53,38 @@ Will show sampled jobs on the Dynex job boards as "Dynex SDK test".
 
 ## Sampling with the Sampler
 
-asd
+With the sampler object being defined, we can start the sampling process. Depending on the configuration of your sampler, the sampling can be performed locally on the local GPU or on the Dynex Platform.
+
+### Local Sampling
+
+The following example creates a simple problem and samples it locally using the local GPU:
+
+```
+import dynex
+import dimod
+from pyqubo import Array
+
+# Define the QUBO problem:
+N = 15
+K = 3
+numbers = [4.8097315016016315, 4.325157567810298, 2.9877429101815127,
+           3.199880179616316, 0.5787939511978596, 1.2520928214246918,
+           2.262867466401502, 1.2300003067401255, 2.1601079352817925,
+           3.63753899583021, 4.598232793833491, 2.6215815162575646,
+           3.4227134835783364, 0.28254151584552023, 4.2548151473817075]
+
+q = Array.create('q', N, 'BINARY')
+H = sum(numbers[i] * q[i] for i in range(N)) + 5.0 * (sum(q) - K)**2
+model = H.compile()
+Q, offset = model.to_qubo(index_label=True)
+
+# BQM from QUBO:
+bqm = dimod.BinaryQuadraticModel.from_qubo(Q, offset)
+
+# sample on Dynex:
+model = dynex.BQM(bqm);
+sampler = dynex.DynexSampler(model,  mainnet=False);
+sampleset = sampler.sample(num_reads=10000, annealing_time = 1000, debugging=False);
+print('Result:',sampler.dimod_assignments)
+```
+
