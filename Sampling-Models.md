@@ -3,7 +3,7 @@
 In the previous section we learned how to [define a model](https://github.com/dynexcoin/DynexSDK/wiki/Defining-a-Model) for the Dynex sampler.  To sample models, we need to 
 
 1. [Define the Dynex sampler object](https://github.com/dynexcoin/DynexSDK/wiki/Sampling-Models#defining-the-dynex-sampler-object)
-2. Sample the model with the sampler
+2. [Sample the model with the sampler](https://github.com/dynexcoin/DynexSDK/wiki/Sampling-Models#sampling-with-the-sampler)
 
 ## Defining the Dynex Sampler Object
 
