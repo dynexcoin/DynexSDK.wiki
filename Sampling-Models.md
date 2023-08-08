@@ -13,7 +13,7 @@ A Dynex sampler object is created with the following command:
 sampler = dynex.DynexSampler(model)
 ```
 
-which returns
+which returns a sampler object and outputs
 
 ```
 [DYNEX] SAMPLER INITIALISED
