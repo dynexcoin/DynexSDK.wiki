@@ -25,7 +25,7 @@ This guide details limitations on problem size, the range of time allowed for so
 # Problem-Solving Handbook
 Provides advanced guidance on using the Dynex Platform, in particular the Dynex SDK. It lists, explains, and demonstrates techniques of problem formulation and configuring parameters to optimize performance.
 
-[Advanced Examples](https://github.com/dynexcoin/DynexSDK/wiki/Advanced-Examples)
+- [Advanced Examples](https://github.com/dynexcoin/DynexSDK/wiki/Advanced-Examples)
 
 # Neuromorphic Machine Learning
 Demonstrates various examples of neuromorphic enhanced Machine Learning techniques, for example Quantum-Boltzmann-Machines (QRBMs), Quantum-Support-Vector-Machines (QSVM) or feature optimisation with QBoost.
