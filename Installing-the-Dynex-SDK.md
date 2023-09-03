@@ -48,7 +48,7 @@ You will need a publicly with HTTP GET reachable FTP server where your computati
 6. The Dynex Sampler is collecting assignments from [FTP_SOLUTION_FILES]
 7. Once all requested num_reads have been collected, the computing job is finished
 
-Example:
+Example ```dynex.ini```:
 
 ```
 [DIRECTORIES]
