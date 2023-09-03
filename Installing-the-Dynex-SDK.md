@@ -12,7 +12,7 @@ The Dynex SDK can be installed with
 pip install dynexsdk
 ```
 
-You will also need to place the configuration file in the same folder where you are running your python programs. Please generate the file ```dynex.ini``` and update the values with the information provided:
+In your welcome message, you will receive your API_ENDPOINT, API_KEY and API_SECRET. You need to create and place the configuration file ```dynex.ini``` in the same folder where you are going to run your python programs. Please generate the file ```dynex.ini``` and update the values with the information provided:
 
 ```
 [DYNEX]
