@@ -12,7 +12,7 @@ The Dynex SDK can be installed with
 pip install dynexsdk
 ```
 
-In your welcome message, you will receive your API_ENDPOINT, API_KEY and API_SECRET. You need to create and place the configuration file ```dynex.ini``` in the same folder where you are going to run your python programs. Please generate the file ```dynex.ini``` and update the values with the information provided:
+In your welcome message, you will receive your API_ENDPOINT, API_KEY and API_SECRET. You need to (i) create a ```tmp``` folder where your Dynex SDK will store and collect temporary files, and (ii) create and place the configuration file ```dynex.ini``` in the same folder where you are going to run your python programs. Please generate the file ```dynex.ini``` and update the values with the information provided:
 
 ```
 [DYNEX]
@@ -47,6 +47,27 @@ You will need a publicly with HTTP GET reachable FTP server where your computati
 5. Once workers complete their computations, samples are being uploaded to [FTP_SOLUTION_FILES]
 6. The Dynex Sampler is collecting assignments from [FTP_SOLUTION_FILES]
 7. Once all requested num_reads have been collected, the computing job is finished
+
+Example:
+
+```
+[DIRECTORIES]
+tmp = tmp/
+tmp_full = /users/johndoe/dynex/tmp
+solverpath = testnet/
+
+[FTP_COMPUTING_FILES]
+ftp_hostname = ftp.yourserver.com
+ftp_username = user@yourserver.com
+ftp_password = **********
+ftp_path =
+downloadurl = https://files.yourserver.com/
+
+[FTP_SOLUTION_FILES]
+ftp_hostname = ftp://ftp.yourserver.com/
+ftp_username = user@yourserver.com
+ftp_password = **********
+```
 
 ## Verify and monitor the status your Dynex SDK
 
