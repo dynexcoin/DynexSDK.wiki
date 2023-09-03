@@ -9,7 +9,7 @@ You simply open the URL pointing to your Jupyter Lab environment which is pre-co
 The Dynex SDK can be installed with
 
 ```
-pip install dynexsdk
+pip install dynex
 ```
 
 In your welcome message, you will receive your API_ENDPOINT, API_KEY and API_SECRET. You need to (i) create a ```tmp``` folder where your Dynex SDK will store and collect temporary files, and (ii) create and place the configuration file ```dynex.ini``` in the same folder where you are going to run your python programs. Please generate the file ```dynex.ini``` and update the values with the information provided:
