@@ -47,3 +47,29 @@ You will need a publicly with HTTP GET reachable FTP server where your computati
 5. Once workers complete their computations, samples are being uploaded to [FTP_SOLUTION_FILES]
 6. The Dynex Sampler is collecting assignments from [FTP_SOLUTION_FILES]
 7. Once all requested num_reads have been collected, the computing job is finished
+
+## Verify and monitor the status your Dynex SDK
+
+You can verify and monitor the usage of your Dynex SDK by using the following command:
+
+```
+import dynex
+dynex.account_status()
+```
+
+This function verifies your API credentials and returns information about your limits and usage:
+
+```
+ACCOUNT: Dynex Devs
+API SUCCESSFULLY CONNECTED TO DYNEX
+-----------------------------------
+ACCOUNT LIMITS:
+MAXIMUM NUM_READS: 100,000
+MAXIMUM ANNEALING_TIME: 10,000
+MAXIMUM JOB DURATION: 60 MINUTES
+
+USAGE:
+TOTAL USAGE: 60,000,000 / 1,000,000,000 ( 6.0 %) NUM_READS x ANNEALING_TIME
+```
+
+Each account is being setup with a maximum amount of ```num_reads``` and ```annealing_time```. Based on your deposited balance, you also have a contingent of usage. If you exceed one of these limits, an error is thrown from the Dynex sampler.
