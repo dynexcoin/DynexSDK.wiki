@@ -1,16 +1,20 @@
 The Dynex SDK can either either be installed as a local package or used within a provided Jupyter Lab in the cloud:
 
-## Use the Dynex SDK in the hosted Jupyter Lab
+# Use the Dynex SDK in the hosted Jupyter Lab
 
 You simply open the URL pointing to your Jupyter Lab environment which is pre-configured for usage.
 
-## Install the Dynex SDK package locally:
+# Use the Dynex SDK package on your local machine
+
+## 1. Install the Dynex SDK package locally:
 
 The Dynex SDK can be installed with
 
 ```
 pip install dynex
 ```
+
+## 2. Configure dynex.ini
 
 In your welcome message, you will receive your API_ENDPOINT, API_KEY and API_SECRET. You need to (i) create a ```tmp``` folder where your Dynex SDK will store and collect temporary files, and (ii) create and place the configuration file ```dynex.ini``` in the same folder where you are going to run your python programs. Please generate the file ```dynex.ini``` and update the values with the information provided:
 
@@ -64,7 +68,30 @@ ftp_username = user@yourserver.com
 ftp_password = **********
 ```
 
-## Verify and monitor the status your Dynex SDK
+## 3. Verify correct dynex.ini settings
+
+You can verify if your dynex.ini settings are correct. The ```dynex.test()``` function performs a BMQ model generation, uploads it to the provided FTP endpoint, validates if workers can access computation files and verifies the connectivity to the solution FTP endpoint:
+
+```
+dynex.test()
+```
+
+All tests need to run successfully, otherwise you have to revise your configuration:
+
+```
+[DYNEX] TEST: dimod BQM construction...
+[DYNEX] PASSED
+[DYNEX] TEST: Dynex Sampler object...
+[DYNEX] TEST: upload computing file...
+[DYNEX] PASSED
+[DYNEX] TEST: retreiving samples...
+[DYNEX] PASSED
+[DYNEX] TEST: worker access to computing files
+[DYNEX] PASSED
+[DYNEX] TEST RESULT: ALL TESTS PASSED
+```
+
+## 4. Verify API keys and monitor the status of your account
 
 You can verify and monitor the usage of your Dynex SDK by using the following command:
 
@@ -89,3 +116,5 @@ TOTAL USAGE: 60,000,000 / 1,000,000,000 ( 6.0 %) NUM_READS x ANNEALING_TIME
 ```
 
 Each account is being setup with a maximum amount of ```num_reads``` and ```annealing_time```. Based on your deposited balance, you also have a contingent of usage. If you exceed one of these limits, an error is thrown from the Dynex sampler.
+
+You are ready to use the Dynex SDK to compute on the Dynex Platform
