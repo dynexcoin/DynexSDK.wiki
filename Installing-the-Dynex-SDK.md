@@ -16,7 +16,7 @@ pip install dynex
 
 ## 2. Configure dynex.ini
 
-In your welcome message, you will receive your API_ENDPOINT, API_KEY and API_SECRET. You need to (i) create a ```tmp``` folder where your Dynex SDK will store and collect temporary files, and (ii) create and place the configuration file ```dynex.ini``` in the same folder where you are going to run your python programs. Please generate the file ```dynex.ini``` and update the values with the information provided:
+In your welcome message, you will receive your ```API_ENDPOINT```, ```API_KEY``` and ```API_SECRET```. Please create and place the configuration file ```dynex.ini``` in the same folder where you are going to run your python programs. Please generate the file ```dynex.ini``` and update the values with the information provided:
 
 ```
 [DYNEX]
