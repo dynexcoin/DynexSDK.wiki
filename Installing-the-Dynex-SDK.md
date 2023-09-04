@@ -2,7 +2,7 @@ The Dynex SDK can either either be installed as a local package or used within a
 
 # Use the Dynex SDK in the hosted Jupyter Lab
 
-You simply open the URL pointing to your Jupyter Lab environment which is pre-configured for usage.
+You simply open the URL pointing to your Jupyter Lab environment which is already pre-configured with your account details.
 
 # Use the Dynex SDK package on your local machine
 
