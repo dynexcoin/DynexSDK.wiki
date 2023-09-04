@@ -20,11 +20,6 @@ API_ENDPOINT = <YOUR API ENDPOINT>
 API_KEY = <YOUR API KEY>
 API_SECRET = <YOUR API SECRET>
 
-[DIRECTORIES]
-tmp = <SUB DIRECTORY TO TMP>
-tmp_full = <FULL PATH TO TMP DIRECTORY>
-solverpath = <PATH TO LOCAL ENGINE>
-
 [FTP_COMPUTING_FILES]
 ftp_hostname = <YOUR COMPUTING FILE UPLOAD FTP HOSTNAME>
 ftp_username = <YOUR FTP UPLOAD USER>
@@ -51,10 +46,10 @@ You will need a publicly with HTTP GET reachable FTP server where your computati
 Example ```dynex.ini```:
 
 ```
-[DIRECTORIES]
-tmp = tmp/
-tmp_full = /users/johndoe/dynex/tmp
-solverpath = testnet/
+[DYNEX]
+API_ENDPOINT = <YOUR API ENDPOINT>
+API_KEY = <YOUR API KEY>
+API_SECRET = <YOUR API SECRET>
 
 [FTP_COMPUTING_FILES]
 ftp_hostname = ftp.yourserver.com
