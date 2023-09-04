@@ -41,8 +41,8 @@ Your computing data will be handled on your environment on your FTP server. You 
 
 1. Create a python program for your requirement
 2. The Dynex Sampler is being invoked on the mainnet
-3. For sampling, The computation file is being uploaded to [FTP_COMPUTING_FILES][ftp_host ..]
-4. Workers need to be able to download the computation files from [FTP_COMPUTING_FILES][downloadurl]
+3. For sampling, the computation file is being uploaded to [FTP_COMPUTING_FILES][ftp_host]
+4. Workers download the computation files from [FTP_COMPUTING_FILES][downloadurl] with HTTP GET
 5. Once workers complete their computations, samples are being uploaded to [FTP_SOLUTION_FILES]
 6. The Dynex Sampler is collecting assignments from [FTP_SOLUTION_FILES]
 7. Once all requested num_reads have been collected, the computing job is finished
