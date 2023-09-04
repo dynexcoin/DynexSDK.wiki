@@ -63,7 +63,7 @@ ftp_path =
 downloadurl = https://files.yourserver.com/
 
 [FTP_SOLUTION_FILES]
-ftp_hostname = ftp://ftp.yourserver.com/
+ftp_hostname = ftp.yourserver.com
 ftp_username = user@yourserver.com
 ftp_password = **********
 ```
@@ -85,6 +85,8 @@ All tests need to run successfully, otherwise you have to revise your configurat
 [DYNEX] TEST: Dynex Sampler object...
 [DYNEX] PASSED
 [DYNEX] TEST: upload computing file...
+[DYNEX] PASSED
+[DYNEX] TEST: submitting sampling assignment file...
 [DYNEX] PASSED
 [DYNEX] TEST: retrieving samples...
 [DYNEX] PASSED
