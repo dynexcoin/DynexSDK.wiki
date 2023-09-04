@@ -37,7 +37,7 @@ ftp_username = <USERNAME>
 ftp_password = <PASSWORD>
 ```
 
-Your computing data will be handled on your environment on your FTP server. You will need a (also publicly with HTTP GET reachable) FTP server where your computation files are being hosted and samples are being collected from the Dynex platform. The process of a computation and the transfer of files works as followed:
+Your computing data will be handled on your environment on your FTP server. You will need a (also publicly with HTTP GET reachable) FTP server where your computation files are being hosted and samples are being collected from the Dynex platform. It is possible to define two separate FTP servers with different access permissions. The process of a computation and the transfer of files works as followed:
 
 1. Create a python program for your requirement
 2. The Dynex Sampler is being invoked on the mainnet
