@@ -68,7 +68,7 @@ ftp_username = user@yourserver.com
 ftp_password = **********
 ```
 
-## 3. Verify correct dynex.ini settings
+## 3. Verify dynex.ini settings
 
 You can verify if your dynex.ini settings are correct. The ```dynex.test()``` function performs a BMQ model generation, uploads it to the provided FTP endpoint, validates if workers can access computation files and verifies the connectivity to the solution FTP endpoint:
 
