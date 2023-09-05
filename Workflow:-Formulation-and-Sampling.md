@@ -1,6 +1,6 @@
 This section provides a high-level description of how you solve problems using the Dynex Neuromorphic Computing Platform.
 
-The two main steps of solving problems using quantum computers are:
+The two main steps of solving problems using neuromorphic computing are:
 
 ## 1. Formulate your problem as an objective function
 
