@@ -2,7 +2,7 @@ Below a list of 112 optimization problems and a reference to the QUBO formulatio
 
 This is by no means the definite list of all QUBO formulations out there. This list will grow over time.
 
-For 20 of these problems the QUBO formulation is implemented using Python (including unittests) in the&#xA0;<a href="https://blog.xa0.de/post/QUBO-NN%20---%20Reverse-Engineering-QUBO-matrices/"><span class="s1">QUBO-NN</span></a>&#xA0;project. The Github can be found&#xA0;<a href="https://github.com/instance01/qubo-nn"><span class="s1">here</span></a>.
+For 20 of these problems the QUBO formulation is implemented using Python (including unittests) in the QUBO-NN project. The Github can be found [here](https://github.com/dynexcoin/qubo-nn).
 
 
 Problem | QUBO formulation
