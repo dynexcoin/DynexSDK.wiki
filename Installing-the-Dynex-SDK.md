@@ -68,9 +68,9 @@ ftp_username = user@yourserver.com
 ftp_password = **********
 ```
 
-## 3. Verify dynex.ini settings
+## 3. Verify dynex.ini settings and enable the Dynex SDK
 
-You can verify if your dynex.ini settings are correct. The ```dynex.test()``` function performs a BMQ model generation, uploads it to the provided FTP endpoint, validates if workers can access computation files and verifies the connectivity to the solution FTP endpoint:
+To start sampling with the Dynex SDK, you need to perform a test to verify that your dynex.ini settings are correct. The command ```dynex.test()``` function performs a BMQ model generation, uploads it to the provided FTP endpoint, validates if workers can access computation files and verifies the connectivity to the solution FTP endpoint:
 
 ```
 import dynex
