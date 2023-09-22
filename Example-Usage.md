@@ -41,5 +41,7 @@ progress: 100%
 Result:
 
 ```
-[{'sample': ['1', '0.43454743514244665'], 'chips': 32, 'steps': 100, 'falsified softs': 1, 'energy': 10000.0}, {'sample': ['1', '0.43454743514244665'], 'chips': 32, 'steps': 100, 'falsified softs': 1, 'energy': 10000.0}]
+   0  1 energy num_oc.
+0  0  1   -1.0       1
+['BINARY', 1 rows, 1 samples, 2 variables]
 ``` 
