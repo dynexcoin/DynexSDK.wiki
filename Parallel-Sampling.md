@@ -18,7 +18,7 @@ def parallelsampler(q,x, model):
     sampler = dynex.DynexSampler(model,  mainnet=True, logging=False, description='SDK Parallel Job');
     sampleset = sampler.sample(num_reads=10000, annealing_time = 1000, debugging=False);
     print('Sampler:' + str(x) + ' finished');
-    q.put(sampler.dimod_assignments);
+    q.put(sampleset);
     return
 ```
 
