@@ -85,7 +85,7 @@ bqm = dimod.BinaryQuadraticModel.from_qubo(Q, offset)
 model = dynex.BQM(bqm);
 sampler = dynex.DynexSampler(model,  mainnet=False, description='Dynex SDK test');
 sampleset = sampler.sample(num_reads=10000, annealing_time = 1000, debugging=False);
-print('Result:',sampler.dimod_assignments)
+print('Result:',sampleset)
 ```
 
 Which generates the following output:
@@ -146,7 +146,7 @@ bqm = dimod.BinaryQuadraticModel.from_qubo(Q, offset)
 model = dynex.BQM(bqm);
 sampler = dynex.DynexSampler(model,  mainnet=True, description='Dynex SDK test');
 sampleset = sampler.sample(num_reads=10000, annealing_time = 1000, debugging=False);
-print('Result:',sampler.dimod_assignments)
+print('Result:',sampleset)
 
 ```
 
@@ -224,19 +224,17 @@ Which results to:
 {0: 0, 2: 0, 10: 0, 13: 0, 14: 0, 3: 0, 1: 0, 8: 0, 4: 0, 9: 0, 6: 1, 7: 0, 12: 0, 5: 0, 11: 0}
 ```
 
-To obtain a dimod compatible sampleset, the dictionary object can be read from the sampler object:
+To obtain a raw sampleset, the dictionary object can be read from the sampler object:
 
 ```
-dimod_sampleset = sampler.dimod_assignments
-print(dimod_sampleset)
+sampleset = sampler.sampleset
+print(sampleset)
 ```
 
 Which results in:
 
 ```
-   0  1  2  3  4  5  6  7  8  9 10 11 12 13 14    energy num_oc.
-0  0  0  0  0  0  0  1  0  0  0  0  0  0  0  0 22.160108       1
-['BINARY', 1 rows, 1 samples, 15 variables]
+[{'sample': ['-1', '-1', '1', '-1', '-1', '-1', '1', '-1', '-1', '-1', '-1', '0.917149', '-1', '-1', '-1'], 'chips': 10000, 'steps': 1000, 'falsified softs': 12, 'energy': 290466.0}, {'sample': ['-1', '-1', '1', '-1', '-1', '-1', '1', '-1', '-1', '-1', '-1', '0.917149', '-1', '-1', '-1'], 'chips': 10000, 'steps': 1000, 'falsified softs': 12, 'energy': 290466.0}]
 ```
 
 ## Sampling Parameters
@@ -313,19 +311,4 @@ Which results to a dict of the selected sample of sampleset:
 {0: 0, 2: 0, 10: 0, 13: 0, 14: 0, 3: 0, 1: 0, 8: 0, 4: 0, 9: 0, 6: 1, 7: 0, 12: 0, 5: 0, 11: 0}
 ```
 
-### Sampler method: read_and_parse()
 
-Samples are being retrieved as assignment files from the different Ising/QUBO samplers in the network. To recreate the assignments from these files, run:
-
-```
-sampleset = sampler.read_and_parse()
-```
-
-Which returns the reconstructed sampleset based on the files available without running a sampling process again.
-
-```
-[DYNEX] PARSING 2 VOLTAGE ASSIGNMENT FILES...
-progress: 100%
-2/2 [00:00<00:00, 9.03it/s]
-[DYNEX] SAMPLESET LOADED
-```
