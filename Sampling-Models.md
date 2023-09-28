@@ -215,7 +215,7 @@ Contains the voltages of the sample with the lowest energy:
 The voltage assignments with the lowest energy can obtained with:
 
 ```
-print(sampler.assignments)
+print(sampler.sampleset.assignments)
 ```
 
 Which results to:
@@ -250,6 +250,12 @@ To be consistent with parameters used on Quantum computers, the value num_reads 
 The parameter 'annealing_time' defines the duration of the computing process in number of integration steps. Longer annealing_time values lead to longer computation times, but to lower energy states of the solutions. Samples are being read only after the number of integration steps has been reached. During the sampling process you can follow the progress (number of Dynex chips, energy levels and number of soft falsified clauses) in the Python console.
 
 - Positive integer value > 0
+
+### clones (Default: 1)
+
+Defines the number of clones being used for sampling. Default value is 1 which means that no clones are being sampled. Especially when all requested num_reads will fit on one worker, it is desired to also retrieve the optimum ground states found from more than just one worker. The number of clones runs the sampler for n clones in parallel and aggregates the samples. This ensures a broader spectrum of retrieved samples. Please note, it the number of clones is set higher than the number of available threads on your local machine, then the number of clones processed in parallel is being processed in batches. Clone sampling is only available when sampling on the mainnet. 
+
+- Integer value in the range of [1,128]
 
 ### Alpha, Beta, Gamma, Delta, Epsilon, Zeta (Default: 0)
 
