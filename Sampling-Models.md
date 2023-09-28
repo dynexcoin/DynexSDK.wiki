@@ -105,7 +105,8 @@ Which generates the following output:
 
 [DYNEX] FINISHED READ AFTER 0.00 SECONDS
 [DYNEX] SAMPLESET READY
-Result:    0  1  2  3  4  5  6  7  8  9 10 11 12 13 14   energy num_oc.
+Result:
+   0  1  2  3  4  5  6  7  8  9 10 11 12 13 14   energy num_oc.
 0  0  0  1  0  0  0  1  0  1  0  0  0  0  0  0 7.845689       1
 ['BINARY', 1 rows, 1 samples, 15 variables]
 ```
@@ -167,7 +168,8 @@ Which generates the following output:
 [DYNEX] COMPUTING FILE 2c9d94f3233be134799e45ff8be57e5c.bin REMOVED
 [DYNEX] SAMPLESET READY
 [DYNEX] MALLOB: JOB UPDATED: 3628 STATUS: 2
-Result:    0  1  2  3  4  5  6  7  8  9 10 11 12 13 14    energy num_oc.
+Result:
+   0  1  2  3  4  5  6  7  8  9 10 11 12 13 14    energy num_oc.
 0  0  0  0  0  0  0  1  0  0  0  0  0  0  0  0 22.160108       1
 ['BINARY', 1 rows, 1 samples, 15 variables] 
 ```
