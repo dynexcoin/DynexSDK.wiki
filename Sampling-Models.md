@@ -109,8 +109,7 @@ Which generates the following output:
 ╰────────────┴───────────┴───────────┴─────────┴───────┴─────────┴───────┴─────┴──────────┴───────────╯
 
 [DYNEX] FINISHED READ AFTER 0.00 SECONDS
-[DYNEX] PARSING 1 VOLTAGE ASSIGNMENT FILES...
-[DYNEX] SAMPLESET LOADED
+[DYNEX] SAMPLESET READY
 Result:    0  1  2  3  4  5  6  7  8  9 10 11 12 13 14   energy num_oc.
 0  0  0  1  0  0  0  1  0  1  0  0  0  0  0  0 7.845689       1
 ['BINARY', 1 rows, 1 samples, 15 variables]
@@ -170,10 +169,8 @@ Which generates the following output:
 │ 97931969 │ 2.3.0.OZM.122 │    9984 │    14 │ 290466.00 │  0.05 min │     4.00s ago │  STOPPED │
 ╰──────────┴───────────────┴─────────┴───────┴───────────┴───────────┴───────────────┴──────────╯
 [DYNEX] FINISHED READ AFTER 0.10 SECONDS
-[DYNEX] PARSING 2 VOLTAGE ASSIGNMENT FILES...
-progress: 100%
-2/2 [00:05<00:00, 2.17s/it]
-[DYNEX] SAMPLESET LOADED
+[DYNEX] COMPUTING FILE 2c9d94f3233be134799e45ff8be57e5c.bin REMOVED
+[DYNEX] SAMPLESET READY
 [DYNEX] MALLOB: JOB UPDATED: 3628 STATUS: 2
 Result:    0  1  2  3  4  5  6  7  8  9 10 11 12 13 14    energy num_oc.
 0  0  0  0  0  0  0  1  0  0  0  0  0  0  0  0 22.160108       1
@@ -196,7 +193,7 @@ The SampleSet class contains the following *parameters*:
 
 - variables (iterable) – An iterable of variable labels, corresponding to columns in record.samples.
 
-- info ([dict](https://docs.python.org/3/library/stdtypes.html#dict)) – Information about the [SampleSet](https://docs.ocean.dwavesys.com/en/stable/docs_dimod/reference/sampleset.html#dimod.SampleSet) as a whole, formatted as a dict.
+- info ([dict](https://docs.python.org/3/library/stdtypes.html#dict)) – Information about the SampleSet as a whole, formatted as a dict.
 
 - vartype ([Vartype](https://docs.ocean.dwavesys.com/en/stable/docs_dimod/reference/vartypes.html#dimod.Vartype)/str/set) – Variable type for the [SampleSet](https://docs.ocean.dwavesys.com/en/stable/docs_dimod/reference/sampleset.html#dimod.SampleSet). Accepted input values:
 
