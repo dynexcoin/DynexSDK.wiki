@@ -182,59 +182,87 @@ Result:    0  1  2  3  4  5  6  7  8  9 10 11 12 13 14    energy num_oc.
 
 ## Sampling Result
 
-The sampler object returns a 'sampleset' class containing the solutions (voltages) read from the [Dynex chips](https://dynexcoin.org/learn/dynex-neuromorphic-chip):
+The returned value is a class:dimod.SampleSet compatible object:
 
 ```
-sampler.sampleset[-1]
+   0  1  2  3  4  5  6  7  8  9 10 11 12 13 14   energy num_oc.
+0  0  1  0  0  0  0  0  1  0  0  1  0  0  0  0 2.091336       1
+['BINARY', 1 rows, 1 samples, 15 variables]
 ```
 
-Contains the voltages of the sample with the lowest energy:
+The SampleSet class contains the following *parameters*:
+
+- record ([numpy.recarray](https://numpy.org/doc/stable/reference/generated/numpy.recarray.html#numpy.recarray)) – A NumPy record array. Must have ‘sample’, ‘energy’ and ‘num_occurrences’ as fields. The ‘sample’ field should be a 2D NumPy array where each row is a sample and each column represents the value of a variable.
+
+- variables (iterable) – An iterable of variable labels, corresponding to columns in record.samples.
+
+- info ([dict](https://docs.python.org/3/library/stdtypes.html#dict)) – Information about the [SampleSet](https://docs.ocean.dwavesys.com/en/stable/docs_dimod/reference/sampleset.html#dimod.SampleSet) as a whole, formatted as a dict.
+
+- vartype ([Vartype](https://docs.ocean.dwavesys.com/en/stable/docs_dimod/reference/vartypes.html#dimod.Vartype)/str/set) – Variable type for the [SampleSet](https://docs.ocean.dwavesys.com/en/stable/docs_dimod/reference/sampleset.html#dimod.SampleSet). Accepted input values:
+
+   - Vartype.SPIN, 'SPIN', {-1, 1}
+   - Vartype.BINARY, 'BINARY', {0, 1}
+   - ExtendedVartype.DISCRETE, 'DISCRETE'
+
+The SampleSet class supports the following *properties*:
+
+- SampleSet.first | Sample with the lowest-energy.
+- SampleSet.info | Dict of information about the SampleSet as a whole.
+- SampleSet.record | numpy.recarray containing the samples, energies, number of occurrences, and other sample data.
+- SampleSet.variables | Variables of variable labels.
+- SampleSet.vartype | Vartype of the samples.
+
+The SampleSet class supports the following *methods*:
+
+- SampleSet.aggregate() | Create a new SampleSet with repeated samples aggregated.
+- SampleSet.append_variables(samples_like[, ...]) | Deprecated in favor of dimod.append_variables.
+- SampleSet.change_vartype(vartype[, ...]) | Return the SampleSet with the given vartype.
+- SampleSet.copy() | Create a shallow copy.
+- SampleSet.data([fields, sorted_by, name, ...]) | Iterate over the data in the SampleSet.
+- SampleSet.done() | Return True if a pending computation is done.
+- SampleSet.filter(pred) | Return a new sampleset with rows filtered by the given predicate.
+- SampleSet.from_future(future[, result_hook]) | Construct a SampleSet referencing the result of a future computation.
+- SampleSet.from_samples(samples_like, ...[, ...]) | Build a SampleSet from raw samples.
+- SampleSet.from_samples_bqm(samples_like, ...) | Build a sample set from raw samples and a binary quadratic model.
+- SampleSet.from_samples_cqm(samples_like, cqm) | Build a sample set from raw samples and a constrained quadratic model.
+- SampleSet.from_serializable(obj) | Deserialize a SampleSet.
+- SampleSet.lowest([rtol, atol]) | Return a sample set containing the lowest-energy samples.
+- SampleSet.resolve() | Ensure that the sampleset is resolved if constructed from a future.
+- SampleSet.relabel_variables(mapping[, inplace]) | Relabel the variables of a SampleSet according to the specified mapping.
+- SampleSet.samples([n, sorted_by]) | Return an iterable over the samples.
+- SampleSet.slice(*slice_args, **kwargs) | Create a new sample set with rows sliced according to standard Python slicing syntax.
+- SampleSet.to_pandas_dataframe([sample_column]) | Convert a sample set to a Pandas DataFrame.
+- SampleSet.to_serializable([use_bytes, ...]) | Convert a SampleSet to a serializable object.
+- SampleSet.truncate(n[, sorted_by]) | Create a new sample set with up to n rows.
+
+The SampleSet class includes the following *utility functions*:
+
+- append_data_vectors(sampleset, **vectors) | Create a new SampleSet with additional fields in SampleSet.record.
+- append_variables(sampleset, samples_like[, ...]) | Create a new SampleSet with the given variables and values.
+- concatenate(samplesets[, defaults]) | Combine sample sets.
+- drop_variables(sampleset, variables) | Return a new sample set with the given variables removed.
+- keep_variables(sampleset, variables) | Return a new sample set with only the given variables.
+
+Visualisation of the SampleSet:
+
+The following code visualised a histogram of the returned SampleSet:
 
 ```
-{'sample': ['-1',
-  '-0.09727056681390779',
-  '-1',
-  '-1',
-  '-0.8628997221551005',
-  '-0.6240825434795712',
-  '-1',
-  '-0.2655857600357371',
-  '-0.7518213702631444',
-  '-1',
-  '0.137284864939313',
-  '-1',
-  '-0.9384532857499785',
-  '-0.3559451314366137',
-  '-0.659666768427957'],
- 'chips': 19984,
- 'steps': 1000,
- 'falsified softs': 14,
- 'energy': 290466.0}
-```
+import matplotlib.pyplot as plt
+import numpy as np
 
-The voltage assignments with the lowest energy can obtained with:
+# generate data:
+data = np.zeros(len(sampleset.variables)) 
+for s in sampleset.record: #s[0] samples [1] energy [2] num_oc
+    for i in range(0,len(s[0])):
+        data[i] += ( s[0][i] * s[2] ); # weighted by num_oc
 
-```
-print(sampler.sampleset.assignments)
-```
-
-Which results to:
-
-```
-{0: 0, 2: 0, 10: 0, 13: 0, 14: 0, 3: 0, 1: 0, 8: 0, 4: 0, 9: 0, 6: 1, 7: 0, 12: 0, 5: 0, 11: 0}
-```
-
-To obtain a raw sampleset, the dictionary object can be read from the sampler object:
-
-```
-sampleset = sampler.sampleset
-print(sampleset)
-```
-
-Which results in:
-
-```
-[{'sample': ['-1', '-1', '1', '-1', '-1', '-1', '1', '-1', '-1', '-1', '-1', '0.917149', '-1', '-1', '-1'], 'chips': 10000, 'steps': 1000, 'falsified softs': 12, 'energy': 290466.0}, {'sample': ['-1', '-1', '1', '-1', '-1', '-1', '1', '-1', '-1', '-1', '-1', '0.917149', '-1', '-1', '-1'], 'chips': 10000, 'steps': 1000, 'falsified softs': 12, 'energy': 290466.0}]
+plt.bar(sampleset.variables, data)
+plt.bar(sampleset.variables, sampleset.first.sample.values())
+plt.xlabel("Variables")
+plt.ylabel("Occurences (positive)")
+plt.title("Sampleset (orange: lowest ground state)")
+plt.show() 
 ```
 
 ## Sampling Parameters
