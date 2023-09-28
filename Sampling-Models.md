@@ -11,15 +11,10 @@ A Dynex sampler object is created with the following command:
 
 ```
 sampler = dynex.DynexSampler(model)
+>>> [DYNEX] SAMPLER INITIALISED
 ```
 
-which returns a sampler object and outputs
-
-```
-[DYNEX] SAMPLER INITIALISED
-```
-
-indicating the the sampler object has been successfully initialised. The following (optional) parameters can be set:
+The output confirms that the the sampler object has been successfully initialised. The following (optional) parameters can be set:
 
 ### logging (Default: True)
 
