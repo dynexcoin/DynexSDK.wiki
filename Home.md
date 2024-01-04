@@ -25,6 +25,13 @@ The following videos are available to explain how to use the Dynex SDK:
 - [Tutorial: Compute on Dynex: "Hello, world" (using Github CodeSpace)](https://www.youtube.com/watch?v=V46_cOUb9Vo)
 - [Tutorial: Compute on Dynex: "Hello, world" (using pip install dynex)](https://www.youtube.com/watch?v=HNUOwEYyTJA)
 
+# Dynex' Scientific Papers
+
+- [Advancements in Unsupervised Learning: Mode-Assisted Quantum Restricted Boltzmann Machines Leveraging Neuromorphic Computing on the Dynex Platform](https://www.academia.edu/112834961/Advancements_in_Unsupervised_Learning_Mode_Assisted_Quantum_Restricted_Boltzmann_Machines_Leveraging_Neuromorphic_Computing_on_the_Dynex_Platform); Adam Neumann, Dynex Developers; 112834961; Academia.edu; 2024
+- [HUBO & QUBO and Prime Factorization](https://www.academia.edu/112871514/HUBO_and_QUBO_and_Prime_Factorization); Samer Rahmeh, Cali Technology Solutions, Dynex Developers; 112871514; Academia.edu; 2024
+- [Framework for Solving Harrow-Hassidim-Lloyd Problems with Neuromorphic Computing using the Dynex Cloud Computing Platform](https://www.academia.edu/112871175/Framework_for_Solving_Harrow_Hassidim_Lloyd_Problems_with_Neuromorphic_Computing_using_the_Dynex_Cloud_Computing_Platform); Samer Rahmeh, Cali Technology Solutions, Dynex Developers; 112871175; Academia.edu; 2023
+- [Neuromorphic Computing for Computer Scientists: A complete guide to Neuromorphic Computing on the Dynex Neuromorphic Cloud Computing Platform](https://www.amazon.com/Neuromorphic-Computing-Computer-Scientists-complete-ebook/dp/B0CLKZCP11); Dynex Developers; Amazon; 2024
+
 # Using the Dynex SDK 
 
 Introduces the Dynex SDK and provides references to usage information. The Dynex Platform is intended to solve arbitrary application problems formulated as quadratic models. Problems submitted directly to the Dynex Platform are in the **binary quadratic model** (BQM) format, unconstrained with binary-valued variables and structured for the topology of the Dynex Chips. They also accept arbitrarily structured quadratic models (QM), constrained or unconstrained, with real, integer, and binary variables. The Dynex Platform, which implement state-of-the-art neuromorphic computations, is designed to accommodate even very large problems.
