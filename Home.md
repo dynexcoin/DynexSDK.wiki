@@ -25,6 +25,12 @@ The following videos are available to explain how to use the Dynex SDK:
 - [Tutorial: Compute on Dynex: "Hello, world" (using Github CodeSpace)](https://www.youtube.com/watch?v=V46_cOUb9Vo)
 - [Tutorial: Compute on Dynex: "Hello, world" (using pip install dynex)](https://www.youtube.com/watch?v=HNUOwEYyTJA)
 
+# Book: Neuromorphic Computing for Computer Scientists: A complete guide to Neuromorphic Computing on the Dynex Neuromorphic Cloud Computing Platform
+
+- [Amazon.com](https://www.amazon.com/dp/B0CRQQPBB5)
+- [Amazon.co.uk](https://www.amazon.co.uk/dp/B0CRQQPBB5)
+- [Amazon.de](https://www.amazon.de/dp/B0CRQQPBB5)
+
 # Dynex' Scientific Papers
 
 - [Advancements in Unsupervised Learning: Mode-Assisted Quantum Restricted Boltzmann Machines Leveraging Neuromorphic Computing on the Dynex Platform](https://www.academia.edu/112834961/Advancements_in_Unsupervised_Learning_Mode_Assisted_Quantum_Restricted_Boltzmann_Machines_Leveraging_Neuromorphic_Computing_on_the_Dynex_Platform); Adam Neumann, Dynex Developers; 112834961; Academia.edu; 2024
