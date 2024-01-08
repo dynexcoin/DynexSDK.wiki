@@ -27,7 +27,7 @@ The following videos are available to explain how to use the Dynex SDK:
 
 # Book
 
-Neuromorphic Computing for Computer Scientists: A complete guide to Neuromorphic Computing on the Dynex Neuromorphic Cloud Computing Platform, Dynex Developers, 2024, 249 pages, available as eBook, paperback and hardcover
+**Neuromorphic Computing for Computer Scientists: A complete guide to Neuromorphic Computing on the Dynex Neuromorphic Cloud Computing Platform**, Dynex Developers, 2024, 249 pages, available as eBook, paperback and hardcover
 
 - [Amazon.com](https://www.amazon.com/dp/B0CRQQPBB5)
 - [Amazon.co.uk](https://www.amazon.co.uk/dp/B0CRQQPBB5)
