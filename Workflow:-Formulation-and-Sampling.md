@@ -42,10 +42,63 @@ PyQUBO allows you to create QUBOs or Ising models from flexible mathematical exp
 
 - [PyQUBO documentation](https://pyqubo.readthedocs.io/)
 
+### AutoQUBU: Automated Conversion from Python functions to QUBO
+AUTOmated QUBO Generator (by Fujitsu Research) is an automatic tool for converting a high-level description of an optimization problem, written in Python, into an equivalent QUBO representation. It is doing this by using a novel data driven translation method that can completely decouple the input and output representation. The QUBO framework provides a way to model, in principle, any combinatorial optimization problem and enables the use of Ising machines, like available on the Dynex Platform, to solve it. It introduces symbolic sampling, which provides QUBO formulations for entire problem classes.
+
+- [AutoQUBO](https://github.com/dynexcoin/autoqubo)
+
+### Qubolite: light-weight toolbox for working with QUBO instances in NumPy
+Quantum Computing (QC) has ushered in a new era of computation, promising to solve problems that are practically infeasible for classical computers. One of the most exciting applications of quantum computing is its ability of solving combinatorial optimization problems, such as Quadratic Unconstrained Binary Optimization (QUBO). This problem class has regained significant attention with the advent of Quantum Computing. These hard-to-solve combinatorial problems appear in many different domains, including finance, logistics, Machine Learning and Data Mining. To harness the power of Quantum Computing for QUBO, The Lamarr Institute introduced qubolite, a Python package comprising utilities for creating, analyzing, and solving QUBO instances, which incorporates current research algorithms developed by scientists at the Lamarr Institute. Qubolite is a light-weight toolbox for working with QUBO instances in NumPy. This fork showcases the use of Qubolite to compute on the Dynex Neuromorphic computing platform.
+
+- [Qubolite](https://github.com/dynexcoin/qubolite)
+
 ### Dynex PyTorch Library
 Neuromorphic Dynex Chips can be used as Torch Layers ("DNX layer") in any [PyTorch](https://pytorch.org/) NN model with the Dynex SDK. This provides Python programmers easy access to neuromorphic computing as it provides seamless integration for machine learning and Artificial Intelligence tasks. DNX layers can be used stand-alone and combined with classical Torch layers (hybrid machine learning models) or used for transfer learning concepts. As DNX layers can also be run in parallel, federated machine learning tasks can be performed on the Dynex platform.
 
 - [Dynex PyTorch Library](https://github.com/dynexcoin/DynexSDK/tree/main/dynex_pytorch)
+
+### Dynex Neuromorphic TensorFlow Layers
+
+The Dynex Neuromorphic Torch layer can be used in any NN model. Welcome to hybrid models, neuromorphic-, transfer- and federated-learning with 
+[TensorFlow](https://www.tensorflow.org/)
+
+- [Example: Quantum-Support-Vector-Machine (TensorFlow) on Dynex](https://github.com/dynexcoin/QSVM_Tensorflow/blob/main/Example_SVM_Tensorflow.ipynb) | Scientific background: Rounds, Max and Phil Goddard. “Optimal feature selection in credit scoring and classification using a quantum annealer.” (2017)
+
+- [Example: Mode-assisted unsupervised learning of restricted Boltzmann machines (MA-QRBM for Tensorflow)](https://github.com/dynexcoin/QRBM_Tensorflow) | Scientific background: Mode-assisted unsupervised learning of restricted Boltzmann machines, Communications Physics volume 3, Article number:105 (2020)
+
+### Dynex Qiskit Package
+
+Thanks to groundbreaking research from [Richard H. Warren](https://arxiv.org/pdf/1405.2354.pdf), it is possible to directly translate Qiskit quantum circuits into Dynex Neuromorphic chips. The concept behind is a direct translation of Qiskit objects, but instead of running on IBM Q, the circuits are executed on the Dynex Neuromorphic platform. Here is an example of a one-qubit adder circuit using this approach:
+
+```
+from dynexsdk.qiskit import QuantumRegister, ClassicalRegister
+from dynexsdk.qiskit import QuantumCircuit, execute
+
+# Input Registers: a = qi[0]; b = qi[1]; ci = qi[2]
+qi = QuantumRegister(3)
+ci = ClassicalRegister(3)
+
+# Output Registers: s = qo[0]; co = qo[1]
+qo = QuantumRegister(2)
+co = ClassicalRegister(2)
+circuit = QuantumCircuit(qi,qo,ci,co)
+
+# Define adder circuit
+for idx in range(3):
+    circuit.ccx(qi[idx], qi[(idx+1)%3], qo[1])
+for idx in range(3):
+    circuit.cx(qi[idx], qo[0])
+
+circuit.measure(qo, co)
+
+# Run
+execute(circuit)
+
+# Print
+print(circuit)
+```
+
+- [Dynex Qiskit Package (Github)](https://github.com/dynexcoin/Dynex-Qiskit)
 
 ### Dynex Scikit-learn Plugin
 The D-Wave quantum computer has been widely studied as a discrete optimization engine that accepts any problem formulated as quadratic unconstrained binary optimization (QUBO). In 2008, Google and D-Wave published a paper, [Training a Binary Classifier with the Quantum Adiabatic Algorithm](https://arxiv.org/pdf/0811.0416.pdf), which describes how the Qboost ensemble method makes binary classification amenable to quantum computing: the problem is formulated as a thresholded linear superposition of a set of weak classifiers and the D-Wave quantum computer is used to optimize the weights in a learning process that strives to minimize the training error and number of weak classifiers. The Dynex Scikit-Learn plugin provides this QBoost algorithm to use the Dynex Neuromorphic Platform.
