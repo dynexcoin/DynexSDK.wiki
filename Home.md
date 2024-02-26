@@ -64,7 +64,7 @@ dynex.estimate_costs(model, num_reads=10000);
 ```
 
 # Sampler Properties and Parameters
-This guide details limitations on problem size, the range of time allowed for solving problems, etc and input arguments that enable you to configure execution.
+This guide details limitations on problem size, the range of time allowed for solving problems, etc and input arguments that enable you to configure execution. The following example shows sampling of a QUBO problem:
 
 ```
 import dynex
@@ -84,7 +84,7 @@ H = sum(numbers[i] * q[i] for i in range(N)) + 5.0 * (sum(q) - K)**2
 model = H.compile()
 Q, offset = model.to_qubo(index_label=True)
 
-sampleset = dynex.sample_qubo(Q, offset, mainnet=False, description='Dynex SDK job', num_reads=50000, annealing_time = 200);
+sampleset = dynex.sample_qubo(Q, offset, mainnet=False, num_reads=50000, annealing_time = 200);
 print('Result:')
 print(sampleset)
 
