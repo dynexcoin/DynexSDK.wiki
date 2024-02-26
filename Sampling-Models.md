@@ -50,9 +50,9 @@ Will show sampled jobs on the Dynex job boards as "Dynex SDK test".
 
 With the sampler object being defined, we can start the sampling process. Depending on the configuration of your sampler, the sampling can be performed locally on the local GPU or on the Dynex Platform.
 
-### Local Sampling
+### Local Sampling (mainnet=False)
 
-The following example creates a simple problem and samples it locally using the local GPU:
+The following example creates a simple problem and samples it locally using the local GPU. Note that to use local sampling (for testing, mainnet=False), you also need to install the [Dynex SDK Local Testnet Sampler](https://github.com/dynexcoin/dynexsdk_testnet). 
 
 ```
 import dynex
@@ -294,49 +294,4 @@ The Ising/QUBO samplers of the Dynex platform are performing ODE integration wit
 ### debugging (Default: False)
 
 This parameter is only applied when in local mode. It allows detailed logging from the local sampler.
-
-## Sampler Methods
-
-### Sampler method: print()
-
-The current state of the sampler object (sampling mode, logging, problem files, model type) can be retrieved with:
-
-```
-sampler.print()
-```
-
-Which results to:
-```
-{DynexSampler object}
-mainnet? True
-logging? True
-tmp filename: tmp/b8fa34a815f96098438d68142dfb68b6.bin
-tmp filehash: 0ee4a280b9ae5a91f48e8b3c760192dfba5397ae4ff1bd68879914efe829af9a
-model type: BQM
-num variables: 15
-num clauses: 120
-configuration: dynex.ini
-``` 
-
-### Sampler method: update(model)
-
-A sampler object which was already initialised with a model can be changed to another model with the method "update":
-
-```
-sampler.update(model)
-```
-
-### Sampler method: sample_to_assignments(sample)
-
-To convert an sample to an assignment dictionary object use:
-
-```
-sampler.sample_to_assignments(sampleset[0]['sample'])
-```
-
-Which results to a dict of the selected sample of sampleset:
-```
-{0: 0, 2: 0, 10: 0, 13: 0, 14: 0, 3: 0, 1: 0, 8: 0, 4: 0, 9: 0, 6: 1, 7: 0, 12: 0, 5: 0, 11: 0}
-```
-
 
