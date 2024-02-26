@@ -295,3 +295,7 @@ The Ising/QUBO samplers of the Dynex platform are performing ODE integration wit
 
 This parameter is only applied when in local mode. It allows detailed logging from the local sampler.
 
+### block_fee (Default: 0)
+
+Computing jobs on the Dynex platform are being prioritised by the block fee which is being offered for computation. If this parameter is not specified, the current average block fee on the platform is being charged. To set an individual block fee for the sampling, specify this parameter, which is the amount of DNX in nanoDNX (1 DNX = 1,000,000,000 nanoDNX)
+
