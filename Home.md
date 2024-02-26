@@ -66,6 +66,45 @@ dynex.estimate_costs(model, num_reads=10000);
 # Sampler Properties and Parameters
 This guide details limitations on problem size, the range of time allowed for solving problems, etc and input arguments that enable you to configure execution.
 
+```
+import dynex
+import dimod
+from pyqubo import Array
+
+N = 15
+K = 3
+numbers = [4.8097315016016315, 4.325157567810298, 2.9877429101815127,
+           3.199880179616316, 0.5787939511978596, 1.2520928214246918,
+           2.262867466401502, 1.2300003067401255, 2.1601079352817925,
+           3.63753899583021, 4.598232793833491, 2.6215815162575646,
+           3.4227134835783364, 0.28254151584552023, 4.2548151473817075]
+
+q = Array.create('q', N, 'BINARY')
+H = sum(numbers[i] * q[i] for i in range(N)) + 5.0 * (sum(q) - K)**2
+model = H.compile()
+Q, offset = model.to_qubo(index_label=True)
+
+sampleset = dynex.sample_qubo(Q, offset, mainnet=False, description='Dynex SDK job', num_reads=50000, annealing_time = 200);
+print('Result:')
+print(sampleset)
+
+[DYNEX] PRECISION SET TO 0.001
+[DYNEX] SAMPLER INITIALISED
+[DYNEX|TESTNET] *** WAITING FOR READS ***
+╭────────────┬─────────────┬───────────┬───────────────────────────┬─────────┬─────────┬────────────────╮
+│   DYNEXJOB │   BLOCK FEE │ ELAPSED   │ WORKERS READ              │ CHIPS   │ STEPS   │ GROUND STATE   │
+├────────────┼─────────────┼───────────┼───────────────────────────┼─────────┼─────────┼────────────────┤
+│         -1 │           0 │           │ *** WAITING FOR READS *** │         │         │                │
+╰────────────┴─────────────┴───────────┴───────────────────────────┴─────────┴─────────┴────────────────╯
+
+[DYNEX] FINISHED READ AFTER 0.00 SECONDS
+[DYNEX] SAMPLESET READY
+Result:
+   0  1  2  3  4  5  6  7  8  9 10 11 12 13 14   energy num_oc.
+0  0  1  0  0  0  0  0  1  0  0  1  0  0  0  0 2.091336       1
+['BINARY', 1 rows, 1 samples, 15 variables]
+```
+
 - [Defining a Model](https://github.com/dynexcoin/DynexSDK/wiki/Defining-a-Model)
 - [Sampling Models](https://github.com/dynexcoin/DynexSDK/wiki/Sampling-Models)
 - [Parallel Sampling](https://github.com/dynexcoin/DynexSDK/wiki/Parallel-Sampling)
