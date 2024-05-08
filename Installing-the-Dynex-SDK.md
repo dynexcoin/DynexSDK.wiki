@@ -1,10 +1,6 @@
-The Dynex SDK can either either be installed as a local package or used within a provided Jupyter Lab in the cloud:
+The Dynex SDK provides a n.quantum Ising/QUBO sampler which can be called from any Python code. Developers and application developers already familiar with the Dimod framework, PyQUBO or the Ocean SDK will find it very easy to run computations on the Dynex neuromorphic computing platform: The Dynex Sampler object can simply replace the default sampler object which typically is used to run computations on, for example, the D-Wave system – without the limitations of regular quantum machines. The Dynex SDK is a suite of open-source Python tools for solving hard problems with neuromorphic computing which helps reformulate your application’s problem for solution by the Dynex computing platform. It also handles communication between your application code and the Dynex neuromorphic computing platform automatically.
 
-# Use the Dynex SDK in the hosted Jupyter Lab
-
-You simply open the URL pointing to your Jupyter Lab environment which is already pre-configured with your account details.
-
-# Use the Dynex SDK package on your local machine
+# Installation of the Dynex SDK
 
 ## 1. Install the Dynex SDK package locally:
 
@@ -14,17 +10,17 @@ The Dynex SDK can be installed with
 pip install dynex
 ```
 
-## Install the free Dynex local testnet sampler (optional)
+## 2. Install the free Dynex local testnet sampler (optional)
 
 If you also want to use local sampling for free testing purposes (sampling by specifying "mainnet=False"), you also need to install: 
 
 - [Dynex SDK Local Testnet Sampler](https://github.com/dynexcoin/dynexsdk_testnet)
 
-## 2. Download your configuration dynex.ini
+## 3. Download your configuration dynex.ini
 
 Navigate to the [Dynex Market Place](https://live.dynexcoin.org) and create your account. In menu item "Installation", open "Step 2" and click the "Download" button to download your configuration file 'dynex.ini'. It contains your private API key and secret. Copy 'dynex.ini' into the directory where your Python program to be computed is located.
 
-## 3. Verify dynex.ini settings and enable the Dynex SDK
+## 4. Verify dynex.ini settings and enable the Dynex SDK
 
 To start sampling with the Dynex SDK, you need to perform a test to verify that your dynex.ini settings are correct. The command ```dynex.test()``` function performs a BMQ model generation, uploads it to the provided FTP endpoint, validates if workers can access computation files and verifies the connectivity to the solution FTP endpoint:
 
@@ -47,7 +43,7 @@ All tests need to run successfully, otherwise you have to revise your configurat
 [DYNEX] TEST RESULT: ALL TESTS PASSED
 ```
 
-## 4. Verify API keys, monitor your balance and see current costs for compute
+## 5. Verify API keys, monitor your balance and see current costs for compute
 
 You can verify and monitor the usage of your Dynex SDK by using the following command:
 
