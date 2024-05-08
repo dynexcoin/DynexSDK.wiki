@@ -18,7 +18,7 @@ pip install dynex
 
 If you also want to use local sampling for free testing purposes (sampling by specifying "mainnet=False"), you also need to install: 
 
-- [Dynex SDK Local Testnet Sampler](https://github.com/dynexcoin/dynexsdk_testnet). 
+- [Dynex SDK Local Testnet Sampler](https://github.com/dynexcoin/dynexsdk_testnet)
 
 ## 2. Download your configuration dynex.ini
 
