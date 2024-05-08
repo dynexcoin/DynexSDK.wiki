@@ -69,7 +69,7 @@ AVAILABLE BALANCE: 50.758234276 DNX
 USAGE TOTAL: 39.241765724 DNX
 ```
 
-Each account is being setup with a maximum amount of ```num_reads```, ```annealing_time``` and a ``m̀aximum duration``` for single jobs being computed on the Dynex platform. Based on your deposited balance, you also have a contingent of usage. If you exceed one of these limits, an error is thrown from the Dynex sampler.
+Each account is being setup with a maximum amount of ```num_reads```, ```annealing_time``` and a ```maximum duration``` for single jobs being computed on the Dynex platform. Based on your deposited balance, you also have a contingent of usage. If you exceed one of these limits, an error is thrown from the Dynex sampler.
 
 The cost for compute on Dynex is based on supply & demand, whereas higher paid compute jobs are being prioritized by the workers. The value "CURRENT AVG BLOCK FEE" shows the current average price for compute. It defines the amount to be paid for each block, which is being produced every 2 minutes. Depending on the number of chips (num_reads), duration (annealing_time), size and complexity of your computational problem, only a fraction of the entire network is being used. The price charged for compute is being calculated as a fraction of the base "block fee" and is being displayed during computing in the Python interface as well as in the "Usage" section of the Dynex market place.
 
