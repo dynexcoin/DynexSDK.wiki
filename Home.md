@@ -11,6 +11,7 @@ You can also join the [Dynex workspace on Slack](https://join.slack.com/t/dynex-
 - [What is Neuromorphic Computing?](https://github.com/dynexcoin/DynexSDK/wiki/What-is-Neuromorphic-Computing%3F)
 - [Solving Problems With the Dynex SDK](https://github.com/dynexcoin/DynexSDK/wiki/Solving-Problems-with-the-Dynex-SDK)
 - [Simple Sampling Examples](https://github.com/dynexcoin/DynexSDK/wiki/Simple-Sampling-Examples)
+- [Advanced Examples](https://github.com/dynexcoin/DynexSDK/wiki/Advanced-Examples)
 - [Appendix: Next Learning Steps](https://github.com/dynexcoin/DynexSDK/wiki/Appendix:-Next-Learning-Steps)
 
 # Guides
