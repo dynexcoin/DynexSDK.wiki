@@ -129,6 +129,12 @@ Implementation of QC in Computational Fluid Dynamics (CFD) as QUBO/Ising Problem
 
 - [Dynex Q-CFD](https://github.com/dynexcoin/QCFD)
 
+# Dynex Quantum Single Image Super-Resolution Package
+
+This algorithm demonstrates formulating quantum SISR as a sparse coding optimization problem, which is solved using the Dynex Neuromorphic Computing Platform via the Dynex SDK. This AQC-based algorithm is demonstrated to achieve improved SISR accuracy.
+
+- [Dynex Q-SISR](https://github.com/dynexcoin/DynexSDK/tree/main/Quantum-SISR)
+
 # Dynex Neuromorphic Torch Layers
 
 The Dynex Neuromorphic Torch layer can be used in any NN model. Welcome to hybrid models, neuromorphic-, transfer- and federated-learning with 
