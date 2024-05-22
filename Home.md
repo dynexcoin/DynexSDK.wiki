@@ -123,7 +123,7 @@ Provides advanced guidance on using the Dynex Platform, in particular the Dynex 
 - [Advanced Examples](https://github.com/dynexcoin/DynexSDK/wiki/Advanced-Examples)
 - [112 Optimization Problems and their QUBO formulations](https://github.com/dynexcoin/DynexSDK/wiki/112-Optimization-Problems-and-their-QUBO-formulations)
 
-## Dynex Neuromorphic Torch Layers
+# Dynex Neuromorphic Torch Layers
 
 The Dynex Neuromorphic Torch layer can be used in any NN model. Welcome to hybrid models, neuromorphic-, transfer- and federated-learning with 
 [PyTorch](https://pytorch.org/)
@@ -132,7 +132,7 @@ The Dynex Neuromorphic Torch layer can be used in any NN model. Welcome to hybri
 
 - [Example: Quantum-Support-Vector-Machine (PyTorch) on Dynex](https://github.com/dynexcoin/DynexSDK/blob/main/Example_SVM_pytorch.ipynb) | Scientific background: Rounds, Max and Phil Goddard. “Optimal feature selection in credit scoring and classification using a quantum annealer.” (2017)
 
-## Dynex Neuromorphic TensorFlow Layers
+# Dynex Neuromorphic TensorFlow Layers
 
 The Dynex Neuromorphic Torch layer can be used in any NN model. Welcome to hybrid models, neuromorphic-, transfer- and federated-learning with 
 [TensorFlow](https://www.tensorflow.org/)
