@@ -18,7 +18,7 @@ If you also want to use local sampling for free testing purposes (sampling by sp
 
 ## 3. Download your configuration dynex.ini
 
-Navigate to the [Dynex Market Place](https://live.dynexcoin.org) and create your account. In menu item "Installation", open "Step 2" and click the "Download" button to download your configuration file 'dynex.ini'. It contains your private API key and secret. Copy 'dynex.ini' into the directory where your Python program to be computed is located.
+Navigate to the [Dynex Platform](https://platform.dynex.co/signup) and create your account. In menu item "Installation", open "Step 2" and click the "Download" button to download your configuration file 'dynex.ini'. It contains your private API key and secret. Copy 'dynex.ini' into the directory where your Python program to be computed is located.
 
 ## 4. Verify dynex.ini settings and enable the Dynex SDK
 
