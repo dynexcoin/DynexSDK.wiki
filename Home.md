@@ -111,8 +111,8 @@ Result:
 - [Sampling Models](https://github.com/dynexcoin/DynexSDK/wiki/Sampling-Models)
 - [Parallel Sampling](https://github.com/dynexcoin/DynexSDK/wiki/Parallel-Sampling)
 
-# Problem-Solving Handbook
-Provides advanced guidance on using the Dynex Platform, in particular the Dynex SDK. It lists, explains, and demonstrates techniques of problem formulation and configuring parameters to optimize performance.
+# Learning by Examples
+Whether you're just starting out or looking to deepen your understanding of quantum computations, our examples are tailored to help you effectively harness the power of Dynex technology. Explore step-by-step tutorials that demonstrate the platform's capabilities, and gain valuable insights into how to apply these techniques to solve real-world problems. This resource is your gateway to mastering the revolutionary potential of neuromorphic quantum computing with Dynex.
 
 - [Advanced Examples](https://github.com/dynexcoin/DynexSDK/wiki/Advanced-Examples)
 - [112 Optimization Problems and their QUBO formulations](https://github.com/dynexcoin/DynexSDK/wiki/112-Optimization-Problems-and-their-QUBO-formulations)
