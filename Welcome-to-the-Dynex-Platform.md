@@ -1,4 +1,4 @@
-# Dynex: The Neuromorphic Cloud Computing Platform
+# Dynex: The Neuromorphic Quantum Computing Platform
 
 Despite the incredible power of today’s supercomputers, many complex computing problems cannot be addressed by conventional systems. The huge growth of data and our need to better understand everything from the universe to our own DNA leads us to seek new tools that can help provide answers. Quantum computing and Neuromorphic computing are the next frontiers in computing, providing an entirely new approach to solving the world’s most difficult challenges.
 
@@ -6,7 +6,7 @@ The Dynex Platform leverages neuromorphic dynamics to accelerate and enable new 
 
 # Dynex SDK
 
-Customers can run computations on the decentralised [Dynex neuromorphic computing platform](https://dynexcoin.org/learn/dynex-cloud-computing), which is empowered by a growing number of contributing workers. These are miners who are running the proprietary Proof-of-Useful-Work (PoUW) algorithm [DynexSolve](https://dynexcoin.org/learn/dynex-whitepapers). Dynex’s proprietary job management and scheduling system Dynex Mallob ensures that computing jobs are being distributed and computed in the fastest way possible.
+Customers can run computations on the decentralised [Dynex neuromorphic computing platform](https://dynexcoin.org/learn/dynex-cloud-computing), which is empowered by a growing number of contributing GPUs. These are contributed by workers who are running the proprietary Proof-of-Useful-Work (PoUW) algorithm [DynexSolve](https://dynexcoin.org/learn/dynex-whitepapers). Dynex’s proprietary job management and scheduling system Dynex Mallob ensures that computing jobs are being distributed and computed in the fastest way possible.
 
 Computations are performed by initialising the Dynex processing unit (DPU) into a ground state of a known problem and annealing the system toward the problem to be solved such that it remains in a low energy state throughout the process. At the end of the computation, each state ends up as either a 0 or 1. This final state is the optimal or near-optimal solution to the problem to be solved. In practice, it can be used as an Ising/QUBO sampler.
 
