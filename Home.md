@@ -2,7 +2,7 @@
 
 ![Dynex SDK](https://github.com/dynexcoin/website/blob/main/dynexsdk.png)
 
-Introduces the Dynex Neuromorphic Computing Platform and the Dynex SDK, describes the basics of how it works, and explains with simple examples how to use it to solve problems and how to use it for Machine Learning.
+Introduces the Dynex Neuromorphic Quantum Computing Platform and the Dynex SDK, describes the basics of how it works, and explains with simple examples how to use it to solve problems and how to use it for Machine Learning.
 
 You can also join the [Dynex workspace on Slack](https://join.slack.com/t/dynex-workspace/shared_invite/zt-22eb1n4mo-aXS5zsUBoPs613Dofi8Q4A) to learn more and to interact with the developer community or read the [Dynex SDK Documentation](https://docs.dynexcoin.org/).
 
@@ -117,69 +117,20 @@ Provides advanced guidance on using the Dynex Platform, in particular the Dynex 
 - [Advanced Examples](https://github.com/dynexcoin/DynexSDK/wiki/Advanced-Examples)
 - [112 Optimization Problems and their QUBO formulations](https://github.com/dynexcoin/DynexSDK/wiki/112-Optimization-Problems-and-their-QUBO-formulations)
 
-# Dynex Quantum-CFD Package
+# Quantum Algorithm Development
 
-Implementation of QC in Computational Fluid Dynamics (CFD) as QUBO/Ising Problem using DYNEX Neuromorphic Quantum Computing and OpenFoam importer.
+Dynex's platform supports a variety of tools for creating and working with QUBO/Ising models. Dimod offers a shared API for samplers, providing classes for quadratic and higher-order models, along with reference examples and abstract base classes for constructing new samplers. PyQUBO enables the easy creation of QUBOs or Ising models from flexible mathematical expressions, with automatic constraint validation and parameter tuning. AutoQUBO by Fujitsu Research automates the conversion of Python functions to QUBO representations, enabling the use of Ising machines like those on the Dynex Platform to solve combinatorial optimization problems. Qubolite, developed by the Lamarr Institute, is a lightweight toolbox in NumPy for creating, analyzing, and solving QUBO instances, incorporating cutting-edge research algorithms. Additionally, IBM Qiskit circuits can now be directly translated to run on Dynex Neuromorphic chips, thanks to groundbreaking research by Richard H. Warren, demonstrating the seamless integration of these advanced computational tools on the Dynex platform.
 
-- [Dynex Q-CFD](https://github.com/dynexcoin/QCFD)
+- [Quantum Algorithm Development](https://github.com/dynexcoin/DynexSDK/wiki/Quantum-Algorithm-Development)
 
-# Dynex Quantum Single Image Super-Resolution Package
+# Quantum Machine Learning
 
-This algorithm demonstrates formulating quantum SISR as a sparse coding optimization problem, which is solved using the Dynex Neuromorphic Computing Platform via the Dynex SDK. This AQC-based algorithm is demonstrated to achieve improved SISR accuracy.
+The Dynex platform integrates neuromorphic computing with popular machine learning frameworks such as TensorFlow and PyTorch, enabling the creation of hybrid models and advanced learning techniques like transfer and federated learning. Examples include the Quantum-Support-Vector-Machine (QSVM) and Mode-assisted unsupervised learning of restricted Boltzmann machines (MA-QRBM), showcasing how neuromorphic dynamics can solve complex problems in optimization, sampling, and machine learning. The platform also supports Quantum-Boltzmann-Machines (QBMs) for generative models and quantum annealing to sample from probability distributions. These integrations are backed by significant scientific research, demonstrating the potential of neuromorphic computing to enhance machine learning and optimization tasks.
 
-- [Dynex Q-SISR](https://github.com/dynexcoin/DynexSDK/tree/main/Quantum-SISR)
+- [Quantum Machine Learning](https://github.com/dynexcoin/DynexSDK/wiki/Quantum-Machine-Learning)
 
-# Dynex Neuromorphic Torch Layers
+# Special Purpose Quantum Computing
 
-The Dynex Neuromorphic Torch layer can be used in any NN model. Welcome to hybrid models, neuromorphic-, transfer- and federated-learning with 
-[PyTorch](https://pytorch.org/)
- 
-- [Quantum-Boltzmann-Machine (PyTorch) on Dynex](https://github.com/dynexcoin/DynexSDK/blob/main/example_neuromorphic_torch_layers%20(1).ipynb) 
+The Dynex platform leverages neuromorphic quantum computing to enhance a range of computational problems. The Q-CFD project integrates quantum computing into Computational Fluid Dynamics (CFD) using OpenFoam, while Q-SISR formulates super-resolution as a sparse coding optimization problem, demonstrating improved accuracy. Q-FOLDING utilizes quantum optimization for RNA and protein folding tasks. The Scikit-Learn plugin integrates seamlessly with the Dynex platform to enhance feature selection in machine learning workflows. Additionally, the QBoost algorithm, inspired by a collaboration between Google and D-Wave, optimizes binary classifiers using quantum adiabatic methods on the Dynex Neuromorphic Platform. These projects highlight the versatility and advanced capabilities of Dynex in tackling complex computational challenges across various domains.
 
-- [Quantum-Support-Vector-Machine (PyTorch) on Dynex](https://github.com/dynexcoin/DynexSDK/blob/main/Example_SVM_pytorch.ipynb) 
-
-# Dynex Neuromorphic TensorFlow Layers
-
-The Dynex Neuromorphic Torch layer can be used in any NN model. Welcome to hybrid models, neuromorphic-, transfer- and federated-learning with 
-[TensorFlow](https://www.tensorflow.org/)
-
-- [Quantum-Support-Vector-Machine (TensorFlow) on Dynex](https://github.com/dynexcoin/QSVM_Tensorflow/blob/main/Example_SVM_Tensorflow.ipynb) 
-
-- [Mode-assisted unsupervised learning of restricted Boltzmann machines (MA-QRBM for Tensorflow)](https://github.com/dynexcoin/QRBM_Tensorflow) 
-
-# Dynex Qiskit class
-
-Thanks to groundbreaking research from [Richard H. Warren](https://arxiv.org/pdf/1405.2354.pdf), it is possible to directly translate Qiskit quantum circuits into Dynex Neuromorphic chips. The concept behind is a direct translation of Qiskit objects, but instead of running on IBM Q, the circuits are executed on the Dynex Neuromorphic platform. Here is an example of a one-qubit adder circuit using this approach:
-
-```
-from dynexsdk.qiskit import QuantumRegister, ClassicalRegister
-from dynexsdk.qiskit import QuantumCircuit, execute
-
-# Input Registers: a = qi[0]; b = qi[1]; ci = qi[2]
-qi = QuantumRegister(3)
-ci = ClassicalRegister(3)
-
-# Output Registers: s = qo[0]; co = qo[1]
-qo = QuantumRegister(2)
-co = ClassicalRegister(2)
-circuit = QuantumCircuit(qi,qo,ci,co)
-
-# Define adder circuit
-for idx in range(3):
-    circuit.ccx(qi[idx], qi[(idx+1)%3], qo[1])
-for idx in range(3):
-    circuit.cx(qi[idx], qo[0])
-
-circuit.measure(qo, co)
-
-# Run
-execute(circuit)
-
-```
-
-- [Dynex Qiskit Package (Github)](https://github.com/dynexcoin/Dynex-Qiskit)
-
-# Dynex Scikit-Learn Plugin
-This package provides a scikit-learn transformer for feature selection using the Dynex Neuromorphic Computing Platform. It is built to integrate seamlessly with scikit-learn, an industry-standard, state-of-the-art ML library for Python. This plug-in makes it easier to use the Dynex platform for the feature selection piece of ML workflows. Feature selection – a key building block of machine learning – is the problem of determining a small set of the most representative characteristics to improve model training and performance in ML. With this new plug-in, ML developers need not be experts in optimization or hybrid solving to get the business and technical benefits of both. Developers creating feature selection applications can build a pipeline with scikit-learn and then embed the Dynex Platform into this workflow more easily and efficiently. ​The package's main class, SelectFromQuadraticModel, can be used in any existing sklearn pipeline.
-
-- [Using the Dynex Scikit-Learn Plugin](https://github.com/dynexcoin/DynexSDK/blob/main/Dynex%20Scikit-Learn%20Plugin.ipynb)
+- [Special Purpose Quantum Computing](https://github.com/dynexcoin/DynexSDK/wiki/Special-Purpose-Quantum-Computing)
