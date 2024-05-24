@@ -35,3 +35,5 @@ In scalar notation, used throughout most of this document, the objective functio
 
 # Problem-Solving Process
 In summary, to solve a problem on the Dynex Platform, you formulate the problem as an objective function, usually in Ising or QUBO format. Low energy states of the objective function represent good solutions to the problem. Because you can represent the objective function as a graph, you can map it to the Dynex Chips. The Dynex Platform uses the simulation of physical neuromorphic Dynex chips to seek the minimum of the resulting energy landscape, which corresponds to the solution of your problem.
+
+Next: [Simple Sampling Examples](https://github.com/dynexcoin/DynexSDK/wiki/Simple-Sampling-Examples)
