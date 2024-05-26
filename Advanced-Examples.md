@@ -49,6 +49,19 @@ As quantum computing technology continues to mature, its application in the tele
 - [Example: Quantum Sudoku Algorithm](https://github.com/dynexcoin/DynexSDK/blob/main/QuantumSudoku.ipynb) | Scientific background: Timothy Resnick, Sudoku at the Intersection of Classical and Quantum Computing, University of Auckland, NZ, Centre for Discrete Mathematics and
 Theoretical Computer Science
 
+- [Quantum Binary Integer Linear Programming](https://github.com/dynexcoin/DynexSDK/blob/main/quantum_BILP.ipynb)
+
+- [Quantum Graph Partitioning](https://github.com/dynexcoin/DynexSDK/blob/main/quantum_graph_partitioning.ipynb)
+
+- [Quantum Job Sequencing](https://github.com/dynexcoin/DynexSDK/blob/main/quantum_job_sequencing.ipynb)
+
+- [Quantum Number Partitioning](https://github.com/dynexcoin/DynexSDK/blob/main/quantum_number_partitioning.ipynb)
+
+- [Quantum Set Cover](https://github.com/dynexcoin/DynexSDK/blob/main/quantum_set_cover.ipynb)
+
+- [Quantum Vertex Cover](https://github.com/dynexcoin/DynexSDK/blob/main/quantum_vertex_cover.ipynb)
+
+
 ## Advanced Examples (Machine Learning)
 
 Quantum computing algorithms for machine learning harness the power of quantum mechanics to enhance various aspects of machine learning tasks. As both, quantum computing and neuromorphic computing are sharing similar features, these algorithms can also be computed efficiently on the Dynex platform – but without the limitations of limited qubits, error correction or availability:
