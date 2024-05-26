@@ -1,0 +1,5 @@
+# Advanced Examples (Financial Services)
+
+Quantum computing represents a transformative leap forward for the financial services industry, poised to redefine the landscapes of risk management, fraud detection, portfolio optimization, and beyond with unparalleled computational power. By harnessing the principles of quantum mechanics, financial institutions can unlock new potentials in analyzing vast datasets, optimizing asset allocations, and executing transactions with groundbreaking speed and precision.
+
+- [Example: Quantum Portfolio Optimisation](https://github.com/dynexcoin/DynexSDK/blob/main/Dynex_Portfolio_Optimisation.ipynb) | Scientific Background: Sakuler, Wolfgang & Oberreuter, Johannes & Aiolfi, Riccardo & Asproni, Luca & Roman, Branislav & Schiefer, Jürgen. (2023). A real world test of Portfolio Optimization with Quantum Annealing. 10.21203/rs.3.rs-3959774/v1. 
