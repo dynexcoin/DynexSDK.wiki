@@ -63,6 +63,8 @@ Theoretical Computer Science
 
 - [Quantum Vertex Cover](https://github.com/dynexcoin/DynexSDK/blob/main/quantum_vertex_cover.ipynb)
 
+- [Quantum k-means Clustering](https://github.com/dynexcoin/DynexSDK/blob/main/quantum_kmeans_clustering.ipynb)
+
 
 ## Advanced Examples (Machine Learning)
 
