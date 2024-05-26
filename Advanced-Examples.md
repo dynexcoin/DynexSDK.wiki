@@ -49,6 +49,8 @@ As quantum computing technology continues to mature, its application in the tele
 - [Example: Quantum Sudoku Algorithm](https://github.com/dynexcoin/DynexSDK/blob/main/QuantumSudoku.ipynb) | Scientific background: Timothy Resnick, Sudoku at the Intersection of Classical and Quantum Computing, University of Auckland, NZ, Centre for Discrete Mathematics and
 Theoretical Computer Science
 
+Explore also examples demonstrating how to solve NP problems using quantum algorithms, including number partitioning, vertex cover, and more. These examples showcase the power of our quantum computing platform in tackling complex computational challenges efficiently. Dive into these practical applications to understand how quantum algorithms can revolutionize problem-solving in various fields.
+
 - [Quantum Binary Integer Linear Programming](https://github.com/dynexcoin/DynexSDK/blob/main/quantum_BILP.ipynb)
 
 - [Quantum Graph Partitioning](https://github.com/dynexcoin/DynexSDK/blob/main/quantum_graph_partitioning.ipynb)
