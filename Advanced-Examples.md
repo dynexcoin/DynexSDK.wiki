@@ -40,6 +40,8 @@ As quantum computing technology continues to mature, its application in the tele
 
 ## Advanced Examples (Algorithms)
 
+Explore our examples demonstrating how to solve NP problems using quantum algorithms, including number partitioning, vertex cover, and more. These examples showcase the power of our quantum computing platform in tackling complex computational challenges efficiently. Dive into these practical applications to understand how quantum algorithms can revolutionize problem-solving in various fields.
+
 - [Example: Enhancing MaxCut Solutions: Dynex’s Benchmark Performance on G70 Using Quantum Computing](https://github.com/dynexcoin/DynexSDK/blob/main/maxcut/G70_dynex.ipynb)
 
 - [Example: Quantum Single Image Super-Resolution](https://github.com/dynexcoin/DynexSDK/tree/main/Quantum-SISR) | Scientific background: Choong HY, Kumar S, Van Gool L. Quantum Annealing for Single Image Super-Resolution. InProceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition 2023 (pp. 1150-1159).
@@ -48,8 +50,6 @@ As quantum computing technology continues to mature, its application in the tele
 
 - [Example: Quantum Sudoku Algorithm](https://github.com/dynexcoin/DynexSDK/blob/main/QuantumSudoku.ipynb) | Scientific background: Timothy Resnick, Sudoku at the Intersection of Classical and Quantum Computing, University of Auckland, NZ, Centre for Discrete Mathematics and
 Theoretical Computer Science
-
-Explore also examples demonstrating how to solve NP problems using quantum algorithms, including number partitioning, vertex cover, and more. These examples showcase the power of our quantum computing platform in tackling complex computational challenges efficiently. Dive into these practical applications to understand how quantum algorithms can revolutionize problem-solving in various fields.
 
 - [Quantum Binary Integer Linear Programming](https://github.com/dynexcoin/DynexSDK/blob/main/quantum_BILP.ipynb)
 
