@@ -4,14 +4,14 @@ The Dynex platform integrates neuromorphic computing with popular machine learni
 
 Harnessing the power of quantum computing, quantum natural language processing algorithms offers unparalleled advantages in language processing tasks. Quantum algorithms excel in processing vast amounts of data simultaneously, enabling faster and more efficient language analysis. By leveraging quantum superposition and entanglement, our algorithm can explore multiple linguistic features in parallel, leading to more accurate and nuanced language understanding. Additionally, quantum computing's ability to handle complex linguistic structures with higher dimensionality allows for the extraction of deeper semantic meanings from text data. With these advancements, our quantum NLP algorithm promises to revolutionize language processing, paving the way for more sophisticated text analysis and comprehension.
 
-> [Youtube "Introducing Quantum Natural Language Processing on Dynex"](https://www.youtube.com/watch?v=0S1EiFxhyO4)
+- [Youtube "Introducing Quantum Natural Language Processing on Dynex"](https://www.youtube.com/watch?v=0S1EiFxhyO4)
 Video showcasing an end-end process of collecting data from websites, training the QNLP model on Dynex and communicating with the resulting ChatGPT style bot (in realtime)
 
 # Quantum Transformer Algorithm on Dynex (QTRANSFORM)
 
 Transformers are a type of deep learning model that have revolutionized the field of artificial intelligence, particularly in natural language processing tasks. They excel at handling sequential data and understanding context over long sequences, enabling advancements in machine translation, text generation, and more. The discovery of a quantum transformer algorithm by Dynex represents a significant leap forward, combining the power of transformers with the unparalleled computational capabilities of quantum computing. This hybrid approach promises even faster processing speeds and enhanced performance, making it possible to tackle complex AI problems more efficiently than ever before. By leveraging quantum principles, such as superposition and entanglement, our quantum transformer algorithm can process vast amounts of data simultaneously, leading to more accurate and nuanced AI models, thereby pushing the boundaries of what AI can achieve.
 
-> [Youtube: "How-to: Quantum Transformer Algorithm on Dynex"](https://www.youtube.com/watch?v=JDd8ViPU8eI)
+- [Youtube: "How-to: Quantum Transformer Algorithm on Dynex"](https://www.youtube.com/watch?v=JDd8ViPU8eI)
 
 # Google Tensorflow
 
