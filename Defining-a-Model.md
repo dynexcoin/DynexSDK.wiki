@@ -60,7 +60,7 @@ This shows us that the model has been successfully assigned and converted to QUB
 
 ## Discrete Quadratic Model (DQM)
 
-The discrete quadratic model (DQM) is a polynomial over discrete variables, with all terms of degree two or less, where a discrete variable represents some collection of distinct values, such as {red, green, blue, yellow} or {3.2, 67}, which are called the variable’s cases.
+The [discrete quadratic model](https://docs.ocean.dwavesys.com/en/latest/concepts/dqm.html) (DQM) is a polynomial over discrete variables, with all terms of degree two or less, where a discrete variable represents some collection of distinct values, such as {red, green, blue, yellow} or {3.2, 67}, which are called the variable’s cases.
 
 Example:
 
