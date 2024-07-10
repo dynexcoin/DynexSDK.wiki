@@ -72,6 +72,24 @@ sampleset = sampler.sample(num_reads=1000, annealing_time = 10);
 print(sampleset)
 ```
 
+Returns:
+
+```
+[DYNEX] SAMPLER INITIALISED
+[DYNEX|TESTNET] *** WAITING FOR READS ***
+╭────────────┬──────────┬─────────────────┬─────────────┬───────────┬───────────────────────────┬────────────┬─────────┬────────────────╮
+│   DYNEXJOB │   QUBITS │   QUANTUM GATES │   BLOCK FEE │ ELAPSED   │ WORKERS READ              │ CIRCUITS   │ STEPS   │ GROUND STATE   │
+├────────────┼──────────┼─────────────────┼─────────────┼───────────┼───────────────────────────┼────────────┼─────────┼────────────────┤
+│         -1 │       16 │              44 │           0 │           │ *** WAITING FOR READS *** │            │         │                │
+╰────────────┴──────────┴─────────────────┴─────────────┴───────────┴───────────────────────────┴────────────┴─────────┴────────────────╯
+
+[DYNEX] FINISHED READ AFTER 0.83 SECONDS
+[DYNEX] SAMPLESET READY
+  num_widget_a num_widget_b energy num_oc. is_sat. is_fea.
+0            2            3  -18.0       1 arra...    True
+['INTEGER', 1 rows, 1 samples, 2 variables]
+```
+
 ## Discrete Quadratic Model (DQM)
 
 The [discrete quadratic model](https://docs.ocean.dwavesys.com/en/latest/concepts/dqm.html) (DQM) is a polynomial over discrete variables, with all terms of degree two or less, where a discrete variable represents some collection of distinct values, such as {red, green, blue, yellow} or {3.2, 67}, which are called the variable’s cases.
