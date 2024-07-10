@@ -26,6 +26,24 @@ sampleset = sampler.sample(num_reads=1000, annealing_time = 10);
 print(sampleset)
 ```
 
+Returns:
+
+```
+[DYNEX] SAMPLER INITIALISED
+[DYNEX|TESTNET] *** WAITING FOR READS ***
+╭────────────┬──────────┬─────────────────┬─────────────┬───────────┬───────────────────────────┬────────────┬─────────┬────────────────╮
+│   DYNEXJOB │   QUBITS │   QUANTUM GATES │   BLOCK FEE │ ELAPSED   │ WORKERS READ              │ CIRCUITS   │ STEPS   │ GROUND STATE   │
+├────────────┼──────────┼─────────────────┼─────────────┼───────────┼───────────────────────────┼────────────┼─────────┼────────────────┤
+│         -1 │       11 │              15 │           0 │           │ *** WAITING FOR READS *** │            │         │                │
+╰────────────┴──────────┴─────────────────┴─────────────┴───────────┴───────────────────────────┴────────────┴─────────┴────────────────╯
+
+[DYNEX] FINISHED READ AFTER 0.95 SECONDS
+[DYNEX] SAMPLESET READY
+  x1 x2 x3 energy num_oc.
+0  0  1  1   -1.5       1
+['BINARY', 1 rows, 1 samples, 3 variables]
+```
+
 ## Constraint Quadratic Model (CQM)
 
 Dimod's [dimod.ConstrainedQuadraticModel](https://docs.ocean.dwavesys.com/en/stable/docs_dimod/reference/models.html#dimod.ConstrainedQuadraticModel) (CQM) contains linear and quadratic biases for problems formulated as constrained quadratic models as well as additional information such as variable labels, offsets, and equality and inequality constraints.
