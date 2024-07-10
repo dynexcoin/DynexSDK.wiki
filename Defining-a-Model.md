@@ -164,6 +164,24 @@ sampleset = sampler.sample(num_reads=1000, annealing_time = 10);
 print(sampleset)
 ```
 
+Returns:
+
+```
+[DYNEX] SAMPLER INITIALISED
+[DYNEX|TESTNET] *** WAITING FOR READS ***
+╭────────────┬──────────┬─────────────────┬─────────────┬───────────┬───────────────────────────┬────────────┬─────────┬────────────────╮
+│   DYNEXJOB │   QUBITS │   QUANTUM GATES │   BLOCK FEE │ ELAPSED   │ WORKERS READ              │ CIRCUITS   │ STEPS   │ GROUND STATE   │
+├────────────┼──────────┼─────────────────┼─────────────┼───────────┼───────────────────────────┼────────────┼─────────┼────────────────┤
+│         -1 │       10 │              11 │           0 │           │ *** WAITING FOR READS *** │            │         │                │
+╰────────────┴──────────┴─────────────────┴─────────────┴───────────┴───────────────────────────┴────────────┴─────────┴────────────────╯
+
+[DYNEX] FINISHED READ AFTER 0.75 SECONDS
+[DYNEX] SAMPLESET READY
+   0  1 energy num_oc.
+0  1  0   -1.0       1
+['BINARY', 1 rows, 1 samples, 2 variables]
+```
+
 ## SAT Model
 
 Given clauses of a SAT problem:
