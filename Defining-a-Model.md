@@ -107,7 +107,7 @@ Returns:
 scissors beats paper
 ```
 
-## Quadratic Unconstrained Binary Optimization (QUBO) Model
+## Quadratic Unconstrained Binary Optimization Model (QUBO)
 
 Quadratic unconstrained binary optimization (QUBO), also known as unconstrained binary quadratic programming (UBQP), is a combinatorial optimization problem with a wide range of applications from finance and economics to machine learning.
 
