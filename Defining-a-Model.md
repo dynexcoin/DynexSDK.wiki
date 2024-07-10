@@ -18,15 +18,13 @@ The model can be defined with:
 model = dynex.BQM(bqm)
 ```
 
-Returns:
+This model can then be sampled with the following command on the Dynex platform:
 
 ```
-[DYNEX] MODEL CONVERTED TO QUBO
-[DYNEX] PRECISION SET TO 0.0001
-[DYNEX] QUBO: Constant offset of the binary quadratic model: 0.0
+sampler = dynex.DynexSampler(model, mainnet=False);
+sampleset = sampler.sample(num_reads=1000, annealing_time = 10);
+print(sampleset)
 ```
-
-This shows us that the model has been successfully assigned and converted to QUBO, which is the default input definition for the Ising/QUBO samplers running on the Dynex Platform. We also get information about the precision of the model (if the precision is not fitting in fp64, it is recommended to increase / change the factors of the model) and the constant offset (Constant energy offset associated with the model) of our [binary quadratic model](https://docs.ocean.dwavesys.com/en/stable/docs_dimod/reference/models.html#bqm-class), all of which is determined automatically by the class.
 
 ## Constraint Quadratic Model (CQM)
 
@@ -48,15 +46,13 @@ The model can be defined with:
 model = dynex.CQM(cqm)
 ```
 
-Returns:
+This model can then be sampled with the following command on the Dynex platform:
 
 ```
-[DYNEX] MODEL CONVERTED TO QUBO
-[DYNEX] PRECISION SET TO 0.1
-[DYNEX] QUBO: Constant offset of the binary quadratic model: 3000.0
+sampler = dynex.DynexSampler(model, mainnet=False);
+sampleset = sampler.sample(num_reads=1000, annealing_time = 10);
+print(sampleset)
 ```
-
-This shows us that the model has been successfully assigned and converted to QUBO, which is the default input definition for the Ising/QUBO samplers running on the Dynex Platform. We also get information about the precision of the model (if the precision is not fitting in fp64, it is recommended to increase / change the factors of the model) and the constant offset (Constant energy offset associated with the model) of our [binary quadratic model](https://docs.ocean.dwavesys.com/en/stable/docs_dimod/reference/models.html#bqm-class), all of which is determined automatically by the class.
 
 ## Discrete Quadratic Model (DQM)
 
@@ -124,15 +120,13 @@ bqm = dimod.BinaryQuadraticModel.from_qubo(Q, offset = 0.0)
 model = dynex.BQM(bqm)
 ```
 
-Returns:
+This model can then be sampled with the following command on the Dynex platform:
 
 ```
-[DYNEX] MODEL CONVERTED TO QUBO
-[DYNEX] PRECISION SET TO 0.0001
-[DYNEX] QUBO: Constant offset of the binary quadratic model: 0.0
+sampler = dynex.DynexSampler(model, mainnet=False);
+sampleset = sampler.sample(num_reads=1000, annealing_time = 10);
+print(sampleset)
 ```
-
-This shows us that the model has been successfully assigned and converted to QUBO, which is the default input definition for the Ising/QUBO samplers running on the Dynex Platform. We also get information about the precision of the model (if the precision is not fitting in fp64, it is recommended to increase / change the factors of the model) and the constant offset (Constant energy offset associated with the model) of our [binary quadratic model](https://docs.ocean.dwavesys.com/en/stable/docs_dimod/reference/models.html#bqm-class), all of which is determined automatically by the class.
 
 ## SAT Model
 
@@ -151,4 +145,10 @@ The model can be defined with:
 model =  dynex.SAT(clauses)
 ```
 
-For SAT models, no output is being generated as the Dynex Platform supports SAT and MAXSAT problems natively.
+This model can then be sampled with the following command on the Dynex platform:
+
+```
+sampler = dynex.DynexSampler(model, mainnet=False);
+sampleset = sampler.sample(num_reads=1000, annealing_time = 10);
+print(sampleset)
+```
