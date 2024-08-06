@@ -108,6 +108,24 @@ Quantum circuits provide a visual representation of the sequence of operations p
 
 Here is an example of an actual quantum circuit:
 
+```
+dev = qml.device("default.qubit", wires=2)
+
+@qml.qnode(dev)
+def circuit(theta):
+    qml.Hadamard(wires = 0)
+    qml.CNOT(wires = [0,1])
+    qml.RZ(theta, wires = 0)
+    return qml.probs(wires = [0,1])
+
+# We set up the values for the input parameter
+theta = 0.1
+
+# draw circuit:
+_ = qml.draw_mpl(circuit, style="black_white", expansion_strategy="device")(theta)
+```
+
+
 # Unitary Matrices
 
 # Quantum Annealing
