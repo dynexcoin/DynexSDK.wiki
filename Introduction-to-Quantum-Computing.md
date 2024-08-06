@@ -82,7 +82,21 @@ This notation, |·|^2 is called the "mod squared", and is simply multiplication 
 
 Colloquially, we often refer to observing the qubit in state |0> after measurement as a "measurement outcome of 0", and similarly for |1> In other words, if we measure a |0> we can map that to a classical "0" and if we measure a |1> we can map that to a classical "1". After measurement, the qubit itself remains in the observed state. This means we can't tell right away what some original state |ψ>=α|0>+β|1> might have been. Measurement has given us just a single bit of information, 0 or 1, that we associate with the corresponding outcome. In order to determine the full state, we must take many, many measurements in order to estimate the outcome probabilities, and thus α and β.
 
+### Operations on Qubit States
 
+Now that we have the starting and ending components of a quantum algorithm, we need the final ingredient that happens in between: the manipulation of qubit states. Qubit states are vectors, so we need a mathematical means of modifying a vector |ψ> to produce another vector |ψ'>:
+
+![](https://github.com/dynexcoin/DynexSDK/blob/main/img/eq13.png)
+
+What sends a 2-dimensional vector to another 2-dimensional vector? Multiplication by a 2x2 matrix U, 
+
+![](https://github.com/dynexcoin/DynexSDK/blob/main/img/eq14.png)
+
+But not just any matrix will do. The matrix must preserve the normalization of the state. Even after an operation, the measurement outcome probabilities must sum to 1, i.e., |α'>^2+|β'>^2=1. There is a special class of matrices that preserves the length of quantum states: unitary matrices. Their defining property is that UU✝=I where the ✝ indicates the taking complex conjugate of all elements in the transpose of U and I is the 2x2 identity matrix. As you progress through the rest of this module, you will become familiar with many common unitary operations.
+
+### Quantum Computing in a Nutshell
+
+With that, you now know enough to perform simple computations on a single qubit! Everything is linear algebra: qubit states are linear combinations of basis vectors |0> and |1> and operations on them are performed by matrices. Furthermore, the coefficients of those linear combinations tell us about the likelihood of a qubit being in one of those two states after measurement. Preparing states, performing operations, and taking measurements are the building blocks of all quantum algorithms. In the next few sections, we will formalize these ideas, and you will be introduced to a wide variety of common operations and a more formal description of measurement. But first, we'll explore a different representation of quantum computation: quantum circuits.
 
 # Quantum Circuits
 
