@@ -18,7 +18,7 @@ Under the hood, the mathematical framework of quantum computing is linear algebr
 
 ![](https://github.com/dynexcoin/DynexSDK/blob/main/img/eq1.png)
 
-This is tedious to write, though, so in quantum computing (and more generally, in quantum mechanics) we use a type of shorthand notation called Dirac notation, or bra-ket notation. The state vector of a qubit is called a ket, the notation for which is |.> What goes in between the | and > is a label to denote particular state. The two states above, in bra-ket notation, are expressed like so:
+This is tedious to write, though, so in quantum computing (and more generally, in quantum mechanics) we use a type of shorthand notation called Dirac notation, or bra-ket notation. The state vector of a qubit is called a ket, the notation for which is |·> What goes in between the | and > is a label to denote particular state. The two states above, in bra-ket notation, are expressed like so:
 
 ![](https://github.com/dynexcoin/DynexSDK/blob/main/img/eq2.png)
 
