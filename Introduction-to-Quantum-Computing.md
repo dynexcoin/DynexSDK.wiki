@@ -72,6 +72,18 @@ Alternatively, you can work purely in bra-ket notation. The inner product is lin
 
 ![](https://github.com/dynexcoin/DynexSDK/blob/main/img/eq11.png)
 
+### Measurement of Outcome Probabilities
+
+Creating qubit states and putting them in superposition happens at the beginning of an algorithm. In order to perform a meaningful quantum computation, we'll need a way to get information from the qubits at the end of an algorithm. That is, we need a way to measure qubits. Measurement in quantum computing is probabilistic. When we measure, we can't see whether a qubit is in a superposition, rather we observe the qubit either in state |0> or state |1> The amplitudes α and β contain the information about the probability of each of those outcomes:
+
+![](https://github.com/dynexcoin/DynexSDK/blob/main/img/eq12.png)
+
+This notation, |·|^2 is called the "mod squared", and is simply multiplication of a number by its complex conjugate, i.e. |α|^2=αα*,  Since there are only two possible outcomes for the measurement, it must be that these probabilities sum to  for a valid qubit state; this is why quantum states must be normalized (|α|^2+|β|^2=1).
+
+Colloquially, we often refer to observing the qubit in state |0> after measurement as a "measurement outcome of 0", and similarly for |1> In other words, if we measure a |0> we can map that to a classical "0" and if we measure a |1> we can map that to a classical "1". After measurement, the qubit itself remains in the observed state. This means we can't tell right away what some original state |ψ>=α|0>+β|1> might have been. Measurement has given us just a single bit of information, 0 or 1, that we associate with the corresponding outcome. In order to determine the full state, we must take many, many measurements in order to estimate the outcome probabilities, and thus α and β.
+
+
+
 # Quantum Circuits
 
 # Unitary Matrices
