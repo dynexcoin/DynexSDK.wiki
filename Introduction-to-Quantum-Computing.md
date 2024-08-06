@@ -108,6 +108,8 @@ Quantum circuits provide a visual representation of the sequence of operations p
 
 Here is an example of an actual quantum circuit:
 
+![](https://github.com/dynexcoin/DynexSDK/blob/main/img/circ1.png)
+
 ```
 dev = qml.device("default.qubit", wires=2)
 
