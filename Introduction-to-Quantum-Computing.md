@@ -12,6 +12,8 @@ Quantum computing involves manipulating qubits to solve complex problems. To und
 - A method to measure a qubit to determine its state
 - Techniques to manipulate the qubit's state for computation
 
+### Mathematical Representation of Qubits
+
 Under the hood, the mathematical framework of quantum computing is linear algebra. A qubit is represented by a state, which is a column vector of two elements. The two most basic ones are the analogues of a bit's "0" and "1" state, which are represented by the following two vectors:
 
 ![](https://github.com/dynexcoin/DynexSDK/blob/main/img/eq1.png)
@@ -39,6 +41,10 @@ Another feature of the computational basis is that its states are normalized to 
 ![](https://github.com/dynexcoin/DynexSDK/blob/main/img/eq5.png)
 
 When a basis consists of two normalized, orthogonal vectors, is it called an orthonormal basis.
+
+### Superposition
+
+Of course, |0> and |1> are not the only possible states for a qubit (otherwise, they wouldn't be any different than bits!). What makes qubits so special is that they can exist in a superposition state somewhere "between"  and  Mathematically, the state of a qubit in superposition is a linear combination of the basis states,
 
 # Quantum Circuits
 
