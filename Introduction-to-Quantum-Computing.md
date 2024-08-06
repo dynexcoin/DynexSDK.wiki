@@ -44,7 +44,33 @@ When a basis consists of two normalized, orthogonal vectors, is it called an ort
 
 ### Superposition
 
-Of course, |0> and |1> are not the only possible states for a qubit (otherwise, they wouldn't be any different than bits!). What makes qubits so special is that they can exist in a superposition state somewhere "between"  and  Mathematically, the state of a qubit in superposition is a linear combination of the basis states,
+Of course, |0> and |1> are not the only possible states for a qubit (otherwise, they wouldn't be any different than bits!). What makes qubits so special is that they can exist in a superposition state somewhere "between" |0> and |1> Mathematically, the state of a qubit in superposition is a linear combination of the basis states,
+
+![](https://github.com/dynexcoin/DynexSDK/blob/main/img/eq6.png)
+
+where α and β are complex numbers such that
+
+![](https://github.com/dynexcoin/DynexSDK/blob/main/img/eq7.png)
+
+and the * indicates the complex conjugate. These α and β are called amplitudes, or probability amplitudes. The amplitudes carry information about the relative strength of |0> and |1> in the state.
+
+Tip. A common misconception is that a qubit in a superposition of two states is in both states at the same time. This is false; the qubit is only ever in one state. It's just that sometimes, that state may be a linear combination of the basis states.
+
+Now that we have complex numbers in the mix, we have to be a bit more careful. Let's suppose we have two states
+
+![](https://github.com/dynexcoin/DynexSDK/blob/main/img/eq8.png)
+
+and we would like to take the inner product between them, <φ|ψ> First, we must compute the bra of  When a qubit is in a superposition of the basis states, we can compute the bra by taking the bra of each basis state one at a time, remembering to take the conjugate of the amplitudes:
+
+![](https://github.com/dynexcoin/DynexSDK/blob/main/img/eq9.png)
+
+With more interesting quantum states, the inner product tells us something about the overlap, or, in a sense, similarity between two states. The result of the inner product is a complex number. If it's 0, the two states are orthogonal, and if it is 1, they are the same and the state is normalized (as we observed when we computed the inner product of |1> with itself). There are two ways to compute the inner product of two superposition states. You could write out the matrices:
+
+![](https://github.com/dynexcoin/DynexSDK/blob/main/img/eq10.png)
+
+Alternatively, you can work purely in bra-ket notation. The inner product is linear, and we can compute the inner product by expanding out the expression, much like we would a polynomial in algebra:
+
+![](https://github.com/dynexcoin/DynexSDK/blob/main/img/eq11.png)
 
 # Quantum Circuits
 
