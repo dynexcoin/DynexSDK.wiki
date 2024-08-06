@@ -100,6 +100,14 @@ With that, you now know enough to perform simple computations on a single qubit!
 
 # Quantum Circuits
 
+## Visualizing Quantum Algorithms
+
+Now that we understand what qubits are, the next crucial step is to explore how quantum computations are represented. Quantum computation entails the meaningful manipulation and measurement of qubits. To achieve this, we need a standardized method to write quantum algorithms and protocols, one that is independent of specific hardware or programming languages.
+
+Quantum circuits provide a visual representation of the sequence of operations performed on qubits during computation. Think of quantum circuits as a recipe or set of instructions that detail what operations to perform on each qubit and when to perform them. By arranging and executing these operations in specific ways, we can implement various quantum algorithms.
+
+Here is an example of an actual quantum circuit:
+
 # Unitary Matrices
 
 # Quantum Annealing
