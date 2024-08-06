@@ -127,6 +127,10 @@ theta = 0.1
 _ = qml.draw_mpl(circuit, style="black_white", expansion_strategy="device")(theta)
 ```
 
+(If you've ever studied Boolean logic circuits in a computer science course, you'll notice that quantum circuits have a similar appearance.)
+
+In this section, we'll explore quantum circuits in general. You'll learn how to interpret them and construct them using a set of abstract operations. In the next section, we'll present an example of a quantum circuit used in a quantum algorithm, specifically focusing on the well-known quantum teleportation protocol. Following that, you'll delve into the details of these operations, understanding their appearance and their effects on the qubits.
+
 
 # Unitary Matrices
 
