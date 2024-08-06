@@ -22,7 +22,7 @@ This is tedious to write, though, so in quantum computing (and more generally, i
 
 ![](https://github.com/dynexcoin/DynexSDK/blob/main/img/eq2.png)
 
-Quite often, we will see the notation |v> which represents a qubit in some arbitrary state labelled by v.
+Quite often, we will see the notation |ψ> which represents a qubit in some arbitrary state labelled by ψ.
 
 Bra-ket notation gets its name for a reason: for every ket, there is an associated bra. A bra is like a ket turned on its side. It is a row vector, where each element in the vector is the complex conjugate of the corresponding element in the ket. (More formally, a bra is the conjugate transpose of a ket.) The notation for bras is the reverse of the notation for kets:
 
