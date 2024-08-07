@@ -177,6 +177,46 @@ The final step of any quantum computation is a measurement of one or more of the
 
 While the measurements look like a "layer" of the circuit, they are not counted in the calculation of depth.
 
+## Quantum Circuits in Dynex using PennyLane
+
+In PennyLane, a quantum circuit is represented by a quantum function. These are just regular Python functions, with some special properties: they must apply one or more quantum operations, and return one or more quantum measurements.
+
+Suppose we would like to write a circuit for 2 qubits. By default in PennyLane, qubits (wires) are ordered numerically starting from 0 (which corresponds to the top qubit in the circuit). In pseudocode, a quantum function looks something like this:
+
+```
+import dynex
+import dynex_circuit
+import pennylane as qml
+
+def my_quantum_function(params):
+
+    # Single-qubit operations with no input parameters
+    qml.Gate1(wires=0)
+    qml.Gate2(wires=1)
+
+    # A single-qubit operation with an input parameter
+    qml.Gate3(params[0], wires=0)
+
+    # Two-qubit operation with no input parameter on wires 0 and 1
+    qml.TwoQubitGate1(wires=[0, 1])
+
+    # Two-qubit operation with an input parameter on wires 0 and 1
+    qml.TwoQubitGate2(params[1], wires=[0, 1])
+
+    # Return the result of a measurement
+    return qml.Measurement(wires=[0, 1])
+```
+
+You can see how operations on qubits are applied one per line. Each operation indicates which qubits it acts on, and some operations also take input parameters. Let's look at an example.
+
+Consider the following circuit:
+
+![](https://github.com/dynexcoin/DynexSDK/blob/main/img/circ1.png)
+
+Let's build the quantum function `circuit` that implements this quantum circuit an returns the probabilities. The RZ gate depends on a parameter θ so the function will also depend on one real parameter theta.
+
+
+
 # Unitary Matrices
 
 # Quantum Annealing
