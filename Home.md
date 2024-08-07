@@ -164,7 +164,13 @@ Result:
 
 # Tools for Quantum Algorithm Development on Dynex
  
-Dynex's platform supports a variety of tools for creating and working with QUBO/Ising models and quantum gate circuits with the integration of PennyLane and IBM Qiskit for hybrid quantum-classical algorithms and the use of OpenQASM for standardized quantum circuit descriptions. Dimod offers a shared API for samplers, providing classes for quadratic and higher-order models, along with reference examples and abstract base classes for constructing new samplers. PyQUBO enables the easy creation of QUBOs or Ising models from flexible mathematical expressions, with automatic constraint validation and parameter tuning. AutoQUBO by Fujitsu Research automates the conversion of Python functions to QUBO representations, enabling the use of Ising machines like those on the Dynex Platform to solve combinatorial optimization problems. Qubolite, developed by the Lamarr Institute, is a lightweight toolbox in NumPy for creating, analyzing, and solving QUBO instances, incorporating cutting-edge research algorithms. Additionally, PennyLane, IBM Qiskit, Google Circ or OpenQASM circuits can be natively executed and measured on the Dynex n.Quantum platform, demonstrating the seamless integration of these advanced computational tools on the Dynex platform.
+Dynex's platform supports a variety of tools for creating and working with both n.quantum gate circuits and n.quantum annealing models:
+
+For quantum gate circuits, support for tools such as Qiskit, Cirq, Pennylane, and OpenQASM are seamlessly integrated into the Dynex platform, enabling users to leverage these advanced quantum gate circuit languages. This enables the execution of well-known quantum algorithms like Shor's algorithm for efficient problem-solving in number theory, Grover's algorithm for database search, Simon's algorithm for finding hidden periods, or the Deutsch-Josza algorithm for determining the parity of a function.
+
+For n.quantum annealing, tools like Dimod offer a shared API for samplers and provide classes for quadratic and higher-order models. PyQUBO allows the easy creation of QUBOs or Ising models from flexible mathematical expressions, complete with automatic constraint validation and parameter tuning. AutoQUBO by Fujitsu Research automates the conversion of Python functions to QUBO representations, facilitating the use of Ising machines on the Dynex platform to solve combinatorial optimization problems. Qubolite, developed by the Lamarr Institute, is a lightweight toolbox in NumPy for creating, analyzing, and solving QUBO instances, incorporating cutting-edge research algorithms. 
+
+This comprehensive support ensures that both quantum gate circuits and quantum annealing models can be efficiently executed on the Dynex neuromorphic computing platform.
 
 - [Tools for Quantum Algorithm Development on Dynex](https://github.com/dynexcoin/DynexSDK/wiki/Tools-for-Quantum-Algorithm-Development-on-Dynex)
 
