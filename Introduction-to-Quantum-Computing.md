@@ -149,6 +149,22 @@ The qubits have to start somewhere, in the sense that they must be initialized t
 
 Note: If the initial state is not given explicitly, it is typically safe to assume that all qubits start in state |0>.
 
+## Gates and Operations
+
+Operations on qubits are often called gates. There are many different types of gates, which have different effects on the qubits. Some gates affect only one qubit at a time, whereas others might affect two (or more!) qubits.
+
+As a starting point, in the circuits below, we'll represent different types of gates by different shapes. A shape on a wire indicates a gate acting on the specified qubit at that point in time. On that note, quantum circuits are read from left to right. For example, in the diagram below we are first applying a triangle gate to each of qubits 0 and 2, followed by a rectangle gate that acts on both qubits 0 and 1 while a circle gate acts on qubit 2, etc.
+
+![](https://github.com/dynexcoin/DynexSDK/blob/main/img/fig3.png)
+
+Quantum operations that act on separate qubits can be applied in parallel. For example, note that the pentagon on qubit 0 can be "pushed" to the left, and applied at the same time as the rectangle on qubits 1 and 2:
+
+![](https://github.com/dynexcoin/DynexSDK/blob/main/img/fig4.png)
+
+We can do this when there is empty space in a circuit, provided that we maintain the chain of dependency of the gates. For example, we could not move the rectangle on qubits 0 and 1 any earlier, because the triangle on qubit 0 has to occur first, even though qubit 1 is not doing anything in the meantime. We can thus visualize a circuit as a sequence of layers.
+
+![](https://github.com/dynexcoin/DynexSDK/blob/main/img/fig5.png)
+
 # Unitary Matrices
 
 # Quantum Annealing
