@@ -24,34 +24,26 @@ Quantum Computing (QC) has ushered in a new era of computation, promising to sol
 
 [Qubolite on the Dynex Platform](https://github.com/dynexcoin/qubolite)
 
+# PennyLane
+
+Dynex supports PennyLane circuits. PennyLane.ai is a cutting-edge software framework designed for quantum machine learning, quantum computing, and quantum chemistry applications. Developed by Xanadu, PennyLane bridges the gap between quantum hardware and classical machine learning libraries, enabling the creation and optimization of hybrid quantum-classical algorithms. By integrating seamlessly with popular machine learning libraries such as TensorFlow and PyTorch, PennyLane allows researchers and developers to leverage the power of quantum computing to solve complex problems in various fields. Its versatile and user-friendly interface supports a wide range of quantum devices and simulators, making it an invaluable tool for advancing the frontiers of quantum technology and research.
+
+[PennyLane](https://pennylane.ai/)
+
 # IBM Qiskit
 
-Thanks to groundbreaking research from [Richard H. Warren](https://arxiv.org/pdf/1405.2354.pdf), it is possible to directly translate Qiskit quantum circuits into Dynex Neuromorphic chips. The concept behind is a direct translation of Qiskit objects, but instead of running on IBM Q, the circuits are executed on the Dynex Neuromorphic platform. Here is an example of a one-qubit adder circuit using this approach:
+Dynex supports IBM Qiskit circuits. IBM Qiskit is a comprehensive open-source quantum computing software development framework created by IBM. It is designed to enable researchers, developers, and enthusiasts to create and execute quantum algorithms on real quantum hardware and simulators. Qiskit provides a robust set of tools and libraries for quantum programming, including modules for quantum circuits, quantum algorithms, and quantum applications across various domains such as chemistry, machine learning, and optimization. By offering access to IBM's advanced quantum processors through the IBM Quantum Experience cloud platform, Qiskit democratizes quantum computing, allowing users to experiment with and develop new quantum technologies. Its integration with classical computing resources and compatibility with other scientific computing frameworks make it a powerful resource for pushing the boundaries of what is possible in quantum computing research and application.
 
-```
-from dynexsdk.qiskit import QuantumRegister, ClassicalRegister
-from dynexsdk.qiskit import QuantumCircuit, execute
+[IBM Qiskit](https://www.ibm.com/quantum/qiskit)
 
-# Input Registers: a = qi[0]; b = qi[1]; ci = qi[2]
-qi = QuantumRegister(3)
-ci = ClassicalRegister(3)
+# Google CIRQ
 
-# Output Registers: s = qo[0]; co = qo[1]
-qo = QuantumRegister(2)
-co = ClassicalRegister(2)
-circuit = QuantumCircuit(qi,qo,ci,co)
+Dynex supports Google's Cirq. Google Cirq is an open-source quantum computing framework developed by Google, tailored specifically for creating, simulating, and executing quantum circuits on Google's quantum processors. Cirq is designed to be highly efficient and user-friendly, providing developers and researchers with a powerful platform to develop quantum algorithms and run them on actual quantum hardware. The framework includes a suite of tools for building and optimizing quantum circuits, along with comprehensive support for noise modeling and quantum error correction, essential for practical quantum computations. By integrating seamlessly with classical computing environments and offering detailed simulation capabilities, Cirq enables the exploration of quantum computing's potential in solving complex problems across various scientific and industrial domains. Its focus on near-term quantum devices makes it a crucial resource for advancing quantum computing research and applications, fostering innovation, and bridging the gap between theoretical and practical quantum computing.
 
-# Define adder circuit
-for idx in range(3):
-    circuit.ccx(qi[idx], qi[(idx+1)%3], qo[1])
-for idx in range(3):
-    circuit.cx(qi[idx], qo[0])
+[Google Cirq](https://quantumai.google/cirq)
 
-circuit.measure(qo, co)
+# OpenQASM
 
-# Run
-execute(circuit)
+At the core of Dynex' capability to execute quantum gate circuits stands OpenQASM. OpenQASM (Open Quantum Assembly Language) is a standardized intermediate representation for describing quantum circuits and algorithms, developed to facilitate the communication and execution of quantum programs across different quantum computing platforms. It serves as a bridge between high-level quantum programming languages and the low-level instructions executed by quantum hardware. OpenQASM's syntax and structure resemble classical assembly languages, but it is specifically designed to capture the operations and measurements pertinent to quantum computing. By providing a common language for expressing quantum programs, OpenQASM promotes interoperability and portability, allowing researchers and developers to write quantum algorithms that can be run on various types of quantum processors. Its adoption as a standard language helps streamline the development of quantum software, fostering collaboration and innovation in the rapidly evolving field of quantum computing.
 
-```
-
-- [Dynex Qiskit Package (Github)](https://github.com/dynexcoin/Dynex-Qiskit)
+[OpenQASM](https://openqasm.com/)
