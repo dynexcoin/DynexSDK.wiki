@@ -35,7 +35,7 @@ You can also join the [Dynex workspace on Slack](https://join.slack.com/t/dynex-
 
 ### Dynex n.Quantum Computing in Practice
 
-- [Tools for Quantum Algorithm Development](https://github.com/dynexcoin/DynexSDK/wiki/Tools-for-Quantum-Algorithm-Development)
+- [Tools for Quantum Algorithm Development on Dynex](https://github.com/dynexcoin/DynexSDK/wiki/Tools-for-Quantum-Algorithm-Development-on-Dynex)
 - [Quantum Machine Learning](https://github.com/dynexcoin/DynexSDK/wiki/Quantum-Machine-Learning)
 - [Special Purpose Quantum Computing](https://github.com/dynexcoin/DynexSDK/wiki/Special-Purpose-Quantum-Computing)
 
