@@ -137,6 +137,17 @@ _ = qml.draw_mpl(circuit, style="black_white", expansion_strategy="device")(para
 
 In this section, we'll explore quantum circuits in general. You'll learn how to interpret them and construct them using a set of abstract operations. In the next section, we'll present an example of a quantum circuit used in a quantum algorithm, specifically focusing on the well-known quantum teleportation protocol. Following that, you'll delve into the details of these operations, understanding their appearance and their effects on the qubits.
 
+## Wires and Registers
+
+A circuit starts with a collection of wires that represent a set of qubits. Qubits are ordered from top to bottom, and typically labelled numerically in the same order. We will label starting from 0 to match most quantum programming frameworks. A group of qubits together is called a quantum register.
+
+![](https://github.com/dynexcoin/DynexSDK/blob/main/img/fig1.png)
+
+The qubits have to start somewhere, in the sense that they must be initialized to some state at the beginning of a computation. A typical choice is for all qubits to start in state |0> but this may not always be the case. Therefore, it is common in circuit diagrams to indicate the initial states explicitly, like so:
+
+![](https://github.com/dynexcoin/DynexSDK/blob/main/img/fig2.png)
+
+Note: If the initial state is not given explicitly, it is typically safe to assume that all qubits start in state |0>.
 
 # Unitary Matrices
 
