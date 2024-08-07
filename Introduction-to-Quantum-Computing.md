@@ -44,7 +44,7 @@ When a basis consists of two normalized, orthogonal vectors, is it called an ort
 
 ### Superposition
 
-Of course, |0> and |1> are not the only possible states for a qubit (otherwise, they wouldn't be any different than bits!). What makes qubits so special is that they can exist in a superposition state somewhere "between" |0> and |1> Mathematically, the state of a qubit in superposition is a linear combination of the basis states,
+Of course, |0> and |1> are not the only possible states for a qubit (otherwise, they wouldn't be any different than bits!). What makes qubits so special is that they can exist in a superposition state somewhere "between" |0> and |1>. Mathematically, the state of a qubit in superposition is a linear combination of the basis states,
 
 ![](https://github.com/dynexcoin/DynexSDK/blob/main/img/eq6.png)
 
