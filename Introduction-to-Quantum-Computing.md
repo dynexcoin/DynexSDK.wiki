@@ -348,11 +348,11 @@ The quantum annealing process can be described through the following steps:
 
 The mathematical formulation of quantum annealing involves the use of Hamiltonians and the Schrödinger equation. The initial Hamiltonian, \( H_0 \), typically represents a simple superposition state, such as a uniform distribution over all possible states. The final Hamiltonian, \( H_P \), encodes the optimization problem. The total Hamiltonian, \( H(t) \), evolves over time \( t \) as:
 
-\[ H(t) = (1 - \frac{t}{T}) H_0 + \frac{t}{T} H_P \]
+![](https://github.com/dynexcoin/DynexSDK/blob/main/img/eq3_1.png)
 
 where \( T \) is the total annealing time. The system's wave function \( \Psi(t) \) evolves according to the Schrödinger equation:
 
-\[ i\hbar \frac{\partial}{\partial t} \Psi(t) = H(t) \Psi(t) \]
+![](https://github.com/dynexcoin/DynexSDK/blob/main/img/eq2_2.png)
 
 By solving this equation, we can determine the system's state at any point in time and ultimately find the ground state of \( H_P \), which corresponds to the optimal solution.
 
