@@ -318,6 +318,64 @@ As a consequence of this definition, unitary matrices have a very particular str
 
 # Quantum Annealing
 
+Quantum annealing is a specialized quantum computing paradigm designed to address combinatorial optimization problems more efficiently than classical approaches. Unlike general-purpose quantum computing, which relies on quantum gates and qubits to perform complex computations, quantum annealing leverages quantum mechanics to find the minimum energy state of a system, effectively solving optimization problems.
+
+## Theoretical Foundation of Quantum Annealing
+
+### Classical Annealing
+
+To understand quantum annealing, it is instructive to first consider classical annealing, a process derived from metallurgy. In metallurgy, annealing involves heating a material and then gradually cooling it to remove defects and achieve a stable, low-energy configuration. Analogously, simulated annealing in computational terms is an optimization algorithm that explores a large solution space by allowing probabilistic transitions to both higher and lower energy states, with the probability of accepting higher energy states decreasing over time.
+
+### Quantum Mechanics and Annealing
+
+Quantum annealing extends the concept of annealing into the quantum domain by exploiting two fundamental principles of quantum mechanics: superposition and tunneling.
+
+1. **Superposition**: In classical computing, a bit exists in one of two states, 0 or 1. In contrast, a quantum bit (qubit) can exist in a superposition of states, simultaneously representing both 0 and 1. This property allows quantum annealers to explore multiple solutions simultaneously, providing a parallelism that is unattainable with classical bits.
+
+2. **Quantum Tunneling**: In classical annealing, the algorithm may become trapped in local minima, unable to escape due to high energy barriers. Quantum tunneling allows qubits to pass through these barriers, enabling the system to explore a wider solution space and potentially find the global minimum more efficiently.
+
+### Quantum Annealing Process
+
+The quantum annealing process can be described through the following steps:
+
+1. **Initialization**: The system is initialized in a superposition of all possible states. Mathematically, this is represented by a quantum wave function that encompasses all potential solutions.
+
+2. **Hamiltonian Evolution**: The system evolves according to a time-dependent Hamiltonian. The Hamiltonian is a function that describes the total energy of the system. Initially, the Hamiltonian represents the superposition state, but it gradually evolves into a problem-specific Hamiltonian that encodes the optimization problem.
+
+3. **Adiabatic Theorem**: According to the adiabatic theorem of quantum mechanics, if the evolution of the Hamiltonian is sufficiently slow, the system will remain in its ground state. As the Hamiltonian transitions from the initial state to the problem-specific state, the system's ground state corresponds to the optimal solution of the problem.
+
+### Mathematical Representation
+
+The mathematical formulation of quantum annealing involves the use of Hamiltonians and the Schrödinger equation. The initial Hamiltonian, \( H_0 \), typically represents a simple superposition state, such as a uniform distribution over all possible states. The final Hamiltonian, \( H_P \), encodes the optimization problem. The total Hamiltonian, \( H(t) \), evolves over time \( t \) as:
+
+\[ H(t) = (1 - \frac{t}{T}) H_0 + \frac{t}{T} H_P \]
+
+where \( T \) is the total annealing time. The system's wave function \( \Psi(t) \) evolves according to the Schrödinger equation:
+
+\[ i\hbar \frac{\partial}{\partial t} \Psi(t) = H(t) \Psi(t) \]
+
+By solving this equation, we can determine the system's state at any point in time and ultimately find the ground state of \( H_P \), which corresponds to the optimal solution.
+
+### Measurement and Readout
+
+Once the annealing process is complete, the system's state is measured to obtain the solution. Measurement collapses the superposition into one of the basis states, with the probability of each state determined by its amplitude in the wave function. The state with the lowest energy, ideally, represents the optimal solution to the problem.
+
+## Quantum Annealing Algorithms and Protocols
+
+Quantum annealing algorithms are designed to leverage the principles of quantum mechanics to solve specific types of optimization problems. These algorithms are typically implemented using quantum circuits, which provide a visual and mathematical representation of the sequence of operations performed on qubits during the annealing process.
+
+### Quantum Circuits
+
+Quantum circuits are a graphical representation of the operations performed on qubits throughout a computation. Each operation, or gate, in the circuit corresponds to a specific transformation applied to the qubits. In the context of quantum annealing, these operations guide the evolution of the system's Hamiltonian from the initial state to the problem-specific state.
+
+Quantum circuits consist of horizontal lines representing qubits and vertical lines or symbols representing quantum gates. The sequence of gates dictates the evolution of the qubits' states. By carefully designing these circuits, we can implement various quantum annealing algorithms to solve optimization problems.
+
+### Example of a Quantum Circuit
+
+Consider a simple quantum annealing circuit designed to solve a two-qubit optimization problem. The initial state is a superposition of all possible states of the two qubits. The Hamiltonian evolution is implemented using a sequence of quantum gates, and the final state is measured to obtain the solution.
+
+
+
 ### References
 
 [1] C. Albornoz, G. Alonso, M. Andrenkov, P. Angara, A. Asadi, A. Ballon, S. Bapat, L. Botelho, I. De Vlugt, O. Di Matteo, P. Downing, P. Finlay, A. Fumagalli, A. Gardhouse, N. Girard, A. Hayes, J. Izaac, R. Janik, T. Kalajdzievski, A. Kanwar Singh, A. Khomchenko, N. Killoran, I. Kurečić, O. Landon-Cardinal, A. Martin, D. Nino, A. Otto, C. Pere, J. Pickering, J. Soni, D. Wakeham, L. Young. PennyLane Codebook. 2024.
