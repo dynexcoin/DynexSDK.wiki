@@ -33,6 +33,12 @@ You can also join the [Dynex workspace on Slack](https://join.slack.com/t/dynex-
 
 ### Dynex n.Quantum Gate Circuits
 
+### Use Cases and Applications
+
+- [Quantum Algorithm Development](https://github.com/dynexcoin/DynexSDK/wiki/Quantum-Algorithm-Development)
+- [Quantum Machine Learning](https://github.com/dynexcoin/DynexSDK/wiki/Quantum-Machine-Learning)
+- [Special Purpose Quantum Computing](https://github.com/dynexcoin/DynexSDK/wiki/Special-Purpose-Quantum-Computing)
+
 # Guides
 
 Computing on Quantum or neuromorphic systems is fundamentally different than using traditional hardware and is a very active area of research with new algorithms surfacing almost on a weekly basis. Our guides are step-by-step instructions on how to utilise neuromorphic computing with the Dynex SDK. These examples are just some of multiple possibilities to perform machine learning tasks. However, they can be easily adopted to other use cases.
