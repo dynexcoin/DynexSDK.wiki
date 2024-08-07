@@ -184,9 +184,7 @@ In PennyLane, a quantum circuit is represented by a quantum function. These are 
 Suppose we would like to write a circuit for 2 qubits. By default in PennyLane, qubits (wires) are ordered numerically starting from 0 (which corresponds to the top qubit in the circuit). In pseudocode, a quantum function looks something like this:
 
 ```
-import dynex
-import dynex_circuit
-import pennylane as qml
+# Pseudocode
 
 def my_quantum_function(params):
 
@@ -215,6 +213,15 @@ Consider the following circuit:
 
 Let's build the quantum function `circuit` that implements this quantum circuit an returns the probabilities. The RZ gate depends on a parameter θ so the function will also depend on one real parameter theta.
 
+We will get familiar with all of these gates soon enough. For now, you'll need to know that the gate labelled H is implemented via `qml.Hadamard`, the second one is a two-qubit gate called CNOT (`qml.CNOT`), and the third one is an RZ which we can call via `qml.RZ`. We return the probabilities by using `qml.probs`. Here's the circuit in PennyLane.
+
+```
+def circuit(params):
+    qml.Hadamard(wires = 0)
+    qml.CNOT(wires = [0,1])
+    qml.RZ(params[0], wires = 0)
+    return qml.probs(wires = [0,1])
+```
 
 
 # Unitary Matrices
