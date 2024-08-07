@@ -346,34 +346,86 @@ The quantum annealing process can be described through the following steps:
 
 ### Mathematical Representation
 
-The mathematical formulation of quantum annealing involves the use of Hamiltonians and the Schrödinger equation. The initial Hamiltonian, \( H_0 \), typically represents a simple superposition state, such as a uniform distribution over all possible states. The final Hamiltonian, \( H_P \), encodes the optimization problem. The total Hamiltonian, \( H(t) \), evolves over time \( t \) as:
+The mathematical formulation of quantum annealing involves the use of Hamiltonians and the Schrödinger equation. The initial Hamiltonian, H_0, typically represents a simple superposition state, such as a uniform distribution over all possible states. The final Hamiltonian, H_P, encodes the optimization problem. The total Hamiltonian, H(t), evolves over time t as:
 
 ![](https://github.com/dynexcoin/DynexSDK/blob/main/img/eq3_1.png)
 
-where \( T \) is the total annealing time. The system's wave function \( \Psi(t) \) evolves according to the Schrödinger equation:
+where T is the total annealing time. The system's wave function ψ(t) evolves according to the Schrödinger equation:
 
 ![](https://github.com/dynexcoin/DynexSDK/blob/main/img/eq3_2.png)
 
-By solving this equation, we can determine the system's state at any point in time and ultimately find the ground state of \( H_P \), which corresponds to the optimal solution.
+By solving this equation, we can determine the system's state at any point in time and ultimately find the ground state of H_P, which corresponds to the optimal solution.
 
 ### Measurement and Readout
 
 Once the annealing process is complete, the system's state is measured to obtain the solution. Measurement collapses the superposition into one of the basis states, with the probability of each state determined by its amplitude in the wave function. The state with the lowest energy, ideally, represents the optimal solution to the problem.
 
-## Quantum Annealing Algorithms and Protocols
+## Quantum Annealing on Dynex
 
-Quantum annealing algorithms are designed to leverage the principles of quantum mechanics to solve specific types of optimization problems. These algorithms are typically implemented using quantum circuits, which provide a visual and mathematical representation of the sequence of operations performed on qubits during the annealing process.
+The Dynex platform also excels in computing Ising and QUBO problems, which play a pivotal role in the field of quantum computing, establishing themselves as the de-facto standard for mapping complex optimization and machine learning problems onto quantum systems. These frameworks are instrumental in leveraging the unique capabilities of quantum computers to solve problems that are intractable for classical computers.
 
-### Quantum Circuits
+The Ising model, originally introduced in statistical mechanics, describes a system of spins that can be in one of two states. This model has been adapted to represent optimization problems, where the goal is to minimize an energy function describing the interactions between spins. Similarly, the QUBO framework represents optimization problems with binary variables, where the objective is to minimize a quadratic polynomial. Both models are equivalent and can be transformed into one another, allowing a broad range of problems to be addressed using either formulation.
 
-Quantum circuits are a graphical representation of the operations performed on qubits throughout a computation. Each operation, or gate, in the circuit corresponds to a specific transformation applied to the qubits. In the context of quantum annealing, these operations guide the evolution of the system's Hamiltonian from the initial state to the problem-specific state.
+The significance of Ising and QUBO problems in quantum computing lies in their natural fit with quantum annealing and gate-based quantum algorithms. Quantum annealers, for instance, directly implement the Ising model to find the ground state of a system, which corresponds to the optimal solution of the problem. This method exploits quantum tunnelling and entanglement to escape local minima, offering a potential advantage over classical optimization techniques. Gate-based quantum computers, on the other hand, use quantum algorithms like the Quantum Approximate Optimization Algorithm (QAOA) to solve QUBO problems. These algorithms use quantum superposition and interference to explore the solution space more efficiently than classical algorithms, potentially leading to faster solution times for certain problems.
 
-Quantum circuits consist of horizontal lines representing qubits and vertical lines or symbols representing quantum gates. The sequence of gates dictates the evolution of the qubits' states. By carefully designing these circuits, we can implement various quantum annealing algorithms to solve optimization problems.
+The adoption of Ising and QUBO as standards in quantum computing is due to their versatility and the direct mapping of various optimization and machine learning tasks onto quantum hardware. From logistics and finance to drug discovery and artificial intelligence, the ability to frame problems within the Ising or QUBO model opens up new avenues for solving complex challenges with quantum computing. This standardization also facilitates the development of quantum algorithms and the benchmarking of quantum hardware, accelerating progress in the quantum computing field.
 
-### Example of a Quantum Circuit
+Using the Dynex SDK for n.quantum computing is straight forward:
 
-Consider a simple quantum annealing circuit designed to solve a two-qubit optimization problem. The initial state is a superposition of all possible states of the two qubits. The Hamiltonian evolution is implemented using a sequence of quantum gates, and the final state is measured to obtain the solution.
+```
+import dynex
+import pyqubo
 
+# create a QUBO problem:
+N = 15 
+K = 3 
+numbers = [4.8097315016016315, 4.325157567810298, 2.9877429101815127, 
+           3.199880179616316, 0.5787939511978596, 1.2520928214246918, 
+           2.262867466401502, 1.2300003067401255, 2.1601079352817925, 
+           3.63753899583021, 4.598232793833491, 2.6215815162575646, 
+           3.4227134835783364, 0.28254151584552023, 4.2548151473817075] 
+  
+q = Array.create('q', N, 'BINARY') 
+H = sum(numbers[i] * q[i] for i in range(N)) + 5.0 * (sum(q) - K)**2 
+model = H.compile() 
+Q, offset = model.to_qubo(index_label=True)
+
+# Compute:
+sampleset = dynex.sample_qubo(Q, offset, mainnet=True, 
+                              num_reads=1024, annealing_time=200)
+print('Result:',sampleset)
+```
+
+The program above creates a QUBO problem and performs quantum annealing to find the optimal ground state of the problem:
+
+```
+╭────────────┬──────────┬─────────────────┬─────────────┬───────────┬────────────────┬────────────┬─────────┬────────────────╮
+│   DYNEXJOB │   QUBITS │   QUANTUM GATES │   BLOCK FEE │   ELAPSED │   WORKERS READ │   CIRCUITS │   STEPS │   GROUND STATE │
+├────────────┼──────────┼─────────────────┼─────────────┼───────────┼────────────────┼────────────┼─────────┼────────────────┤
+│      28379 │       23 │             128 │        0.00 │      0.63 │              1 │       1000 │     200 │      290466.00 │
+╰────────────┴──────────┴─────────────────┴─────────────┴───────────┴────────────────┴────────────┴─────────┴────────────────╯
+╭────────────┬─────────────────┬────────────┬───────┬──────────┬──────────────┬─────────────────────────────┬───────────┬──────────╮
+│     WORKER │         VERSION │   CIRCUITS │   LOC │   ENERGY │      RUNTIME │                 LAST UPDATE │     STEPS │   STATUS │
+├────────────┼─────────────────┼────────────┼───────┼──────────┼──────────────┼─────────────────────────────┼───────────┼──────────┤
+│ 1061..3ac3 │ 2.3.5.OZM.134.L │       1000 │     0 │     0.00 │ 4.015623094s │ 2024-08-06T18:53:56.173493Z │ 0 (0.00%) │  STOPPED │
+├────────────┼─────────────────┼────────────┼───────┼──────────┼──────────────┼─────────────────────────────┼───────────┼──────────┤
+│ 85ee..69b7 │ 2.3.5.OZM.134.L │       1000 │     0 │     0.00 │ 8.854254444s │ 2024-08-06T18:53:51.334863Z │ 0 (0.00%) │  STOPPED │
+╰────────────┴─────────────────┴────────────┴───────┴──────────┴──────────────┴─────────────────────────────┴───────────┴──────────╯
+[DYNEX] FINISHED READ AFTER 63.32 SECONDS
+[DYNEX] SAMPLESET READY
+Result:
+   0  1  2  3  4  5  6  7  8  9 10 11 12 13 14   energy num_oc.
+0  0  1  0  0  0  0  0  1  0  0  1  0  0  0  0 2.091336       1
+['BINARY', 1 rows, 1 samples, 15 variables]
+```
+
+Learn more:
+
+- [Workflow: Formulation and Sampling](https://github.com/dynexcoin/DynexSDK/wiki/Workflow:-Formulation-and-Sampling)
+- [What is Neuromorphic Quantum Computing?](https://github.com/dynexcoin/DynexSDK/wiki/What-is-Neuromorphic-Computing%3F)
+- [Solving Problems With the Dynex SDK](https://github.com/dynexcoin/DynexSDK/wiki/Solving-Problems-with-the-Dynex-SDK)
+- [Simple Sampling Examples](https://github.com/dynexcoin/DynexSDK/wiki/Simple-Sampling-Examples)
+- [Advanced Examples](https://github.com/dynexcoin/DynexSDK/wiki/Advanced-Examples)
 
 
 ### References
