@@ -1,6 +1,6 @@
-This section explains what neuromorphic computing is and how it works, and introduces the underlying concepts that governs its behaviour. For more in-depth information on neuromorphic computing on the Dynex Platform, see our [docs](https://dynexcoin.org/learn).
+This section explains what neuromorphic quantum computing is and how it works, and introduces the underlying concepts that governs its behaviour. For more in-depth information on neuromorphic computing on the Dynex Platform, see our [n.quantum computing](https://dynex.co/learn/n-quantum-computing).
 
-# Neuromorphic Computing
+# Neuromorphic Quantum Computing
 With the end of Moore’s law approaching and Dennard scaling ending, the computing community is increasingly looking at new technologies to enable continued performance improvements. Among these new technologies are neuromorphic computers. Neuromorphic computing was coined by Carver Mead in the late 1980s and at the time primarily refers to analogue-digital implementations of brain-inspired computing. In recent years, however, the term neuromorphic has come to encompass a broad range of hardware implementations as the field continues to evolve and large-scale funding opportunities have become available for brain-inspired computing systems, including the DARPA Synapse project and the Human Brain Project of the European Union.
 
 ![Neuromorphic Computing](https://github.com/dynexcoin/DynexSDK/blob/main/img/2_JddiiKKDJS99d8skads.png)
