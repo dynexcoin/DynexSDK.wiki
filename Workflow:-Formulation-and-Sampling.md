@@ -66,40 +66,6 @@ The Dynex Neuromorphic Torch layer can be used in any NN model. Welcome to hybri
 
 - [Example: Mode-assisted unsupervised learning of restricted Boltzmann machines (MA-QRBM for Tensorflow)](https://github.com/dynexcoin/QRBM_Tensorflow) | Scientific background: Mode-assisted unsupervised learning of restricted Boltzmann machines, Communications Physics volume 3, Article number:105 (2020)
 
-### Dynex Qiskit Package
-
-Thanks to groundbreaking research from [Richard H. Warren](https://arxiv.org/pdf/1405.2354.pdf), it is possible to directly translate Qiskit quantum circuits into Dynex Neuromorphic chips. The concept behind is a direct translation of Qiskit objects, but instead of running on IBM Q, the circuits are executed on the Dynex Neuromorphic platform. Here is an example of a one-qubit adder circuit using this approach:
-
-```
-from dynexsdk.qiskit import QuantumRegister, ClassicalRegister
-from dynexsdk.qiskit import QuantumCircuit, execute
-
-# Input Registers: a = qi[0]; b = qi[1]; ci = qi[2]
-qi = QuantumRegister(3)
-ci = ClassicalRegister(3)
-
-# Output Registers: s = qo[0]; co = qo[1]
-qo = QuantumRegister(2)
-co = ClassicalRegister(2)
-circuit = QuantumCircuit(qi,qo,ci,co)
-
-# Define adder circuit
-for idx in range(3):
-    circuit.ccx(qi[idx], qi[(idx+1)%3], qo[1])
-for idx in range(3):
-    circuit.cx(qi[idx], qo[0])
-
-circuit.measure(qo, co)
-
-# Run
-execute(circuit)
-
-# Print
-print(circuit)
-```
-
-- [Dynex Qiskit Package (Github)](https://github.com/dynexcoin/Dynex-Qiskit)
-
 ### Dynex Scikit-learn Plugin
 The D-Wave quantum computer has been widely studied as a discrete optimization engine that accepts any problem formulated as quadratic unconstrained binary optimization (QUBO). In 2008, Google and D-Wave published a paper, [Training a Binary Classifier with the Quantum Adiabatic Algorithm](https://arxiv.org/pdf/0811.0416.pdf), which describes how the Qboost ensemble method makes binary classification amenable to quantum computing: the problem is formulated as a thresholded linear superposition of a set of weak classifiers and the D-Wave quantum computer is used to optimize the weights in a learning process that strives to minimize the training error and number of weak classifiers. The Dynex Scikit-Learn plugin provides this QBoost algorithm to use the Dynex Neuromorphic Platform.
 
