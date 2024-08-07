@@ -6,15 +6,22 @@ Introduces the Dynex Neuromorphic Quantum Computing Platform and the Dynex SDK, 
 
 You can also join the [Dynex workspace on Slack](https://join.slack.com/t/dynex-workspace/shared_invite/zt-22eb1n4mo-aXS5zsUBoPs613Dofi8Q4A) to learn more and to interact with the developer community or read the [Dynex SDK Documentation](https://docs.dynexcoin.org/).
 
+### Introduction
+
 - [Introduction to Quantum Computing](https://github.com/dynexcoin/DynexSDK/wiki/Introduction-to-Quantum-Computing)
-- [Welcome to the Dynex Platform](https://github.com/dynexcoin/DynexSDK/wiki/Welcome-to-the-Dynex-Platform)
-- [Workflow: Formulation and Sampling](https://github.com/dynexcoin/DynexSDK/wiki/Workflow:-Formulation-and-Sampling)
 - [What is Neuromorphic Quantum Computing?](https://github.com/dynexcoin/DynexSDK/wiki/What-is-Neuromorphic-Quantum-Computing%3F)
+- [Welcome to the Dynex Platform](https://github.com/dynexcoin/DynexSDK/wiki/Welcome-to-the-Dynex-Platform)
+
+### Dynex n.Quantum Annealing
+
+- [Workflow: Formulation and Sampling](https://github.com/dynexcoin/DynexSDK/wiki/Workflow:-Formulation-and-Sampling)
 - [Solving Problems With the Dynex SDK](https://github.com/dynexcoin/DynexSDK/wiki/Solving-Problems-with-the-Dynex-SDK)
 - [Simple Sampling Examples](https://github.com/dynexcoin/DynexSDK/wiki/Simple-Sampling-Examples)
 - [Advanced Examples](https://github.com/dynexcoin/DynexSDK/wiki/Advanced-Examples)
 - [Appendix: Next Learning Steps](https://github.com/dynexcoin/DynexSDK/wiki/Appendix:-Next-Learning-Steps)
 - [Appendix: Dynex Benchmarks](https://dynex.co/learn/benchmarks)
+
+### Dynex n.Quantum Gate Circuits
 
 # Guides
 
