@@ -33,7 +33,7 @@ You can also join the [Dynex workspace on Slack](https://join.slack.com/t/dynex-
 
 ### Dynex n.Quantum Gate Circuits
 
-### Use Cases and Applications
+### Dynex n.Quantum Computing in Practice
 
 - [Tools for Quantum Algorithm Development](https://github.com/dynexcoin/DynexSDK/wiki/Tools-for-Quantum-Algorithm-Development)
 - [Quantum Machine Learning](https://github.com/dynexcoin/DynexSDK/wiki/Quantum-Machine-Learning)
