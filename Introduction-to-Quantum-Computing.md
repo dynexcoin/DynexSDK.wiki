@@ -352,7 +352,7 @@ The mathematical formulation of quantum annealing involves the use of Hamiltonia
 
 where \( T \) is the total annealing time. The system's wave function \( \Psi(t) \) evolves according to the Schrödinger equation:
 
-![](https://github.com/dynexcoin/DynexSDK/blob/main/img/eq2_2.png)
+![](https://github.com/dynexcoin/DynexSDK/blob/main/img/eq3_2.png)
 
 By solving this equation, we can determine the system's state at any point in time and ultimately find the ground state of \( H_P \), which corresponds to the optimal solution.
 
