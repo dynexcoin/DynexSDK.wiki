@@ -111,6 +111,11 @@ Here is an example of an actual quantum circuit:
 ![](https://github.com/dynexcoin/DynexSDK/blob/main/img/circ1.png)
 
 ```
+import dynex
+import dynex_circuit
+from pennylane import numpy as np
+import pennylane as qml
+
 dev = qml.device("default.qubit", wires=2)
 
 @qml.qnode(dev)
