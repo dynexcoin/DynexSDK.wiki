@@ -12,6 +12,12 @@ You can also join the [Dynex workspace on Slack](https://join.slack.com/t/dynex-
 - [What is Neuromorphic Quantum Computing?](https://github.com/dynexcoin/DynexSDK/wiki/What-is-Neuromorphic-Quantum-Computing%3F)
 - [Welcome to the Dynex Platform](https://github.com/dynexcoin/DynexSDK/wiki/Welcome-to-the-Dynex-Platform)
 
+### Intalling the Dynex SDK
+
+- [Installing the Dynex SDK](https://github.com/dynexcoin/DynexSDK/wiki/Installing-the-Dynex-SDK)
+- [License](https://github.com/dynexcoin/DynexSDK/wiki/License)
+- [Example Usage](https://github.com/dynexcoin/DynexSDK/wiki/Example-Usage)
+
 ### Dynex n.Quantum Annealing
 
 - [Workflow: Formulation and Sampling](https://github.com/dynexcoin/DynexSDK/wiki/Workflow:-Formulation-and-Sampling)
