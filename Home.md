@@ -13,7 +13,7 @@ You can also join the [Dynex workspace on Slack](https://join.slack.com/t/dynex-
 - [Simple Sampling Examples](https://github.com/dynexcoin/DynexSDK/wiki/Simple-Sampling-Examples)
 - [Advanced Examples](https://github.com/dynexcoin/DynexSDK/wiki/Advanced-Examples)
 - [Appendix: Next Learning Steps](https://github.com/dynexcoin/DynexSDK/wiki/Appendix:-Next-Learning-Steps)
-- [Appendix: Dynex Benchmarks](https://dynexcoin.org/learn/dynex-benchmark-(q-score))
+- [Appendix: Dynex Benchmarks](https://dynex.co/learn/benchmarks)
 
 # Guides
 
