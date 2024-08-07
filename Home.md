@@ -22,9 +22,13 @@ You can also join the [Dynex workspace on Slack](https://join.slack.com/t/dynex-
 
 - [Workflow: Formulation and Sampling](https://github.com/dynexcoin/DynexSDK/wiki/Workflow:-Formulation-and-Sampling)
 - [Solving Problems With the Dynex SDK](https://github.com/dynexcoin/DynexSDK/wiki/Solving-Problems-with-the-Dynex-SDK)
+- [Defining a Model](https://github.com/dynexcoin/DynexSDK/wiki/Defining-a-Model)
+- [Sampling Models](https://github.com/dynexcoin/DynexSDK/wiki/Sampling-Models)
+- [Parallel Sampling](https://github.com/dynexcoin/DynexSDK/wiki/Parallel-Sampling)
 - [Simple Sampling Examples](https://github.com/dynexcoin/DynexSDK/wiki/Simple-Sampling-Examples)
 - [Advanced Examples](https://github.com/dynexcoin/DynexSDK/wiki/Advanced-Examples)
 - [Appendix: Next Learning Steps](https://github.com/dynexcoin/DynexSDK/wiki/Appendix:-Next-Learning-Steps)
+- [Appendix: 112 Optimization Problems and their QUBO formulations](https://github.com/dynexcoin/DynexSDK/wiki/112-Optimization-Problems-and-their-QUBO-formulations)
 - [Appendix: Dynex Benchmarks](https://dynex.co/learn/benchmarks)
 
 ### Dynex n.Quantum Gate Circuits
@@ -60,14 +64,6 @@ The following videos are available to explain how to use the Dynex SDK:
 - [HUBO & QUBO and Prime Factorization](https://doi.org/10.61797/ijbic.v3i1.301); Samer Rahmeh, Cali Technology Solutions, Dynex Developers; International Journal of Bioinformatics & Intelligent Computing. 2024; Volume 3(1):45-69, ISSN 2816-8089
 - [Framework for Solving Harrow-Hassidim-Lloyd Problems with Neuromorphic Computing using the Dynex Cloud Computing Platform](https://www.academia.edu/112871175/Framework_for_Solving_Harrow_Hassidim_Lloyd_Problems_with_Neuromorphic_Computing_using_the_Dynex_Cloud_Computing_Platform); Samer Rahmeh, Cali Technology Solutions, Dynex Developers; 112871175; Academia.edu; 2023
 - [Quantum Frontiers on Dynex: Elevating Deep Restricted Boltzmann Machines with Quantum Mode-Assisted Training](https://www.academia.edu/116660843/Quantum_Frontiers_on_Dynex_Elevating_Deep_Restricted_Boltzmann_Machines_with_Quantum_Mode_Assisted_Training); Adam Neumann, Dynex Developers; 116660843, Academia.edu; 2024
-
-# Using the Dynex SDK 
-
-Introduces the Dynex SDK and provides references to usage information. The Dynex Platform is intended to solve arbitrary application problems formulated as quadratic models. Problems submitted directly to the Dynex Platform are in the **binary quadratic model** (BQM) format, unconstrained with binary-valued variables and structured for the topology of the Dynex Chips. They also accept arbitrarily structured quadratic models (QM), constrained or unconstrained, with real, integer, and binary variables. The Dynex Platform, which implement state-of-the-art neuromorphic computations, is designed to accommodate even very large problems.
-
-- [Installing the Dynex SDK](https://github.com/dynexcoin/DynexSDK/wiki/Installing-the-Dynex-SDK)
-- [License](https://github.com/dynexcoin/DynexSDK/wiki/License)
-- [Example Usage](https://github.com/dynexcoin/DynexSDK/wiki/Example-Usage)
 
 # Dynex Circuits: n.Quantum Gate Circuits
 
@@ -116,7 +112,8 @@ print(measure)
 ```
 
 # Dynex Sampler: n.Quantum Annealing
-This guide details limitations on problem size, the range of time allowed for solving problems, etc and input arguments that enable you to configure execution. The following example shows sampling of a QUBO problem:
+
+The following example shows sampling of a QUBO problem using n.quantum annealing on Dynex:
 
 ```
 import dynex
@@ -156,16 +153,6 @@ Result:
 0  0  1  0  0  0  0  0  1  0  0  1  0  0  0  0 2.091336       1
 ['BINARY', 1 rows, 1 samples, 15 variables]
 ```
-
-- [Defining a Model](https://github.com/dynexcoin/DynexSDK/wiki/Defining-a-Model)
-- [Sampling Models](https://github.com/dynexcoin/DynexSDK/wiki/Sampling-Models)
-- [Parallel Sampling](https://github.com/dynexcoin/DynexSDK/wiki/Parallel-Sampling)
-
-# Learning by Examples
-Whether you're just starting out or looking to deepen your understanding of quantum computations, our examples are tailored to help you effectively harness the power of Dynex technology. Explore step-by-step tutorials that demonstrate the platform's capabilities, and gain valuable insights into how to apply these techniques to solve real-world problems. This resource is your gateway to mastering the revolutionary potential of neuromorphic quantum computing with Dynex.
-
-- [Advanced Examples](https://github.com/dynexcoin/DynexSDK/wiki/Advanced-Examples)
-- [112 Optimization Problems and their QUBO formulations](https://github.com/dynexcoin/DynexSDK/wiki/112-Optimization-Problems-and-their-QUBO-formulations)
 
 # Quantum Algorithm Development
 
