@@ -227,13 +227,13 @@ This is mostly it! But we still need to give Dynex a bit more information in ord
 
 ## Defining the Circuit Class for Dynex
 
-In Dynex, a quantum function alone isn't enough to run and execute a PennyLane circuit. To execute a PennyLane circuit on the Dynex Neuromorphic Computing Platform, we simply have to tell the Dynex SDK which class of quantum circuit we want to compute. For PennyLane, we simply use the default device and set the number of qubits (wires) it has:
+In Dynex, a quantum function alone isn't enough to run and execute a PennyLane circuit. To execute a PennyLane circuit on the Dynex Neuromorphic Computing Platform, we also have to tell the Dynex SDK which class of quantum circuit we want to compute. For PennyLane, we use the PennyLane default device and set the number of qubits (wires) it has:
 
 ```
 dev = qml.device("default.qubit", wires=2)
 ``` 
 
-Once we have a device, we need to tell the Dynex SDK that the quantum function represents a PennyLane circuit. We place a PennyLane QNode decorator just on top of the function:
+Once we have a device, we also need to tell the Dynex SDK that the quantum function represents a PennyLane circuit. We place a PennyLane QNode decorator just on top of the function, which is referring to the device `dev` we just defined:
 
 ```
 @qml.qnode(dev)
