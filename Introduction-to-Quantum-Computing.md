@@ -92,7 +92,7 @@ What sends a 2-dimensional vector to another 2-dimensional vector? Multiplicatio
 
 ![](https://github.com/dynexcoin/DynexSDK/blob/main/img/eq14.png)
 
-But not just any matrix will do. The matrix must preserve the normalization of the state. Even after an operation, the measurement outcome probabilities must sum to 1, i.e., |α'>^2+|β'>^2=1. There is a special class of matrices that preserves the length of quantum states: unitary matrices. Their defining property is that UU✝=I where the ✝ indicates the taking complex conjugate of all elements in the transpose of U and I is the 2x2 identity matrix. As you progress through the rest of this module, you will become familiar with many common unitary operations.
+But not just any matrix will do. The matrix must preserve the normalization of the state. Even after an operation, the measurement outcome probabilities must sum to 1, i.e., |α'>^2+|β'>^2=1. There is a special class of matrices that preserves the length of quantum states: unitary matrices. Their defining property is that UU†=I where the † indicates the taking complex conjugate of all elements in the transpose of U and I is the 2x2 identity matrix. As you progress through the rest of this module, you will become familiar with many common unitary operations.
 
 ### Quantum Computing in a Nutshell
 
