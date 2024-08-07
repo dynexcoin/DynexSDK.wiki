@@ -56,7 +56,7 @@ Introduces the Dynex SDK and provides references to usage information. The Dynex
 - [License](https://github.com/dynexcoin/DynexSDK/wiki/License)
 - [Example Usage](https://github.com/dynexcoin/DynexSDK/wiki/Example-Usage)
 
-# Dynex Circuits: Dynex n.Quantum Gate Circuits
+# Dynex Circuits: n.Quantum Gate Circuits
 
 Quantum circuits provide a visual representation of the sequence of operations performed on qubits during computation. Think of quantum circuits as a recipe or set of instructions that detail what operations to perform on each qubit and when to perform them. By arranging and executing these operations in specific ways, we can implement various quantum algorithms.
 
@@ -102,7 +102,7 @@ print(measure)
 [0 0]
 ```
 
-# Dynex Sampler: Dynex n.Quantum Annealing
+# Dynex Sampler: n.Quantum Annealing
 This guide details limitations on problem size, the range of time allowed for solving problems, etc and input arguments that enable you to configure execution. The following example shows sampling of a QUBO problem:
 
 ```
