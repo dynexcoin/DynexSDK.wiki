@@ -223,6 +223,49 @@ def circuit(params):
     return qml.probs(wires = [0,1])
 ```
 
+This is mostly it! But we still need to give Dynex a bit more information in order to run the PennyLane circuit.
+
+## Devices and QNodes
+
+In Dynex, a quantum function alone isn't enough to run and execute a PennyLane circuit. For this we need two extra parts:
+
+- a device to run the circuit on
+- a QNode, which binds the circuit to the device, and executes it
+
+To execute a PennyLane circuit on the Dynex Neuromorphic Computing Platform, we simply have to tell the Dynex SDK which class of quantum circuit we want to compute. For PennyLane, we simply use the default device and set the number of qubits (wires) it has:
+
+```
+dev = qml.device("default.qubit", wires=2)
+``` 
+
+Once we have a device, we need to tell the Dynex SDK that the quantum function represents a PennyLane circuit. We place a PennyLane QNode decorator just on top of the function:
+
+```
+@qml.qnode(dev)
+def circuit(params):
+   ...
+```
+
+Note: On the Dynex platform, quantum gate circuits are being defined as openQASM (.qasm) programs. The Dynex SDK supports multiple circuit definitions and performs and automatic conversion from the provided circuit to openQASM. By placing the QNode decorator on top of the quantum circuit function, the Dynex SDK will understand that it is a PennyLane circuit. Other supported circuit classes are native openQASM, IBM Qiskit or Google Cirq. 
+
+Here's the full code for defining our quantum circuit:
+
+```
+dev = qml.device("default.qubit", wires=2)
+
+@qml.qnode(dev)
+def circuit(params):
+    qml.Hadamard(wires = 0)
+    qml.CNOT(wires = [0,1])
+    qml.RZ(params[0], wires = 0)
+    return qml.probs(wires = [0,1])
+
+# We set up the values for the input parameter
+params = [0.1]
+
+# draw circuit:
+_ = qml.draw_mpl(circuit, style="black_white", expansion_strategy="device")(params)
+```
 
 # Unitary Matrices
 
