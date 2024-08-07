@@ -9,7 +9,7 @@ You can also join the [Dynex workspace on Slack](https://join.slack.com/t/dynex-
 - [Introduction to Quantum Computing](https://github.com/dynexcoin/DynexSDK/wiki/Introduction-to-Quantum-Computing)
 - [Welcome to the Dynex Platform](https://github.com/dynexcoin/DynexSDK/wiki/Welcome-to-the-Dynex-Platform)
 - [Workflow: Formulation and Sampling](https://github.com/dynexcoin/DynexSDK/wiki/Workflow:-Formulation-and-Sampling)
-- [What is Neuromorphic Quantum Computing?](https://github.com/dynexcoin/DynexSDK/wiki/What-is-Neuromorphic-Computing%3F)
+- [What is Neuromorphic Quantum Computing?](https://github.com/dynexcoin/DynexSDK/wiki/What-is-Neuromorphic-Quantum-Computing%3F)
 - [Solving Problems With the Dynex SDK](https://github.com/dynexcoin/DynexSDK/wiki/Solving-Problems-with-the-Dynex-SDK)
 - [Simple Sampling Examples](https://github.com/dynexcoin/DynexSDK/wiki/Simple-Sampling-Examples)
 - [Advanced Examples](https://github.com/dynexcoin/DynexSDK/wiki/Advanced-Examples)
