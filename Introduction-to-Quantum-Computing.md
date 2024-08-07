@@ -294,6 +294,28 @@ This function executes the quantum circuit circuit which we have defined above w
 
 # Unitary Matrices
 
+## Operations on Qubits
+
+Now that we know what qubits are, and how to express computations on them, it's time to make an important transition: what exactly are we doing to the qubits? What are the different possible gates, and how do they work?
+
+![](https://github.com/dynexcoin/DynexSDK/blob/main/img/fig7.png)
+
+We know already that single qubit operations must take valid qubit states to other valid qubit states, and this is done using matrix-vector multiplication by a 2x2 matrix. Given an initial qubit state |ψ> a single-qubit operation U sends
+
+![](https://github.com/dynexcoin/DynexSDK/blob/main/img/eq2_1.png)
+
+where |ψ'> is the new state.
+
+However, recall that qubit state vectors have some special properties - in particular, they are normalized, i.e., have length 1. Thus, any matrix that operates on qubits is going to require a structure that preserves this property. Matrices of this type are called unitary matrices. More formally, an nxn complex-valued matrix U is unitary if
+
+![](https://github.com/dynexcoin/DynexSDK/blob/main/img/eq2_2.png)
+
+where In is the n-dimensional identity matrix. U† is the notation for the conjugate transpose or adjoint of U (i.e., take the transpose of the matrix, and replace each entry with its complex conjugate).
+
+## Unitary Parametrisation
+
+As a consequence of this definition, unitary matrices have a very particular structure. Upon seeing a 2x2 matrix of complex numbers, you might think that we need 8 real numbers to specify it (i.e., 1 complex number per entry, giving 2 real numbers per entry). By working through the exercises in this section, you'll see how consequences of this definition enable us to specify them with only 3 real numbers. This will provide insight into the form of some of the operations you'll see in the upcoming sections.
+
 # Quantum Annealing
 
 ### References
