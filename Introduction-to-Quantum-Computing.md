@@ -165,6 +165,18 @@ We can do this when there is empty space in a circuit, provided that we maintain
 
 ![](https://github.com/dynexcoin/DynexSDK/blob/main/img/fig5.png)
 
+## Circuit Depth
+
+Quantum circuits are algorithms. Just like how we profile code, and study the complexity and resource requirements of regular algorithms and software, we can do the same for quantum circuits to make sure we implement them as efficiently as possible. The number of gates, and the type of gates, are useful metrics. However, one particularly important metric is that of circuit depth. Loosely, the depth is the number of time steps it takes for a circuit to run, if we do things as in-parallel as possible. Alternatively, you can think of it as the number of layers in a circuit.
+
+## Measurements
+
+The final step of any quantum computation is a measurement of one or more of the qubits - after all, we need to get the answer out somehow. A measurement is depicted in a circuit as a box with a dial, as shown below.
+
+![](https://github.com/dynexcoin/DynexSDK/blob/main/img/fig6.png)
+
+While the measurements look like a "layer" of the circuit, they are not counted in the calculation of depth.
+
 # Unitary Matrices
 
 # Quantum Annealing
