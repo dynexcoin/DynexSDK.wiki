@@ -225,7 +225,7 @@ def circuit(params):
 
 This is mostly it! But we still need to give Dynex a bit more information in order to run the PennyLane circuit.
 
-## Devices and QNodes
+## Defining the Circuit Class for Dynex
 
 In Dynex, a quantum function alone isn't enough to run and execute a PennyLane circuit. For this we need two extra parts:
 
