@@ -113,7 +113,6 @@ Here is an example of an actual quantum circuit:
 ```
 import dynex
 import dynex_circuit
-from pennylane import numpy as np
 import pennylane as qml
 
 dev = qml.device("default.qubit", wires=2)
@@ -246,6 +245,10 @@ Note: On the Dynex platform, quantum gate circuits are being defined as openQASM
 Here's the full code for defining our quantum circuit:
 
 ```
+import dynex
+import dynex_circuit
+import pennylane as qml
+
 dev = qml.device("default.qubit", wires=2)
 
 @qml.qnode(dev)
