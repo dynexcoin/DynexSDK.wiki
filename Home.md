@@ -71,7 +71,9 @@ The following videos are available to explain how to use the Dynex SDK:
 - [Framework for Solving Harrow-Hassidim-Lloyd Problems with Neuromorphic Computing using the Dynex Cloud Computing Platform](https://www.academia.edu/112871175/Framework_for_Solving_Harrow_Hassidim_Lloyd_Problems_with_Neuromorphic_Computing_using_the_Dynex_Cloud_Computing_Platform); Samer Rahmeh, Cali Technology Solutions, Dynex Developers; 112871175; Academia.edu; 2023
 - [Quantum Frontiers on Dynex: Elevating Deep Restricted Boltzmann Machines with Quantum Mode-Assisted Training](https://www.academia.edu/116660843/Quantum_Frontiers_on_Dynex_Elevating_Deep_Restricted_Boltzmann_Machines_with_Quantum_Mode_Assisted_Training); Adam Neumann, Dynex Developers; 116660843, Academia.edu; 2024
 
-# Dynex Circuits: n.Quantum Gate Circuits
+# Examples
+
+## Dynex Circuits: n.Quantum Gate Circuits
 
 Quantum circuits provide a visual representation of the sequence of operations performed on qubits during computation. Think of quantum circuits as a recipe or set of instructions that detail what operations to perform on each qubit and when to perform them. By arranging and executing these operations in specific ways, we can implement various quantum algorithms.
 
@@ -117,7 +119,7 @@ print(measure)
 [0 0]
 ```
 
-# Dynex Sampler: n.Quantum Annealing
+## Dynex Sampler: n.Quantum Annealing
 
 The following example shows sampling of a QUBO problem using n.quantum annealing on Dynex:
 
