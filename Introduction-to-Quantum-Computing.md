@@ -116,18 +116,21 @@ import dynex_circuit
 from pennylane import numpy as np
 import pennylane as qml
 
+dev = qml.device("default.qubit", wires=2)
+
 # Define the quantum circuit:
-def circuit(theta):
+@qml.qnode(dev)
+def circuit(params):
     qml.Hadamard(wires = 0)
     qml.CNOT(wires = [0,1])
-    qml.RZ(theta, wires = 0)
+    qml.RZ(params[0], wires = 0)
     return qml.probs(wires = [0,1])
 
-# Input parameter:
-theta = 0.1
+# Input parameters:
+params = [0.1]
 
-# Draw circuit:
-_ = qml.draw_mpl(circuit, style="black_white", expansion_strategy="device")(theta)
+# draw circuit:
+_ = qml.draw_mpl(circuit, style="black_white", expansion_strategy="device")(params)
 ```
 
 (If you've ever studied Boolean logic circuits in a computer science course, you'll notice that quantum circuits have a similar appearance.)
