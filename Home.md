@@ -18,6 +18,10 @@ You can also join the [Dynex workspace on Slack](https://join.slack.com/t/dynex-
 - [License](https://github.com/dynexcoin/DynexSDK/wiki/License)
 - [Example Usage](https://github.com/dynexcoin/DynexSDK/wiki/Example-Usage)
 
+### Dynex n.Quantum Gate Circuits
+
+- [Quantum Gates on Dynex](https://github.com/dynexcoin/DynexSDK/wiki/Quantum-Gates-on-Dynex)
+
 ### Dynex n.Quantum Annealing
 
 - [Workflow: Formulation and Sampling](https://github.com/dynexcoin/DynexSDK/wiki/Workflow:-Formulation-and-Sampling)
@@ -30,10 +34,6 @@ You can also join the [Dynex workspace on Slack](https://join.slack.com/t/dynex-
 - [Appendix: Next Learning Steps](https://github.com/dynexcoin/DynexSDK/wiki/Appendix:-Next-Learning-Steps)
 - [Appendix: 112 Optimization Problems and their QUBO formulations](https://github.com/dynexcoin/DynexSDK/wiki/112-Optimization-Problems-and-their-QUBO-formulations)
 - [Appendix: Dynex Benchmarks](https://dynex.co/learn/benchmarks)
-
-### Dynex n.Quantum Gate Circuits
-
-- [Quantum Gates on Dynex](https://github.com/dynexcoin/DynexSDK/wiki/Quantum-Gates-on-Dynex)
 
 ### Dynex n.Quantum Computing in Practice
 
