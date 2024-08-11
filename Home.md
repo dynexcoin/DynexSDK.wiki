@@ -21,6 +21,7 @@ You can also join the [Dynex workspace on Slack](https://join.slack.com/t/dynex-
 ### Dynex n.Quantum Gate Circuits
 
 - [Quantum Gates on Dynex](https://github.com/dynexcoin/DynexSDK/wiki/Quantum-Gates-on-Dynex)
+- [Dynex Circuit Class](https://github.com/dynexcoin/DynexSDK/wiki/Dynex-Circuit-Class)
 
 ### Dynex n.Quantum Annealing
 
