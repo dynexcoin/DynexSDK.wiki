@@ -26,7 +26,7 @@ measure = dynex_circuit.execute(simple_circuit, params, wires, debugging=False, 
 print('Mesaure:',measure)
 ```
 
-## Parameters:
+## Parameters
 - circuit: A circuit in one of the following formats: [openQASM, PennyLane, Qiskit, Cirq] (circuit class)
 - params: Parameters for circuit execution (`list`)
 - wires: number of qubits (`int`)
@@ -38,7 +38,7 @@ print('Mesaure:',measure)
 - shots: Sets the minimum number of solutions to retrieve from the network. Works both on mainnet=False and mainnet=True (Default: 1). Typically used for situations where not only the best global optimum (sampleset.first) is required, but multiple optima from different workers (`int`).
 - description: Defines the description for the job, which is shown in Dynex job dashboards as well as in the network explorer (`string`)
 
-## Sampling Parameters:
+## Sampling Parameters
 
 - num_reads: Defines the number of parallel samples to be performed (`int` value in the range of [32, MAX_NUM_READS] as defined in your license)
 - annealing_time: Defines the number of integration steps for the sampling. Models are being converted into neuromorphic circuits, which are then simulated with ODE integration by the participating workers (`int` value in the range of [1, MAX_ANNEALING_TIME] as defined in your license)
@@ -54,6 +54,6 @@ print('Mesaure:',measure)
 - bnb: Use alternative branch-and-bound sampling when in mainnet=False (`bool`)
 - block_fee: For spot compute, computing jobs on the Dynex platform are being prioritised by the block fee which is being offered for computation. If this parameter is not specified, the current average block fee on the platform is being charged. To set an individual block fee for the sampling, specify this parameter, which is the amount of DNX in nanoDNX (1 DNX = 1,000,000,000 nanoDNX) 
 
-## Returns:
+## Returns
 - Returns the measurement based on the parameter 'measure'
 
