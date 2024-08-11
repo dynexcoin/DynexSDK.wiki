@@ -53,3 +53,55 @@ The truth table for the Fredkin gate is:
 |1|1|0|1|0|1| 
 |1|1|1|1|1|1|
 
+# Hadamard (H) Gate
+
+The Hadamard gate creates a superposition of basis states.
+
+# Controlled-Z (CZ) Gate
+
+The CZ gate applies a Pauli-Z operation to the target qubit if the control qubit is in the state —1.
+
+# Controlled-Rotation-X (CRX) Gate
+
+The CRX gate applies a rotation around the X-axis to the target qubit if the control qubit is —1.
+
+# Controlled-Rotation-Y (CRY) Gate
+
+The CRY gate applies a rotation around the Y-axis to the target qubit if the control qubit is —1.
+
+# Controlled-Rotation-Z (CRZ) Gate
+
+The CRZ gate applies a rotation around the Z-axis to the target qubit if the control qubit is —1
+
+# T Gate
+
+The T gate applies a phase shift of π/4 (or 45 degrees).
+
+# Basis Embedding Gate
+
+A general basis transformation can be represented by a unitary matrix U. For example, let’s consider the transformation to the Fourier basis. The discrete Fourier transform (DFT) matrix for a single qubit
+is the Hadamard matrix H.
+
+# Controlled Phase Shift Gate
+
+A Controlled Phase Shift gate CRk applies a phase shift Rk to the target qubit if the control qubit is in the state |1⟩. This can be generalized to CR(φ) for any phase shift φ. This means the target qubit acquires a phase φ only if the control qubit is |1⟩.
+
+# Controlled Qubit Unitary (CU) Gate
+
+For a controlled unitary gate CU with control qubit qj and target qubit qi, the operation can be represented as:
+CU = (I 0 / 0 U) where I is the identity matrix applied when the control qubit is |0⟩, and U is the unitary operation applied when the control qubit is |1⟩.
+
+# Quantum Fourier Transform (QFT)
+
+For an n-qubit system, the QFT can be decomposed into a series of Hadamard gates and controlled phase shift gates. Specifically,
+for a 2-qubit QFT, it involves the following steps: 
+
+1. Apply a Hadamard gate to the first qubit.
+2. Apply a controlled phase shift Rk to the first qubit controlled by the second qubit. 
+3. Swap the qubits.
+4. Apply a Hadamard gate to the second qubit.
+5. Apply a controlled phase shift Rk−1 to the second qubit controlled by the first qubit.
+
+# The Adjoint (Dagger)
+
+The adjoint of a gate U is denoted U† and its matrix elements are the complex conjugates of the transposed elements of U. When translating these into the AQC framework, we follow the same procedure as for the original gates but apply the complex conjugation.
