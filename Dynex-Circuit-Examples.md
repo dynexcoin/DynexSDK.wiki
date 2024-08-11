@@ -113,6 +113,6 @@ This [Shor’s algorithm](https://en.wikipedia.org/wiki/Shor%27s_algorithm) circ
 
 5. **Post-Processing**: The sampled result is used to calculate the period, from which the factors of 𝑁 are derived.
 
-[Shor’s algorithm](https://en.wikipedia.org/wiki/Shor%27s_algorithm) leverages quantum parallelism and the QFT to efficiently factorize large integers, a problem that is classically hard but feasible with quantum computing. This circuit is a practical implementation of Shor’s algorithm, targeting specific numbers like 𝑁=35 with a randomly chosen base 𝑎=12. The algorithm iteratively searches for the period 𝑟, and once found, uses it to derive the prime factors of 𝑁.
+Shor’s algorithm leverages quantum parallelism and the QFT to efficiently factorize large integers, a problem that is classically hard but feasible with quantum computing. This circuit is a practical implementation of Shor’s algorithm, targeting specific numbers like 𝑁=35 with a randomly chosen base 𝑎=12. The algorithm iteratively searches for the period 𝑟, and once found, uses it to derive the prime factors of 𝑁.
 
 - [Simple Shor Integer Factorisation Circuit](https://github.com/dynexcoin/DynexSDK/blob/main/circuit_example_shor.ipynb)
