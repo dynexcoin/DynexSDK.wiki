@@ -92,6 +92,15 @@ The truth table for the Toffoli gate is:
 |1|1|0|1|1|1| 
 |1|1|1|1|1|0|
 
+Here’s how the Toffoli gate (also known as the CCNOT or Controlled-Controlled-NOT gate) is represented in PennyLane, OpenQASM, and Qiskit:
+
+Toffoli (CCNOT) Gate:
+- PennyLane: `qml.Toffoli(wires=[0, 1, 2])`
+- OpenQASM: `ccx q[0], q[1], q[2];`
+- Qiskit: `qc.ccx(0, 1, 2)`
+
+In each of these frameworks, the Toffoli gate flips the state of the target qubit (qubit 2) if both control qubits (qubits 0 and 1) are in the |1⟩ state. The qubits are specified by their indices in the quantum register.
+
 # Fredkin (SWAP) Gate
 
 The Fredkin gate swaps the last two bits if and only if the first bit is 1. 
@@ -108,9 +117,27 @@ The truth table for the Fredkin gate is:
 |1|1|0|1|0|1| 
 |1|1|1|1|1|1|
 
+Here’s how the Fredkin (SWAP) gate is represented in PennyLane, OpenQASM, and Qiskit:
+
+Fredkin (SWAP) Gate:
+- PennyLane: `qml.SWAP(wires=[1, 2])`
+- OpenQASM: `swap q[1], q[2];`
+- Qiskit: `qc.swap(1, 2)`
+
+In each of these frameworks, the SWAP gate exchanges the quantum states of the two specified qubits. In this example, the states of qubits 1 and 2 are swapped. The qubits are specified by their indices in the quantum register.
+
 # Hadamard (H) Gate
 
 The Hadamard gate creates a superposition of basis states.
+
+Here’s how the Hadamard (H) gate is represented in PennyLane, OpenQASM, and Qiskit:
+
+Hadamard (H) Gate:
+- PennyLane: `qml.Hadamard(wires=0)`
+- OpenQASM: `h q[0];`
+- Qiskit: `qc.h(0)`
+
+In each of these frameworks, the Hadamard gate is applied to the specified qubit (qubit 0 in this example), placing it in an equal superposition of the |0⟩ and |1⟩ states. The qubits are specified by their indices in the quantum register.
 
 # Controlled-Z (CZ) Gate
 
