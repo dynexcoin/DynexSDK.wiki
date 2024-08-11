@@ -3,3 +3,4 @@
 - [Qiskit Circuit on Dynex](https://github.com/dynexcoin/DynexSDK/blob/main/circuit_example_qiskit.ipynb)
 - [Medium Sized Circuit](https://github.com/dynexcoin/DynexSDK/blob/main/circuit_example_medium.ipynb)
 - [Complex Circuit on Dynex (1)](https://github.com/dynexcoin/DynexSDK/blob/main/circuit_example_complex_1.ipynb)
+- [Complex Circuit on Dynex (2)](https://github.com/dynexcoin/DynexSDK/blob/main/circuit_example_complex_2.ipynb)
