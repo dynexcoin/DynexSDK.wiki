@@ -143,9 +143,27 @@ In each of these frameworks, the Hadamard gate is applied to the specified qubit
 
 The CZ gate applies a Pauli-Z operation to the target qubit if the control qubit is in the state —1.
 
+Here’s how the Controlled-Z (CZ) gate is represented in PennyLane, OpenQASM, and Qiskit:
+
+Controlled-Z (CZ) Gate:
+- PennyLane: `qml.CZ(wires=[0, 1])`
+- OpenQASM: `cz q[0], q[1];`
+- Qiskit: `qc.cz(0, 1)`
+
+In each of these frameworks, the CZ gate applies a Z gate (phase flip) to the target qubit (qubit 1) if the control qubit (qubit 0) is in the |1⟩ state. The qubits are specified by their indices in the quantum register.
+
 # Controlled-Rotation-X (CRX) Gate
 
 The CRX gate applies a rotation around the X-axis to the target qubit if the control qubit is —1.
+
+Here’s how the Controlled-Rotation-X (CRX) gate is represented in PennyLane, OpenQASM, and Qiskit:
+
+Controlled-Rotation-X (CRX) Gate:
+- PennyLane: `qml.CRX(angle, wires=[0, 1])`
+- OpenQASM: `crx(angle) q[0], q[1];`
+- Qiskit: `qc.crx(angle, 0, 1)`
+
+In each of these frameworks, the CRX gate applies an RX rotation to the target qubit (qubit 1) by the specified angle, only if the control qubit (qubit 0) is in the |1⟩ state. The qubits are specified by their indices in the quantum register.
 
 # Controlled-Rotation-Y (CRY) Gate
 
