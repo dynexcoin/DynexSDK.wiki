@@ -18,8 +18,24 @@ The truth table for the CNOT gate is:
 | Control | Target | Control (out) | Target (out) |
 | ------- | ------ | ------------- | ------------ |
 |0|0|0|0| 
-0|1|0|1| 
-1|0|1|1| 
-1|1|1|0|
+|0|1|0|1| 
+|1|0|1|1| 
+|1|1|1|0|
 
-# a
+# Toffoli Gate
+The Toffoli gate (also known as the CCNOT gate) flips the third bit if and only if the first two bits are both 1. 
+
+The truth table for the Toffoli gate is:
+| Control 1 | Control 2 | Target | Control 1 (out) | Control 2 (out) | Target (out) |
+| --------- | --------- | ------ | --------------- | --------------- | ------------ |
+|0|0|0|0|0|0| 
+|0|0|1|0|0|1| 
+|0|1|0|0|1|0| 
+|0|1|1|0|1|1| 
+|1|0|0|1|0|0| 
+|1|0|1|1|0|1| 
+|1|1|0|1|1|1| 
+|1|1|1|1|1|0|
+
+# s
+
