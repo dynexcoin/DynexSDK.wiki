@@ -2,6 +2,8 @@
 
 The quantum circuit performs a sequence of operations on two qubits:
 
+![](https://github.com/dynexcoin/DynexSDK/blob/main/img/c_simple.png)
+
 1. **RX Gate**: The first qubit is rotated around the X-axis by an angle of 𝜋 radians, effectively flipping its state.
 2. **RY Gate**: The second qubit is rotated around the Y-axis by 𝜋 radians, also flipping its state.
 3. **CNOT Gate**: A controlled-NOT gate entangles the two qubits, flipping the second qubit only if the first qubit is in the |1⟩ state.
@@ -16,6 +18,8 @@ The circuit concludes by returning the full quantum state of the system, which w
 # Medium Sized Circuit Example
 
 This quantum circuit involves three qubits and performs a sequence of operations designed to create an entangled state and manipulate the qubits in various ways:
+
+![](https://github.com/dynexcoin/DynexSDK/blob/main/img/c_medium.png)
 
 1. **Hadamard Gate**: The first qubit is placed into a superposition.
 2. **CNOT Gate**: Entangles the first and second qubits.
@@ -32,6 +36,8 @@ The circuit concludes by returning the final quantum state, reflecting the compl
 # Complex Circuit Example (1)
 
 This quantum circuit operates on four qubits and applies a series of complex operations to create an entangled and manipulated quantum state:
+
+![](https://github.com/dynexcoin/DynexSDK/blob/main/img/c_complex1.png)
 
 1. **Hadamard Gates**: Each qubit is placed in a superposition state.
 2. **CNOT Gates**: These gates entangle the qubits sequentially from qubit 0 to qubit 3.
@@ -50,6 +56,8 @@ The circuit concludes by returning the final quantum state, which is highly enta
 
 This complex quantum circuit operates on 12 qubits, executing a series of operations designed to create intricate entanglements and rotations:
 
+![](https://github.com/dynexcoin/DynexSDK/blob/main/img/c_complex2.png)
+
 1. **Hadamard Gates**: Each qubit is placed in superposition.
 2. **CNOT Gates**: Pairs of qubits are entangled across the register.
 3. **Single-Qubit Rotations**: RX, RY, and RZ gates are applied to each qubit according to the specified parameters.
@@ -64,6 +72,8 @@ The circuit culminates in a highly entangled quantum state with complex interdep
 
 This quantum circuit implements a 13-bit full adder using quantum gates. The circuit operates as follows:
 
+![](https://github.com/dynexcoin/DynexSDK/blob/main/img/c_fulladder.png)
+
 1. **BasisEmbedding**: The integer a is encoded into the quantum states of the qubits.
 2. **Quantum Fourier Transform (QFT)**: The QFT is applied to transform the quantum state into the Fourier basis, preparing the qubits for the addition operation.
 3. **Kfourier Function**: This function applies a phase shift to each qubit based on the integer b, effectively adding `b` to `a` in the Fourier domain.
@@ -77,6 +87,8 @@ The circuit can return either the full quantum state or a sampled measurement re
 
 This quantum circuit implements Grover's algorithm for integer factorization using quantum gates. The circuit involves several qubit registers: `wires_p` and `wires_q` represent the prime factors, while `wires_solution` stores the product. Here's a breakdown of the operations:
 
+![](https://github.com/dynexcoin/DynexSDK/blob/main/img/c_grover.png)
+
 1. **Hadamard Gates**: Apply superposition to all qubits in `wires_p` and `wires_q`.
 2. **Multiplication Function**: This function uses the Quantum Fourier Transform (QFT) and controlled rotations (Kfourier) to multiply the values in `wires_p` and `wires_q`, storing the result in `wires_solution`.
 3. **FlipSign and Grover's Operator**: These operations perform the amplitude amplification, essential for Grover's search algorithm, to iteratively enhance the probability of measuring the correct factors.
@@ -88,6 +100,8 @@ The circuit returns the probabilities of each possible combination of factors af
 # Simple Shor Integer Factorisation Circuit
 
 This Shor’s algorithm circuit is designed to factorize an integer 𝑁 using quantum computation, particularly by finding the period (or order) of a modular function. Here's how it works:
+
+![](https://github.com/dynexcoin/DynexSDK/blob/main/img/c_shor.png)
 
 1. **Quantum State Preparation**: The circuit prepares a superposition of states using Hadamard gates on the qubits responsible for estimating the period (estimate qubits). The last target qubit is initialized in the |1⟩ state using a Pauli-X gate.
 
