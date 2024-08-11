@@ -287,3 +287,5 @@ qc.h(0).inverse()
 ```
 
 In these frameworks, the adjoint or dagger operation applies the Hermitian conjugate (inverse) of a given quantum gate or operation.
+
+Next: [Dynex Circuit Class](https://github.com/dynexcoin/DynexSDK/wiki/Dynex-Circuit-Class)
