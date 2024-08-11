@@ -6,6 +6,18 @@ The following quantum gates are supported by the Dynex SDK:
 
 The Pauli-X gate (also known as the NOT gate) flips the qubit state. This means X|0⟩ = |1⟩ and X|1⟩ = |0⟩.
 
+Here’s how the Pauli-X and RX gates are represented in PennyLane, OpenQASM, and Qiskit:
+
+Pauli-X Gate:
+- PennyLane: `qml.PauliX(wires=0)`
+- OpenQASM: `x q[0];`
+- Qiskit: `qc.x(0)`
+
+RX Gate:
+- PennyLane: `qml.RX(angle, wires=0)`
+- OpenQASM: `rx(angle) q[0];`
+- Qiskit: `qc.rx(angle, 0)`
+
 # Pauli-Y and RY Gate
 
 The Pauli-Y gate introduces a phase flip and then a bit flip. This means Y |0⟩ = i|1⟩ and Y |1⟩ = −i|0⟩.
