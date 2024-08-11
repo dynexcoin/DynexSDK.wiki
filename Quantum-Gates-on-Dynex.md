@@ -169,27 +169,80 @@ In each of these frameworks, the CRX gate applies an RX rotation to the target q
 
 The CRY gate applies a rotation around the Y-axis to the target qubit if the control qubit is —1.
 
+Here’s how the Controlled-Rotation-Y (CRY) gate is represented in PennyLane, OpenQASM, and Qiskit:
+
+Controlled-Rotation-Y (CRY) Gate:
+- PennyLane: `qml.CRY(angle, wires=[0, 1])`
+- OpenQASM: `cry(angle) q[0], q[1];`
+- Qiskit: `qc.cry(angle, 0, 1)`
+
+In each of these frameworks, the CRY gate applies a rotation around the Y-axis to the target qubit (qubit 1) by the specified angle, only if the control qubit (qubit 0) is in the |1⟩ state. The qubits are specified by their indices in the quantum register.
+
 # Controlled-Rotation-Z (CRZ) Gate
 
-The CRZ gate applies a rotation around the Z-axis to the target qubit if the control qubit is —1
+The CRZ gate applies a rotation around the Z-axis to the target qubit if the control qubit is —1.
+
+Here’s how the Controlled-Rotation-Z (CRZ) gate is represented in PennyLane, OpenQASM, and Qiskit:
+
+Controlled-Rotation-Z (CRZ) Gate:
+- PennyLane: `qml.CRZ(angle, wires=[0, 1])`
+- OpenQASM: `crz(angle) q[0], q[1];`
+- Qiskit: `qc.crz(angle, 0, 1)`
+
+In each of these frameworks, the CRZ gate applies a rotation around the Z-axis to the target qubit (qubit 1) by the specified angle, only if the control qubit (qubit 0) is in the |1⟩ state. The qubits are specified by their indices in the quantum register.
 
 # T Gate
 
 The T gate applies a phase shift of π/4 (or 45 degrees).
 
+Here’s how the T gate is represented in PennyLane, OpenQASM, and Qiskit:
+
+T Gate:
+- PennyLane: `qml.T(wires=0)`
+- OpenQASM: `t q[0];`
+- Qiskit: `qc.t(0)`
+
+In each of these frameworks, the T gate is applied to the specified qubit (qubit 0 in this example). The T gate is a non-Clifford gate that applies a π/4 phase shift to the qubit, playing an essential role in quantum circuits for enabling more complex quantum computations.
+
 # Basis Embedding Gate
 
-A general basis transformation can be represented by a unitary matrix U. For example, let’s consider the transformation to the Fourier basis. The discrete Fourier transform (DFT) matrix for a single qubit
-is the Hadamard matrix H.
+A general basis transformation can be represented by a unitary matrix U. For example, let’s consider the transformation to the Fourier basis. The discrete Fourier transform (DFT) matrix for a single qubit is the Hadamard matrix H.
+
+The concept of a "Basis Embedding" gate is typically used to encode classical data into a quantum state, where the binary representation of a number is mapped directly onto the computational basis states of the qubits.
+
+Basis Embedding:
+- PennyLane: qml.BasisEmbedding(features, wires=[0, 1, 2])
+- OpenQASM: There isn't a direct equivalent in OpenQASM for Basis Embedding, as it's more of a high-level concept implemented in specific frameworks like PennyLane.
+- Qiskit: Qiskit typically uses more manual methods for basis embedding, like applying X gates conditionally.
+
+In PennyLane, `qml.BasisEmbedding(features, wires=[0, 1, 2])` encodes the binary representation of the input data directly onto the qubits.
 
 # Controlled Phase Shift Gate
 
 A Controlled Phase Shift gate CRk applies a phase shift Rk to the target qubit if the control qubit is in the state |1⟩. This can be generalized to CR(φ) for any phase shift φ. This means the target qubit acquires a phase φ only if the control qubit is |1⟩.
 
+Here’s how the Controlled Phase Shift gate is represented in PennyLane, OpenQASM, and Qiskit:
+
+Controlled Phase Shift Gate:
+- PennyLane: `qml.ControlledPhaseShift(angle, wires=[0, 1])`
+- OpenQASM: OpenQASM does not have a direct command for a controlled phase shift, but you can implement it using custom gate definitions.
+- Qiskit: `qc.cp(angle, 0, 1)`
+
+In these frameworks, the Controlled Phase Shift gate applies a phase shift of the specified angle to the target qubit (qubit 1) when the control qubit (qubit 0) is in the |1⟩ state.
+
 # Controlled Qubit Unitary (CU) Gate
 
 For a controlled unitary gate CU with control qubit qj and target qubit qi, the operation can be represented as:
 CU = (I 0 / 0 U) where I is the identity matrix applied when the control qubit is |0⟩, and U is the unitary operation applied when the control qubit is |1⟩.
+
+Here’s how the Controlled Unitary (CU) gate is represented in PennyLane, OpenQASM, and Qiskit:
+
+Controlled Unitary (CU) Gate:
+- PennyLane: `qml.ControlledQubitUnitary(U, control_wires=[0], wires=[1])`
+- OpenQASM: OpenQASM does not have a direct command for a general controlled unitary, but you can implement it using custom gate definitions.
+- Qiskit: `qc.append(qiskit.circuit.library.CU(angle, 0, 0, 0), [0, 1]) `(or custom gate with control)
+
+In these frameworks, the CU gate applies a unitary operation 𝑈 to the target qubit (qubit 1) when the control qubit (qubit 0) is in the |1⟩ state. The unitary 𝑈 can be any 2x2 matrix.
 
 # Quantum Fourier Transform (QFT)
 
@@ -202,6 +255,34 @@ for a 2-qubit QFT, it involves the following steps:
 4. Apply a Hadamard gate to the second qubit.
 5. Apply a controlled phase shift Rk−1 to the second qubit controlled by the first qubit.
 
+Here’s how the Quantum Fourier Transform (QFT) is represented in PennyLane, OpenQASM, and Qiskit:
+
+Quantum Fourier Transform (QFT):
+- PennyLane: PennyLane does not have a built-in QFT gate, but it can be implemented using a series of Hadamard and controlled rotation gates:
+```
+def qft(wires):
+    qml.QFT(wires=wires)
+```
+- OpenQASM: OpenQASM does not have a built-in QFT command, but it can be implemented manually using a sequence of gates.
+- Qiskit: `qc.append(qiskit.circuit.library.QFT(num_qubits).decompose(), range(num_qubits))`
+
+In these frameworks, the QFT transforms the quantum state into the Fourier basis, which is a critical operation in many quantum algorithms.
+
 # The Adjoint (Dagger)
 
 The adjoint of a gate U is denoted U† and its matrix elements are the complex conjugates of the transposed elements of U. When translating these into the AQC framework, we follow the same procedure as for the original gates but apply the complex conjugation.
+
+Here’s how the Adjoint (or Dagger) operation is represented in PennyLane, OpenQASM, and Qiskit:
+
+Adjoint (Dagger):
+- PennyLane: Use the qml.adjoint() context to reverse the effect of a quantum operation.
+```
+with qml.adjoint(qml.Hadamard)(wires=0):
+    # Apply the adjoint (dagger) of the Hadamard gate
+- OpenQASM: OpenQASM does not have a direct command for adjoint, but you can manually reverse the operation sequence.
+- Qiskit: Use the .inverse() method on a gate or circuit.
+```
+qc.h(0).inverse()
+```
+
+In these frameworks, the adjoint or dagger operation applies the Hermitian conjugate (inverse) of a given quantum gate or operation.
