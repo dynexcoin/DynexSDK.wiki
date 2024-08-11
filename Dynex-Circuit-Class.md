@@ -57,3 +57,4 @@ print('Mesaure:',measure)
 ## Returns
 - Returns the measurement based on the parameter 'measure'
 
+Next: [Dynex Circuit Examples](https://github.com/dynexcoin/DynexSDK/wiki/Dynex-Circuit-Examples)
