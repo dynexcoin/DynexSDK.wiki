@@ -1,5 +1,5 @@
 - [PennyLane Circuit on Dynex](https://github.com/dynexcoin/DynexSDK/blob/main/circuit_example_pennylane.ipynb)
 - [OpenQASM Circuit on Dynex](https://github.com/dynexcoin/DynexSDK/blob/main/circuit_example_openqasm.ipynb)
 - [Qiskit Circuit on Dynex](https://github.com/dynexcoin/DynexSDK/blob/main/circuit_example_qiskit.ipynb)
-
-- [Medium Circuit](https://github.com/dynexcoin/DynexSDK/blob/main/circuit_example_medium.ipynb)
+- [Medium Sized Circuit](https://github.com/dynexcoin/DynexSDK/blob/main/circuit_example_medium.ipynb)
+- [Complex Circuit on Dynex (1)](https://github.com/dynexcoin/DynexSDK/blob/main/circuit_example_complex_1.ipynb)
