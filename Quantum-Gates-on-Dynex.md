@@ -1,3 +1,7 @@
+Quantum gates are the fundamental building blocks of quantum circuits, analogous to classical logic gates in traditional computing. They manipulate the state of qubits, the quantum analogs of classical bits, by performing specific quantum operations. Unlike classical gates, quantum gates can create and manage superposition, entanglement, and other quantum phenomena, enabling quantum computers to solve problems that are intractable for classical computers. Each gate operates on one or more qubits, altering their probability amplitudes and phases to evolve the quantum state according to the principles of quantum mechanics. 
+
+The following quantum gates are supported by the Dynex SDK:
+
 # Pauli-X and RX Gate
 
 The Pauli-X gate (also known as the NOT gate) flips the qubit state. This means X|0⟩ = |1⟩ and X|1⟩ = |0⟩.
