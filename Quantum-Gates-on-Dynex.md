@@ -281,7 +281,7 @@ with qml.adjoint(qml.Hadamard)(wires=0):
     # Apply the adjoint (dagger) of the Hadamard gate
 ```
 - OpenQASM: OpenQASM does not have a direct command for adjoint, but you can manually reverse the operation sequence.
-- Qiskit: Use the .inverse() method on a gate or circuit.
+- Qiskit: Use the `.inverse()` method on a gate or circuit.
 ```
 qc.h(0).inverse()
 ```
