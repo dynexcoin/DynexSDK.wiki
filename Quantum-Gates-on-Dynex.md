@@ -37,5 +37,19 @@ The truth table for the Toffoli gate is:
 |1|1|0|1|1|1| 
 |1|1|1|1|1|0|
 
-# s
+# Fredkin (SWAP) Gate
+
+The Fredkin gate swaps the last two bits if and only if the first bit is 1. 
+
+The truth table for the Fredkin gate is:
+| Control | Target 1 | Target 2 | Control (out) | Target 1 (out) | Target 2 (out) |
+| ------- | -------- | -------- | ------------- | -------------- | -------------- |
+|0|0|0|0|0|0| 
+|0|0|1|0|0|1| 
+|0|1|0|0|1|0| 
+|0|1|1|0|1|1| 
+|1|0|0|1|0|0| 
+|1|0|1|1|1|0| 
+|1|1|0|1|0|1| 
+|1|1|1|1|1|1|
 
