@@ -26,6 +26,7 @@ You can also join the [Dynex workspace on Slack](https://join.slack.com/t/dynex-
 - [OpenQASM Circuit on Dynex](https://github.com/dynexcoin/DynexSDK/blob/main/circuit_example_openqasm.ipynb)
 - [Qiskit Circuit on Dynex](https://github.com/dynexcoin/DynexSDK/blob/main/circuit_example_qiskit.ipynb)
 - [Dynex Circuit Examples](https://github.com/dynexcoin/DynexSDK/wiki/Dynex-Circuit-Examples)
+- [Grover on Dynex](https://github.com/dynexcoin/DynexSDK/wiki/Dynex-Circuit-Examples#simple-grover-integer-factorisation-circuit)
 
 ### Dynex n.Quantum Annealing
 
