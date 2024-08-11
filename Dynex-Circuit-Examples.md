@@ -2,10 +2,10 @@
 
 The quantum circuit performs a sequence of operations on two qubits:
 
-1. RX Gate: The first qubit is rotated around the X-axis by an angle of 𝜋 radians, effectively flipping its state.
-2. RY Gate: The second qubit is rotated around the Y-axis by 𝜋 radians, also flipping its state.
-3. CNOT Gate: A controlled-NOT gate entangles the two qubits, flipping the second qubit only if the first qubit is in the |1⟩ state.
-4. Hadamard Gate: The first qubit is then placed into a superposition of states.
+1. **RX Gate**: The first qubit is rotated around the X-axis by an angle of 𝜋 radians, effectively flipping its state.
+2. **RY Gate**: The second qubit is rotated around the Y-axis by 𝜋 radians, also flipping its state.
+3. **CNOT Gate**: A controlled-NOT gate entangles the two qubits, flipping the second qubit only if the first qubit is in the |1⟩ state.
+4. **Hadamard Gate**: The first qubit is then placed into a superposition of states.
 
 The circuit concludes by returning the full quantum state of the system, which will be an entangled state reflecting the operations applied.
 
@@ -17,13 +17,13 @@ The circuit concludes by returning the full quantum state of the system, which w
 
 This quantum circuit involves three qubits and performs a sequence of operations designed to create an entangled state and manipulate the qubits in various ways:
 
-1. Hadamard Gate: The first qubit is placed into a superposition.
-2. CNOT Gate: Entangles the first and second qubits.
-3. RX Gate: Rotates the second qubit around the X-axis by 0.3 radians.
-4. CRZ Gate: Applies a controlled-Z rotation between the first and second qubits by 0.1 radians.
-5. T Gate: Applies a π/8 phase shift to the second qubit.
-6. Toffoli Gate: A controlled-controlled-NOT gate that flips the third qubit if both the first and second qubits are in the |1⟩ state.
-7. SWAP Gate: Swaps the states of the second and third qubits.
+1. **Hadamard Gate**: The first qubit is placed into a superposition.
+2. **CNOT Gate**: Entangles the first and second qubits.
+3. **RX Gate**: Rotates the second qubit around the X-axis by 0.3 radians.
+4. **CRZ Gate**: Applies a controlled-Z rotation between the first and second qubits by 0.1 radians.
+5. **T Gate**: Applies a π/8 phase shift to the second qubit.
+6. **Toffoli Gate**: A controlled-controlled-NOT gate that flips the third qubit if both the first and second qubits are in the |1⟩ state.
+7. **SWAP Gate**: Swaps the states of the second and third qubits.
 
 The circuit concludes by returning the final quantum state, reflecting the complex interactions and entanglement between the qubits.
 
@@ -33,14 +33,14 @@ The circuit concludes by returning the final quantum state, reflecting the compl
 
 This quantum circuit operates on four qubits and applies a series of complex operations to create an entangled and manipulated quantum state:
 
-1. Hadamard Gates: Each qubit is placed in a superposition state.
-2. CNOT Gates: These gates entangle the qubits sequentially from qubit 0 to qubit 3.
-3. Single-Qubit Rotations: RX, RY, and RZ gates rotate the qubits by specific angles given in params.
-4. Controlled-Z Gate: Introduces phase entanglement between qubits 0 and 2.
-5. Controlled-RZ Gate: Adds a phase rotation to qubit 3, controlled by qubit 1.
-6. Toffoli Gate: A controlled-controlled-NOT that flips qubit 3 based on the states of qubits 0 and 2.
-7. SWAP Gates: Swap the states of qubits 0 with 3 and 1 with 2.
-8. Additional Controlled-RZ and CRY Gates: These gates introduce further controlled rotations between qubits.
+1. **Hadamard Gates**: Each qubit is placed in a superposition state.
+2. **CNOT Gates**: These gates entangle the qubits sequentially from qubit 0 to qubit 3.
+3. **Single-Qubit Rotations**: RX, RY, and RZ gates rotate the qubits by specific angles given in params.
+4. **Controlled-Z Gate**: Introduces phase entanglement between qubits 0 and 2.
+5. **Controlled-RZ Gate**: Adds a phase rotation to qubit 3, controlled by qubit 1.
+6. **Toffoli Gate**: A controlled-controlled-NOT that flips qubit 3 based on the states of qubits 0 and 2.
+7. **SWAP Gates**: Swap the states of qubits 0 with 3 and 1 with 2.
+8. **Additional Controlled-RZ and CRY Gates**: These gates introduce further controlled rotations between qubits.
 
 The circuit concludes by returning the final quantum state, which is highly entangled and complex due to the sequence of operations applied.
 
@@ -50,11 +50,11 @@ The circuit concludes by returning the final quantum state, which is highly enta
 
 This complex quantum circuit operates on 12 qubits, executing a series of operations designed to create intricate entanglements and rotations:
 
-1. Hadamard Gates: Each qubit is placed in superposition.
-2. CNOT Gates: Pairs of qubits are entangled across the register.
-3. Single-Qubit Rotations: RX, RY, and RZ gates are applied to each qubit according to the specified parameters.
-4. Controlled Operations: CZ and CRZ gates add phase entanglements, while Toffoli gates introduce more complex three-qubit interactions.
-5. SWAP Gates: Several pairs of qubits are swapped to redistribute their states.
+1. **Hadamard Gates**: Each qubit is placed in superposition.
+2. **CNOT Gates**: Pairs of qubits are entangled across the register.
+3. **Single-Qubit Rotations**: RX, RY, and RZ gates are applied to each qubit according to the specified parameters.
+4. **Controlled Operations**: CZ and CRZ gates add phase entanglements, while Toffoli gates introduce more complex three-qubit interactions.
+5. **SWAP Gates**: Several pairs of qubits are swapped to redistribute their states.
 
 The circuit culminates in a highly entangled quantum state with complex interdependencies among the qubits, returned by `qml.state()`.
 
@@ -64,10 +64,10 @@ The circuit culminates in a highly entangled quantum state with complex interdep
 
 This quantum circuit implements a 13-bit full adder using quantum gates. The circuit operates as follows:
 
-1. BasisEmbedding: The integer a is encoded into the quantum states of the qubits.
-2. Quantum Fourier Transform (QFT): The QFT is applied to transform the quantum state into the Fourier basis, preparing the qubits for the addition operation.
-3. Kfourier Function: This function applies a phase shift to each qubit based on the integer b, effectively adding `b` to `a` in the Fourier domain.
-4. Inverse QFT (Adjoint QFT): The inverse QFT is applied to bring the qubits back to the computational basis, where the result of the addition is now encoded.
+1. **BasisEmbedding**: The integer a is encoded into the quantum states of the qubits.
+2. **Quantum Fourier Transform (QFT)**: The QFT is applied to transform the quantum state into the Fourier basis, preparing the qubits for the addition operation.
+3. **Kfourier Function**: This function applies a phase shift to each qubit based on the integer b, effectively adding `b` to `a` in the Fourier domain.
+4. **Inverse QFT (Adjoint QFT)**: The inverse QFT is applied to bring the qubits back to the computational basis, where the result of the addition is now encoded.
 
 The circuit can return either the full quantum state or a sampled measurement result, depending on the `state` parameter. This implementation efficiently adds two large binary numbers using the principles of quantum computing, leveraging the Fourier transform for phase encoding and addition.
 
