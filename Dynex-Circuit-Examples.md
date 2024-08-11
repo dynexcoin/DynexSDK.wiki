@@ -85,7 +85,7 @@ The circuit can return either the full quantum state or a sampled measurement re
 
 # Simple Grover Integer Factorisation Circuit
 
-This quantum circuit implements Grover's algorithm for integer factorization using quantum gates. The circuit involves several qubit registers: `wires_p` and `wires_q` represent the prime factors, while `wires_solution` stores the product. Here's a breakdown of the operations:
+This quantum circuit implements [Grover's algorithm](https://en.wikipedia.org/wiki/Grover%27s_algorithm) for integer factorization using quantum gates. The circuit involves several qubit registers: `wires_p` and `wires_q` represent the prime factors, while `wires_solution` stores the product. Here's a breakdown of the operations:
 
 ![](https://github.com/dynexcoin/DynexSDK/blob/main/img/c_grover.png)
 
@@ -99,7 +99,7 @@ The circuit returns the probabilities of each possible combination of factors af
 
 # Simple Shor Integer Factorisation Circuit
 
-This Shor’s algorithm circuit is designed to factorize an integer 𝑁 using quantum computation, particularly by finding the period (or order) of a modular function. Here's how it works:
+This [Shor’s algorithm](https://en.wikipedia.org/wiki/Shor%27s_algorithm) circuit is designed to factorize an integer 𝑁 using quantum computation, particularly by finding the period (or order) of a modular function. Here's how it works:
 
 ![](https://github.com/dynexcoin/DynexSDK/blob/main/img/c_shor.png)
 
@@ -113,6 +113,6 @@ This Shor’s algorithm circuit is designed to factorize an integer 𝑁 using q
 
 5. **Post-Processing**: The sampled result is used to calculate the period, from which the factors of 𝑁 are derived.
 
-Shor’s algorithm leverages quantum parallelism and the QFT to efficiently factorize large integers, a problem that is classically hard but feasible with quantum computing. This circuit is a practical implementation of Shor’s algorithm, targeting specific numbers like 𝑁=35 with a randomly chosen base 𝑎=12. The algorithm iteratively searches for the period 𝑟, and once found, uses it to derive the prime factors of 𝑁.
+[Shor’s algorithm](https://en.wikipedia.org/wiki/Shor%27s_algorithm) leverages quantum parallelism and the QFT to efficiently factorize large integers, a problem that is classically hard but feasible with quantum computing. This circuit is a practical implementation of Shor’s algorithm, targeting specific numbers like 𝑁=35 with a randomly chosen base 𝑎=12. The algorithm iteratively searches for the period 𝑟, and once found, uses it to derive the prime factors of 𝑁.
 
 - [Simple Shor Integer Factorisation Circuit](https://github.com/dynexcoin/DynexSDK/blob/main/circuit_example_shor.ipynb)
