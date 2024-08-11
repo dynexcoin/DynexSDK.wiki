@@ -72,3 +72,15 @@ This quantum circuit implements a 13-bit full adder using quantum gates. The cir
 The circuit can return either the full quantum state or a sampled measurement result, depending on the `state` parameter. This implementation efficiently adds two large binary numbers using the principles of quantum computing, leveraging the Fourier transform for phase encoding and addition.
 
 - [13 Qubit nBit Full Adder on Dynex](https://github.com/dynexcoin/DynexSDK/blob/main/circuit_example_nbit_adder.ipynb)
+
+# Simple Grover Integer Factorisation Circuit
+
+This quantum circuit implements Grover's algorithm for integer factorization using quantum gates. The circuit involves several qubit registers: `wires_p` and `wires_q` represent the prime factors, while `wires_solution` stores the product. Here's a breakdown of the operations:
+
+1. Hadamard Gates: Apply superposition to all qubits in `wires_p` and `wires_q`.
+2. Multiplication Function: This function uses the Quantum Fourier Transform (QFT) and controlled rotations (Kfourier) to multiply the values in `wires_p` and `wires_q`, storing the result in `wires_solution`.
+3. FlipSign and Grover's Operator: These operations perform the amplitude amplification, essential for Grover's search algorithm, to iteratively enhance the probability of measuring the correct factors.
+
+The circuit returns the probabilities of each possible combination of factors after the Grover iterations. This process leverages the power of quantum parallelism and Grover's algorithm to factorize the integer `n`.
+
+- [Simple Grover Integer Factorisation Circuit](https://github.com/dynexcoin/DynexSDK/blob/main/circuit_example_grover.ipynb)
