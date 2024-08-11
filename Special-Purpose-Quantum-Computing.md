@@ -1,6 +1,6 @@
 The Dynex platform leverages neuromorphic quantum computing to enhance a range of computational problems. The Q-CFD project integrates quantum computing into Computational Fluid Dynamics (CFD) using OpenFoam, while Q-SISR formulates super-resolution as a sparse coding optimization problem, demonstrating improved accuracy. Q-FOLDING utilizes quantum optimization for RNA and protein folding tasks. The Scikit-Learn plugin integrates seamlessly with the Dynex platform to enhance feature selection in machine learning workflows. Additionally, the QBoost algorithm, inspired by a collaboration between Google and D-Wave, optimizes binary classifiers using quantum adiabatic methods on the Dynex Neuromorphic Platform. These projects highlight the versatility and advanced capabilities of Dynex in tackling complex computational challenges across various domains.
 
-# Grover Integer Factorisation Circuit
+# Grover' Algorithm
 
 This quantum circuit implements Grover's algorithm for integer factorization using quantum gates. The circuit involves several qubit registers: `wires_p` and `wires_q` represent the prime factors, while `wires_solution` stores the product. Here's a breakdown of the operations:
 
@@ -14,7 +14,7 @@ The circuit returns the probabilities of each possible combination of factors af
 
 - [Grover Integer Factorisation Circuit](https://github.com/dynexcoin/DynexSDK/blob/main/circuit_example_grover.ipynb)
 
-# Shor Integer Factorisation Circuit
+# Shor's Algorithm
 
 This Shor’s algorithm circuit is designed to factorize an integer 𝑁 using quantum computation, particularly by finding the period (or order) of a modular function. Here's how it works:
 
