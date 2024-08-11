@@ -211,7 +211,7 @@ A general basis transformation can be represented by a unitary matrix U. For exa
 The concept of a "Basis Embedding" gate is typically used to encode classical data into a quantum state, where the binary representation of a number is mapped directly onto the computational basis states of the qubits.
 
 Basis Embedding:
-- PennyLane: qml.BasisEmbedding(features, wires=[0, 1, 2])
+- PennyLane: `qml.BasisEmbedding(features, wires=[0, 1, 2])`
 - OpenQASM: There isn't a direct equivalent in OpenQASM for Basis Embedding, as it's more of a high-level concept implemented in specific frameworks like PennyLane.
 - Qiskit: Qiskit typically uses more manual methods for basis embedding, like applying X gates conditionally.
 
@@ -275,10 +275,11 @@ The adjoint of a gate U is denoted U† and its matrix elements are the complex 
 Here’s how the Adjoint (or Dagger) operation is represented in PennyLane, OpenQASM, and Qiskit:
 
 Adjoint (Dagger):
-- PennyLane: Use the qml.adjoint() context to reverse the effect of a quantum operation.
+- PennyLane: Use the `qml.adjoint()` context to reverse the effect of a quantum operation.
 ```
 with qml.adjoint(qml.Hadamard)(wires=0):
     # Apply the adjoint (dagger) of the Hadamard gate
+```
 - OpenQASM: OpenQASM does not have a direct command for adjoint, but you can manually reverse the operation sequence.
 - Qiskit: Use the .inverse() method on a gate or circuit.
 ```
