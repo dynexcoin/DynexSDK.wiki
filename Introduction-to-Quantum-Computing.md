@@ -115,10 +115,7 @@ import dynex
 import dynex_circuit
 import pennylane as qml
 
-dev = qml.device("default.qubit", wires=2)
-
 # Define the quantum circuit:
-@qml.qnode(dev)
 def circuit(params):
     qml.Hadamard(wires = 0)
     qml.CNOT(wires = [0,1])
@@ -226,21 +223,7 @@ This is mostly it! But we still need to give Dynex a bit more information in ord
 
 ## Defining the Circuit Class for Dynex
 
-In Dynex, a quantum function alone isn't enough to run and execute a PennyLane circuit. To execute a PennyLane circuit on the Dynex Neuromorphic Computing Platform, we also have to tell the Dynex SDK which class of quantum circuit we want to compute. For PennyLane, we use the PennyLane default device and set the number of qubits (wires) it has:
-
-```
-dev = qml.device("default.qubit", wires=2)
-``` 
-
-Once we have a device, we also need to tell the Dynex SDK that the quantum function represents a PennyLane circuit. We place a PennyLane QNode decorator just on top of the function, which is referring to the device `dev` we just defined:
-
-```
-@qml.qnode(dev)
-def circuit(params):
-   ...
-```
-
-Note: On the Dynex platform, quantum gate circuits are being defined as openQASM (.qasm) programs. The Dynex SDK supports multiple circuit definitions and performs and automatic conversion from the provided circuit to openQASM. By placing the QNode decorator on top of the quantum circuit function, the Dynex SDK will understand that it is a PennyLane circuit. Other supported circuit classes are native openQASM, IBM Qiskit or Google Cirq. 
+The Dynex SDK automatically detects the type of supported circuits, f.e. PennyLane, OpenQASM or Qiskit. As PennyLane devices are limited to maximum 32 qubits, no PennyLane QNode decorator and device definition is required to execute a PennyLane circuit on the Dynex platform.
 
 Here's the full code for defining our quantum circuit:
 
@@ -249,9 +232,6 @@ import dynex
 import dynex_circuit
 import pennylane as qml
 
-dev = qml.device("default.qubit", wires=2)
-
-@qml.qnode(dev)
 def circuit(params):
     qml.Hadamard(wires = 0)
     qml.CNOT(wires = [0,1])
