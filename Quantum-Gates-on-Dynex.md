@@ -42,6 +42,20 @@ In each of these frameworks, these commands apply the corresponding gate to the 
 
 The Pauli-Z gate flips the phase of the qubit. This means Z|0⟩ = |0⟩ and Z|1⟩ = −|1⟩.
 
+Here’s how the Pauli-Z and RZ gates are represented in PennyLane, OpenQASM, and Qiskit:
+
+Pauli-Z Gate:
+- PennyLane: `qml.PauliZ(wires=0)`
+- OpenQASM: `z q[0];`
+- Qiskit: `qc.z(0)`
+
+RZ Gate:
+- PennyLane: `qml.RZ(angle, wires=0)`
+- OpenQASM: `rz(angle) q[0];`
+- Qiskit: `qc.rz(angle, 0)`
+
+In each of these frameworks, these commands apply the corresponding gate to the qubit indexed at position 0. The angle in the RZ gate represents the rotation angle around the Z-axis.
+
 # Controlled-NOT (CNOT) Gate
 
 The CNOT gate negates the target qubit if and only if the control qubit is 1. 
@@ -53,6 +67,15 @@ The truth table for the CNOT gate is:
 |0|1|0|1| 
 |1|0|1|1| 
 |1|1|1|0|
+
+Here’s how the Controlled-NOT (CNOT) gate is represented in PennyLane, OpenQASM, and Qiskit:
+
+Controlled-NOT (CNOT) Gate:
+- PennyLane: `qml.CNOT(wires=[0, 1])`
+- OpenQASM: `cx q[0], q[1];`
+- Qiskit: `qc.cx(0, 1)`
+
+In each of these frameworks, the CNOT gate applies a NOT operation to the target qubit (qubit 1 in this case) if the control qubit (qubit 0) is in the |1⟩ state. The qubits are specified by their indices in the quantum register.
 
 # Toffoli Gate
 The Toffoli gate (also known as the CCNOT gate) flips the third bit if and only if the first two bits are both 1. 
