@@ -31,10 +31,10 @@ print('Mesaure:',measure)
 - params: Parameters for circuit execution (`list`)
 - wires: number of qubits (`int`)
 - method: Type of circuit measurement: 
-        'measure': samples of a single measurement
-        'probs': computational basis state probabilities
-        'all': all solutions as arrays
-        'sampleset': dimod sampleset
+`measure`: samples of a single measurement
+`probs`: computational basis state probabilities
+`all`: all solutions as arrays
+`sampleset`: dimod sampleset
 - shots: Sets the minimum number of solutions to retrieve from the network. Works both on mainnet=False and mainnet=True (Default: 1). Typically used for situations where not only the best global optimum (sampleset.first) is required, but multiple optima from different workers (`int`).
 - description: Defines the description for the job, which is shown in Dynex job dashboards as well as in the network explorer (`string`)
 
