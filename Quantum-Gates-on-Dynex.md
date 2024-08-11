@@ -18,9 +18,25 @@ RX Gate:
 - OpenQASM: `rx(angle) q[0];`
 - Qiskit: `qc.rx(angle, 0)`
 
+In each of these frameworks, these commands apply the corresponding gate to the qubit indexed at position 0.
+
 # Pauli-Y and RY Gate
 
 The Pauli-Y gate introduces a phase flip and then a bit flip. This means Y |0⟩ = i|1⟩ and Y |1⟩ = −i|0⟩.
+
+Here’s how the Pauli-Y and RY gates are represented in PennyLane, OpenQASM, and Qiskit:
+
+Pauli-Y Gate:
+- PennyLane: `qml.PauliY(wires=0)`
+- OpenQASM: `y q[0];`
+- Qiskit: `qc.y(0)`
+
+RY Gate:
+- PennyLane: `qml.RY(angle, wires=0)`
+- OpenQASM: `ry(angle) q[0];`
+- Qiskit: `qc.ry(angle, 0)`
+
+In each of these frameworks, these commands apply the corresponding gate to the qubit indexed at position 0. The angle in the RY gate represents the rotation angle around the Y-axis.
 
 # Pauli-Z and RZ Gate
 
