@@ -23,6 +23,7 @@ You can also join the [Dynex workspace on Slack](https://join.slack.com/t/dynex-
 - [Quantum Gates on Dynex](https://github.com/dynexcoin/DynexSDK/wiki/Quantum-Gates-on-Dynex)
 - [Dynex Circuit Class](https://github.com/dynexcoin/DynexSDK/wiki/Dynex-Circuit-Class)
 - [PennyLane Circuit on Dynex](https://github.com/dynexcoin/DynexSDK/blob/main/circuit_example_pennylane.ipynb)
+- [OpenQASM Circuit on Dynex](https://github.com/dynexcoin/DynexSDK/blob/main/circuit_example_openqasm.ipynb)
 
 ### Dynex n.Quantum Annealing
 
