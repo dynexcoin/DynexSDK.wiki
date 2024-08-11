@@ -1,3 +1,25 @@
 # Pauli-X and RX Gate
 
 The Pauli-X gate (also known as the NOT gate) flips the qubit state. This means X|0⟩ = |1⟩ and X|1⟩ = |0⟩.
+
+# Pauli-Y and RY Gate
+
+The Pauli-Y gate introduces a phase flip and then a bit flip. This means Y |0⟩ = i|1⟩ and Y |1⟩ = −i|0⟩.
+
+# Pauli-Z and RZ Gate
+
+The Pauli-Z gate flips the phase of the qubit. This means Z|0⟩ = |0⟩ and Z|1⟩ = −|1⟩.
+
+# Controlled-NOT (CNOT) Gate
+
+The CNOT gate negates the target qubit if and only if the control qubit is 1. 
+
+The truth table for the CNOT gate is:
+| Control | Target | Control (out) | Target (out) |
+| ------- | ------ | ------------- | ------------ |
+|0|0|0|0| 
+0|1|0|1| 
+1|0|1|1| 
+1|1|1|0|
+
+# a
