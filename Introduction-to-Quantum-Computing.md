@@ -112,7 +112,7 @@ Here is an example of an actual quantum circuit:
 
 ```
 import dynex
-import dynex_circuit
+from dynex import dynex_circuit
 import pennylane as qml
 
 # Define the quantum circuit:
@@ -229,7 +229,7 @@ Here's the full code for defining our quantum circuit:
 
 ```
 import dynex
-import dynex_circuit
+from dynex import dynex_circuit
 import pennylane as qml
 
 def circuit(params):
