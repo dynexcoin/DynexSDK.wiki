@@ -88,7 +88,7 @@ Quantum circuits provide a visual representation of the sequence of operations p
 
 ```
 import dynex
-import dynex_circuit
+from dynex import dynex_circuit
 import pennylane as qml
 
 # Define the quantum circuit:
