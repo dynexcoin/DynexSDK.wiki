@@ -125,6 +125,23 @@ The Quantum Self-Attention Transformer leverages the principles of quantum compu
 
 The quantum self-attention transformer circuit is designed to process word embeddings derived from sentences and generate new sentences based on quantum operations. The circuit begins by embedding the binary representation of input vectors into quantum states, followed by multiple layers of rotation and controlled gates to capture complex relationships between the inputs. After applying the Quantum Fourier Transform (QFT) and Grover's operator, the circuit uses a combination of Hadamard, T, and rotation gates to further process the information. The final output is a set of expectation values, which are processed with softmax to generate attention-weighted outputs. These outputs are then used to generate a new sentence by combining the embeddings with word vectors similar to the quantum-generated outputs, ensuring a coherent and contextually relevant sentence.
 
+1. **Tokenization and Embedding**: The sentences are tokenized into individual words and converted to lower case. Each word is then converted into an 8-dimensional vector using the Word2Vec model.
+
+2. **Quantum Circuit Initialization**: The circuit initializes 8 qubits, corresponding to the 8 dimensions of the word embeddings.
+The binary representation of each embedding vector (depending on whether each component is positive or negative) is encoded into the quantum state using qml.BasisEmbedding.
+
+3. **Quantum Self-Attention Layers**:
+**Rotation Layers**: For three layers, RX, RY, and RZ rotations are applied to each qubit based on the input embedding values. This step manipulates the quantum state to capture complex relationships between different features of the word embeddings.
+**Entanglement**: Controlled rotations (CRZ) and CNOT gates are applied between pairs of qubits, further entangling them and allowing for the quantum circuit to process interactions between different components of the input vectors.
+
+4. **Fourier Transform and Grover's Operator**: The **Quantum Fourier Transform (QFT)** is applied, followed by its adjoint to shift the quantum states into a frequency domain and back. **Grover's Operator** is used to amplify the correct quantum states, which helps in focusing on the most relevant features or aspects of the inputs.
+
+5. **Final Quantum Operations**: A combination of Hadamard gates, T gates, and RZ rotations is applied to each qubit to further manipulate the quantum state, making it ready for measurement.
+
+6. **Measurement and Attention Weights**: The circuit outputs the expectation values of each qubit in the Z-basis. These values are processed through a softmax function to obtain attention weights, which indicate the importance of each word in the context of the sentence.
+
+7. **Sentence Generation**: The attention-weighted outputs are combined with the original word embeddings to generate a new sentence. The algorithm selects words with the highest similarity to the quantum-processed embeddings, resulting in a contextually relevant sentence generated based on the original input sentence.
+
 This circuit essentially uses quantum computation to perform the role of attention in a transformer model, which is crucial for tasks like natural language processing, where understanding the importance of different words in a sentence is key to generating meaningful text. The quantum approach aims to leverage the potential speedups and parallelism inherent in quantum computing to perform these tasks more efficiently.
 
 - [Quantum Self-Attention Transformer](https://github.com/dynexcoin/DynexSDK/blob/main/circuit_example_quantum_transformer.ipynb)
