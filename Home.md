@@ -1,6 +1,6 @@
 # Getting Started with the Dynex SDK
 
-![Dynex SDK](https://github.com/dynexcoin/website/blob/main/dynexsdk.png)
+![](https://github.com/dynexcoin/DynexSDK/blob/main/img/dynexsdk4.jpg)
 
 Introduces the Dynex Neuromorphic Quantum Computing Platform and the Dynex SDK, describes the basics of how it works, and explains with simple examples how to use it to solve problems and how to use it for Machine Learning.
 
@@ -176,6 +176,8 @@ Result:
 # Tools for Quantum Algorithm Development on Dynex
  
 Dynex's platform supports a variety of tools for creating and working with both n.quantum gate circuits and n.quantum annealing models:
+
+![Dynex SDK](https://github.com/dynexcoin/website/blob/main/dynexsdk.png)
 
 For quantum gate circuits, support for tools such as Qiskit, Cirq, Pennylane, and OpenQASM are seamlessly integrated into the Dynex platform, enabling users to leverage these advanced quantum gate circuit languages. This enables the execution of well-known quantum algorithms like Shor's algorithm for efficient problem-solving in number theory, Grover's algorithm for database search, Simon's algorithm for finding hidden periods, or the Deutsch-Josza algorithm for determining the parity of a function.
 
