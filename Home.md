@@ -28,6 +28,7 @@ You can also join the [Dynex workspace on Slack](https://join.slack.com/t/dynex-
 - [Dynex Circuit Examples](https://github.com/dynexcoin/DynexSDK/wiki/Dynex-Circuit-Examples)
 - [Grover on Dynex](https://github.com/dynexcoin/DynexSDK/wiki/Dynex-Circuit-Examples#simple-grover-integer-factorisation-circuit)
 - [Shor on Dynex](https://github.com/dynexcoin/DynexSDK/wiki/Dynex-Circuit-Examples#simple-shor-integer-factorisation-circuit)
+- [Quantum Self Attention Transformer Circuit](https://github.com/dynexcoin/DynexSDK/wiki/Dynex-Circuit-Examples#quantum-self-attention-transformer)
 
 ### Dynex n.Quantum Annealing
 
