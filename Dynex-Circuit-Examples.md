@@ -116,3 +116,15 @@ This [Shor’s algorithm](https://en.wikipedia.org/wiki/Shor%27s_algorithm) circ
 Shor’s algorithm leverages quantum parallelism and the QFT to efficiently factorize large integers, a problem that is classically hard but feasible with quantum computing. This circuit is a practical implementation of Shor’s algorithm, targeting specific numbers like 𝑁=35 with a randomly chosen base 𝑎=12. The algorithm iteratively searches for the period 𝑟, and once found, uses it to derive the prime factors of 𝑁.
 
 - [Simple Shor Integer Factorisation Circuit](https://github.com/dynexcoin/DynexSDK/blob/main/circuit_example_shor.ipynb)
+
+# Quantum Self-Attention Transformer
+
+The Quantum Self-Attention Transformer leverages the principles of quantum computing to perform tasks typically handled by classical transformers, particularly in the domain of NLP and LLM. Classical transformers rely heavily on the self-attention mechanism, which allows the model to weigh the importance of different words in a sentence when making predictions or generating new text.
+
+![](https://github.com/dynexcoin/DynexSDK/blob/main/img/c_transformer.png)
+
+The provided quantum self-attention transformer circuit is designed to process word embeddings derived from sentences and generate new sentences based on quantum operations. The circuit begins by embedding the binary representation of input vectors into quantum states, followed by multiple layers of rotation and controlled gates to capture complex relationships between the inputs. After applying the Quantum Fourier Transform (QFT) and Grover's operator, the circuit uses a combination of Hadamard, T, and rotation gates to further process the information. The final output is a set of expectation values, which are processed with softmax to generate attention-weighted outputs. These outputs are then used to generate a new sentence by combining the embeddings with word vectors similar to the quantum-generated outputs, ensuring a coherent and contextually relevant sentence.
+
+This circuit essentially uses quantum computation to perform the role of attention in a transformer model, which is crucial for tasks like natural language processing, where understanding the importance of different words in a sentence is key to generating meaningful text. The quantum approach aims to leverage the potential speedups and parallelism inherent in quantum computing to perform these tasks more efficiently.
+
+- [Quantum Self-Attention Transformer](https://github.com/dynexcoin/DynexSDK/blob/main/circuit_example_quantum_transformer.ipynb)
