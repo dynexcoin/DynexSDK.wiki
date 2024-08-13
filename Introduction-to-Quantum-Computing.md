@@ -340,6 +340,18 @@ By solving this equation, we can determine the system's state at any point in ti
 
 Once the annealing process is complete, the system's state is measured to obtain the solution. Measurement collapses the superposition into one of the basis states, with the probability of each state determined by its amplitude in the wave function. The state with the lowest energy, ideally, represents the optimal solution to the problem.
 
+Learn more:
+
+- [Quantum Gates on Dynex](https://github.com/dynexcoin/DynexSDK/wiki/Quantum-Gates-on-Dynex)
+- [Dynex Circuit Class](https://github.com/dynexcoin/DynexSDK/wiki/Dynex-Circuit-Class)
+- [PennyLane Circuit on Dynex](https://github.com/dynexcoin/DynexSDK/blob/main/circuit_example_pennylane.ipynb)
+- [OpenQASM Circuit on Dynex](https://github.com/dynexcoin/DynexSDK/blob/main/circuit_example_openqasm.ipynb)
+- [Qiskit Circuit on Dynex](https://github.com/dynexcoin/DynexSDK/blob/main/circuit_example_qiskit.ipynb)
+- [Dynex Circuit Examples](https://github.com/dynexcoin/DynexSDK/wiki/Dynex-Circuit-Examples)
+- [Grover on Dynex](https://github.com/dynexcoin/DynexSDK/wiki/Dynex-Circuit-Examples#simple-grover-integer-factorisation-circuit)
+- [Shor on Dynex](https://github.com/dynexcoin/DynexSDK/wiki/Dynex-Circuit-Examples#simple-shor-integer-factorisation-circuit)
+- [Quantum Self Attention Transformer Circuit](https://github.com/dynexcoin/DynexSDK/wiki/Dynex-Circuit-Examples#quantum-self-attention-transformer)
+
 ## Quantum Annealing on Dynex
 
 The Dynex platform also excels in computing Ising and QUBO problems, which play a pivotal role in the field of quantum computing, establishing themselves as the de-facto standard for mapping complex optimization and machine learning problems onto quantum systems. These frameworks are instrumental in leveraging the unique capabilities of quantum computers to solve problems that are intractable for classical computers.
