@@ -53,6 +53,10 @@ You can also join the [Dynex workspace on Slack](https://join.slack.com/t/dynex-
 
 Computing on Quantum or neuromorphic systems is fundamentally different than using traditional hardware and is a very active area of research with new algorithms surfacing almost on a weekly basis. Our guides are step-by-step instructions on how to utilise neuromorphic computing with the Dynex SDK. These examples are just some of multiple possibilities to perform machine learning tasks. However, they can be easily adopted to other use cases.
 
+- [Medium: How to Implement a Quantum Self-Attention Transformer on Dynex](https://medium.com/@dynexcoin/how-to-implement-a-quantum-self-attention-transformer-on-dynex-4c3c72e03eea)
+- [Medium: How to Implement a 13-bit Full Adder Quantum Circuit on Dynex](https://medium.com/@dynexcoin/how-to-implement-a-13-bit-full-adder-quantum-circuit-on-dynex-b40e8fbe230c)
+- [Medium: How to Implement Grover's Algorithm on Dynex](https://medium.com/@dynexcoin/how-to-implement-grovers-algorithm-on-dynex-18b275d76a51)
+- [Medium: How to Implement Shor's Algorithm on Dynex](https://medium.com/@dynexcoin/how-to-implement-shors-algorithm-on-dynex-e5f002de7a51)
 - [Medium: Real World Use Case: Stock Portfolio Optimisation with Quantum Algorithms on the Dynex Platform](https://dynexcoin.medium.com/real-world-use-case-stock-portfolio-optimisation-with-quantum-algorithms-on-the-dynex-platform-3c6b2a6c559f)
 - [Medium: Computing on the Dynex Neuromorphic Platform: Image Classification](https://dynexcoin.medium.com/computing-on-the-dynex-neuromorphic-platform-image-classification-9b880d7ced9c)
 - [Medium: Computing on the Dynex Neuromorphic Platform: IBM Qiskit 4-Qubit Full Adder Circuit](https://medium.com/@dynexcoin/computing-on-the-dynex-neuromorphic-platform-ibm-qiskit-4-qubit-full-adder-circuit-7416084e19dd)
