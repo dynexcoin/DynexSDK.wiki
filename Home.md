@@ -1,6 +1,6 @@
-# Getting Started with the Dynex SDK
-
 ![](https://github.com/dynexcoin/DynexSDK/blob/main/img/dynexsdk4.jpg)
+
+# Getting Started with the Dynex SDK
 
 Introduces the Dynex Neuromorphic Quantum Computing Platform and the Dynex SDK, describes the basics of how it works, and explains with simple examples how to use it to solve problems and how to use it for Machine Learning.
 
