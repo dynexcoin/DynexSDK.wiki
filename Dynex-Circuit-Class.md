@@ -55,6 +55,13 @@ print('Mesaure:',measure)
 - block_fee: For spot compute, computing jobs on the Dynex platform are being prioritised by the block fee which is being offered for computation. If this parameter is not specified, the current average block fee on the platform is being charged. To set an individual block fee for the sampling, specify this parameter, which is the amount of DNX in nanoDNX (1 DNX = 1,000,000,000 nanoDNX) 
 
 ## Returns
-- Returns the measurement based on the parameter 'measure'
+- Returns the measurement based on the parameter 'measure':
+
+`method="measure"` performs measurements in the computational basis and returns the results that are applied to any set of observables. 
+
+`method="all"` performs the measurement for each individual shot.
+
+`method="probs"` returns the probability of each computational basis state for individual qubits (rather than full basis states).
+
 
 Next: [Dynex Circuit Examples](https://github.com/dynexcoin/DynexSDK/wiki/Dynex-Circuit-Examples)
